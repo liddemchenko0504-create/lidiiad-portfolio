@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Storefront Quality Gate</title>
+<!-- "Run check now" opens this page; you start the run there while signed in to GitHub.
+     Runs from GitHub Actions also write the URL into results.json (run_workflow_url), which wins. -->
+<meta name="gate-run-url" content="https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -30,6 +33,14 @@ button:focus-visible,select:focus-visible,.cell:focus-visible,input:focus-visibl
 .runmeta{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:14px}
 .runmeta b{font-weight:600}
 .runmeta .dry{color:var(--fail);font-weight:600}
+.live{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px}
+.live a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--ink)}
+.live a.btn:hover{background:var(--fail);border-color:var(--fail);color:#fff}
+.live a.btn:focus-visible{outline:3px solid var(--fail);outline-offset:2px}
+.live .st{font-size:13px;color:var(--mut)}
+.live .st.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--warn);margin-right:6px;vertical-align:1px;animation:pulse 1.2s ease-in-out infinite}
+.live .st.ok{color:var(--pass);font-weight:600}
+@keyframes pulse{50%{opacity:.25}}
 .figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-left:1px solid var(--line)}
 .fg{padding:6px 12px;border-right:1px solid var(--line)}
 .fg .num{font-size:clamp(28px,3.2vw,42px);white-space:nowrap}
@@ -109,6 +120,10 @@ code{font-size:.92em}
    <h1 id="headline">Loading the latest run…</h1>
    <p id="sub"></p>
    <div class="runmeta" id="runmeta"></div>
+   <div class="live" id="live" hidden>
+    <a class="btn" id="runNow" target="_blank" rel="noopener">Run check now</a>
+    <span class="st" id="liveStatus" aria-live="polite"></span>
+   </div>
   </div>
   <div class="figs" id="figs"></div>
  </div>
@@ -174,21 +189,71 @@ const label=pid=>pid==="_site"?"Sitewide":(PAGE[pid]?.label||pid);
 const pageRules=()=>D.rules.filter(r=>r.scope==="page");
 const siteRules=()=>D.rules.filter(r=>r.scope==="site");
 
+async function fetchResults(){
+ // The query string bypasses the 10-minute cache of GitHub Pages and its CDN.
+ const r=await fetch("results.json?t="+Date.now(),{cache:"no-store"});
+ if(!r.ok)throw new Error("HTTP "+r.status);
+ return r.json();
+}
+function setData(d){
+ D=d; RULES={}; PAGE={}; RESIDX={};
+ D.rules.forEach(r=>RULES[r.id]=r);
+ PAGES=D.pages; PAGES.forEach(p=>PAGE[p.id]=p);
+ RES=D.results; RES.forEach(x=>RESIDX[x.rule+"|"+x.page]=x);
+}
 async function load(){
  try{
-  const r=await fetch("results.json",{cache:"no-store"});
-  if(!r.ok)throw new Error("HTTP "+r.status);
-  D=await r.json();
+  setData(await fetchResults());
  }catch(e){
   $("headline").textContent="No results yet";
   $("app").innerHTML=`<section class="band"><div class="wrap"><div class="err-box"><h2>results.json could not be loaded</h2><p>${esc(e.message)}. Run <code>python -m gate run</code> to create <code>dashboard/results.json</code>, then serve this folder, for example <code>python -m http.server -d dashboard 8000</code>, and open <code>http://localhost:8000</code>. Browsers don't let a page opened as a file read other files.</p></div></div></section>`;
   return;
  }
- D.rules.forEach(r=>RULES[r.id]=r);
- PAGES=D.pages; PAGES.forEach(p=>PAGE[p.id]=p);
- RES=D.results; RES.forEach(x=>RESIDX[x.rule+"|"+x.page]=x);
- all(); defaultDetail();
+ all(); defaultDetail(); live();
 }
+
+// --- Run check now + auto-refresh -----------------------------------------------------------
+// Checks never run in this page: the button opens the GitHub Actions workflow, where you start a
+// run while signed in. The page then polls results.json and redraws when a newer run lands.
+const IDLE_MS=60000, WATCH_MS=20000, WATCH_FOR_MS=20*60000;
+let watchUntil=0, pollTimer=null, lastChecked=null;
+const ago=t=>{const s=Math.round((Date.now()-t)/1000);return s<60?`${s} s ago`:`${Math.round(s/60)} min ago`};
+function live(){
+ const url=D.run_workflow_url||document.querySelector('meta[name="gate-run-url"]')?.content;
+ if(url){$("runNow").href=url;$("live").hidden=false}
+ status();schedule();
+}
+function status(msg,cls){
+ const st=$("liveStatus");
+ const watching=Date.now()<watchUntil;
+ st.className="st"+(cls?" "+cls:watching?" on":"");
+ st.textContent=msg||(watching
+  ?"Waiting for the new run… a run takes about 3–5 minutes, then the page updates by itself."
+  :`Updates by itself when a new run lands${lastChecked?` · checked ${ago(lastChecked)}`:""}.`);
+}
+function schedule(){
+ clearTimeout(pollTimer);
+ pollTimer=setTimeout(poll,Date.now()<watchUntil?WATCH_MS:IDLE_MS);
+}
+async function poll(){
+ if(document.hidden){schedule();return}
+ try{
+  const d=await fetchResults();
+  lastChecked=Date.now();
+  if(d.run&&D.run&&d.run.started_at!==D.run.started_at){
+   const keep=sel, scroll=window.scrollY;
+   setData(d); all();
+   if(keep&&get(keep.r,keep.p)){sel=keep;pageDetail(keep.p,keep.r);grid()}else defaultDetail();
+   window.scrollTo(0,scroll);
+   watchUntil=0;
+   status(`New run loaded: ${fmtDateTime(d.run.started_at)}.`,"ok");
+   setTimeout(()=>status(),15000);
+  }else status();
+ }catch(e){status(`Couldn't check for new results (${e.message}); trying again.`)}
+ schedule();
+}
+$("runNow").addEventListener("click",()=>{watchUntil=Date.now()+WATCH_FOR_MS;status();schedule()});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&D)poll()});
 
 function figs(){
  const pr=RES.filter(r=>r.page!=="_site"&&r.status!=="na");
