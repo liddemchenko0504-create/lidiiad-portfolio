@@ -1,0 +1,2000 @@
+{
+  "page": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+  "todo": [
+    {
+      "where": "jsonld/after-party-us.json",
+      "field": "OfferShippingDetails.deliveryTime.handlingTime",
+      "reason": "handling time (days before dispatch) is not stated on the FAQ page"
+    },
+    {
+      "where": "jsonld/after-party-us.json",
+      "field": "additionalProperty Skin type",
+      "reason": "the page names no skin types (it says \"all skin tones\", which is about shade range)"
+    },
+    {
+      "where": "jsonld/after-party-us.json",
+      "field": "hasVariant[*].gtin",
+      "reason": "no GTIN on any page for this SKU: 49 of 49 shades (212-88005, 212-88010, 212-88015 …)"
+    },
+    {
+      "where": "jsonld/after-party-us.json",
+      "field": "hasVariant[*].url",
+      "reason": "the page publishes no per-shade URL; Google needs one URL per variant: 49 of 49 shades (212-88005, 212-88010, 212-88015 …)"
+    }
+  ],
+  "sources": {
+    "MerchantReturnPolicy.applicableCountry": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "store market",
+      "note": "country of the store this FAQ belongs to"
+    },
+    "MerchantReturnPolicy.merchantReturnDays": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…non-Try Before you Buy order in the US or Canada, you must initiate the return or exchange within 90 days of your purchase date…"
+    },
+    "MerchantReturnPolicy.returnPolicyCategory": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…non-Try Before you Buy order in the US or Canada, you must initiate the return or exchange within 90 days of your purchase date…",
+      "note": "a fixed number of days = finite window"
+    },
+    "MerchantReturnPolicy.returnFees": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…download a prepaid return label…",
+      "note": "prepaid return label"
+    },
+    "MerchantReturnPolicy.returnMethod": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…download a prepaid return label…"
+    },
+    "MerchantReturnPolicy.returnLabelSource": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…download a prepaid return label…"
+    },
+    "OfferShippingDetails.shippingRate": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"WHAT SHIPPING OPTIONS ARE OFFERED IN THE US?\"",
+      "evidence": "…All other BUY orders ship for $5.00…",
+      "note": "one unit at 45 USD is under the 50 free-shipping threshold"
+    },
+    "OfferShippingDetails.shippingDestination": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "store market",
+      "note": "country of the store this FAQ belongs to"
+    },
+    "OfferShippingDetails.deliveryTime.transitTime": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"WHAT SHIPPING OPTIONS ARE OFFERED IN THE US?\"",
+      "evidence": "…delivered within 2–10 business days…"
+    },
+    "ProductGroup.name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:h1"
+    },
+    "ProductGroup.description": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.prod-description"
+    },
+    "ProductGroup.url": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:link[rel=canonical]",
+      "note": "canonical URL of the page"
+    },
+    "ProductGroup.image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]"
+    },
+    "ProductGroup.brand.name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:title (text after the last \" | \")",
+      "evidence": "After Party Full Coverage Foundation | IL MAKIAGE"
+    },
+    "ProductGroup.productGroupID": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:section.encore-helper@data-sku",
+      "evidence": "data-product-name=\"after party\""
+    },
+    "ProductGroup.variesBy": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=928]@title",
+      "note": "the page's shade picker is the only variant choice; shades map to schema.org/color"
+    },
+    "ProductGroup.additionalProperty[Finish]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.tab_left ul li (product details)",
+      "evidence": "Natural-matte finish looks like your skin, but better"
+    },
+    "ProductGroup.additionalProperty[Coverage]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.tab_left ul li (product details)",
+      "evidence": "Full-coverage foundation with all-day, breathable, comfortable wear"
+    },
+    "ProductGroup.aggregateRating": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:a.yotpo-sr-bottom-line-summary@aria-label",
+      "evidence": "4.2 out of 5 star rating. 102990 Reviews"
+    },
+    "hasVariant[212-88005].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=928]@data-sku"
+    },
+    "hasVariant[212-88005].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=928]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88005].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=928]@title"
+    },
+    "hasVariant[212-88005].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88005].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=928]@data-family",
+      "evidence": "5|Light-3#FCD085|neutral"
+    },
+    "hasVariant[212-88005].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88005].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88005].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=928]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88010].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=901]@data-sku"
+    },
+    "hasVariant[212-88010].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=901]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88010].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=901]@title"
+    },
+    "hasVariant[212-88010].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88010].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=901]@data-family",
+      "evidence": "10|Light-3#FCD085|pink"
+    },
+    "hasVariant[212-88010].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88010].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88010].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=901]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88015].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=927]@data-sku"
+    },
+    "hasVariant[212-88015].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=927]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88015].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=927]@title"
+    },
+    "hasVariant[212-88015].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88015].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=927]@data-family",
+      "evidence": "15|Light-3#FCD085|yellow"
+    },
+    "hasVariant[212-88015].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88015].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88015].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=927]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88020].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=926]@data-sku"
+    },
+    "hasVariant[212-88020].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=926]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88020].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=926]@title"
+    },
+    "hasVariant[212-88020].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88020].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=926]@data-family",
+      "evidence": "20|Light-3#FCD085|neutral"
+    },
+    "hasVariant[212-88020].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88020].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88020].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=926]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88025].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=894]@data-sku"
+    },
+    "hasVariant[212-88025].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=894]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88025].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=894]@title"
+    },
+    "hasVariant[212-88025].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88025].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=894]@data-family",
+      "evidence": "25|Light-3#FCD085|yellow"
+    },
+    "hasVariant[212-88025].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88025].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88025].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=894]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88030].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=925]@data-sku"
+    },
+    "hasVariant[212-88030].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=925]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88030].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=925]@title"
+    },
+    "hasVariant[212-88030].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88030].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=925]@data-family",
+      "evidence": "30|Light-3#FCD085|yellow"
+    },
+    "hasVariant[212-88030].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88030].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88030].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=925]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88035].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=896]@data-sku"
+    },
+    "hasVariant[212-88035].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=896]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88035].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=896]@title"
+    },
+    "hasVariant[212-88035].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88035].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=896]@data-family",
+      "evidence": "35|Light-3#FCD085|pink"
+    },
+    "hasVariant[212-88035].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88035].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88035].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=896]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88040].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=924]@data-sku"
+    },
+    "hasVariant[212-88040].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=924]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88040].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=924]@title"
+    },
+    "hasVariant[212-88040].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88040].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=924]@data-family",
+      "evidence": "40|Light-3#FCD085|neutral"
+    },
+    "hasVariant[212-88040].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88040].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88040].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=924]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88045].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=892]@data-sku"
+    },
+    "hasVariant[212-88045].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=892]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88045].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=892]@title"
+    },
+    "hasVariant[212-88045].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88045].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=892]@data-family",
+      "evidence": "45|Light-3#FCD085|neutral"
+    },
+    "hasVariant[212-88045].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88045].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88045].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=892]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88050].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=895]@data-sku"
+    },
+    "hasVariant[212-88050].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=895]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88050].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=895]@title"
+    },
+    "hasVariant[212-88050].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88050].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=895]@data-family",
+      "evidence": "50|Light-3#FCD085|yellow"
+    },
+    "hasVariant[212-88050].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88050].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88050].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=895]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88055].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=898]@data-sku"
+    },
+    "hasVariant[212-88055].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=898]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88055].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=898]@title"
+    },
+    "hasVariant[212-88055].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88055].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=898]@data-family",
+      "evidence": "55|Light-3#FCD085|pink"
+    },
+    "hasVariant[212-88055].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88055].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88055].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=898]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88060].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=906]@data-sku"
+    },
+    "hasVariant[212-88060].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=906]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88060].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=906]@title"
+    },
+    "hasVariant[212-88060].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88060].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=906]@data-family",
+      "evidence": "60|Light-3#FCD085|neutral"
+    },
+    "hasVariant[212-88060].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88060].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88060].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=906]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88065].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=923]@data-sku"
+    },
+    "hasVariant[212-88065].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=923]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88065].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=923]@title"
+    },
+    "hasVariant[212-88065].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88065].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=923]@data-family",
+      "evidence": "65|Medium-3#E2AD56|yellow"
+    },
+    "hasVariant[212-88065].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88065].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88065].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=923]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88070].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=946]@data-sku"
+    },
+    "hasVariant[212-88070].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=946]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88070].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=946]@title"
+    },
+    "hasVariant[212-88070].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88070].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=946]@data-family",
+      "evidence": "70|Medium-3#E2AD56|neutral"
+    },
+    "hasVariant[212-88070].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88070].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88070].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=946]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88075].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=900]@data-sku"
+    },
+    "hasVariant[212-88075].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=900]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88075].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=900]@title"
+    },
+    "hasVariant[212-88075].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88075].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=900]@data-family",
+      "evidence": "75|Medium-3#E2AD56|pink"
+    },
+    "hasVariant[212-88075].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88075].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88075].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=900]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88080].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=945]@data-sku"
+    },
+    "hasVariant[212-88080].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=945]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88080].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=945]@title"
+    },
+    "hasVariant[212-88080].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88080].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=945]@data-family",
+      "evidence": "80|Medium-3#E2AD56|yellow"
+    },
+    "hasVariant[212-88080].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88080].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88080].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=945]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88085].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=944]@data-sku"
+    },
+    "hasVariant[212-88085].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=944]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88085].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=944]@title"
+    },
+    "hasVariant[212-88085].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88085].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=944]@data-family",
+      "evidence": "85|Medium-3#E2AD56|neutral"
+    },
+    "hasVariant[212-88085].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88085].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88085].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=944]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88090].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=943]@data-sku"
+    },
+    "hasVariant[212-88090].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=943]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88090].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=943]@title"
+    },
+    "hasVariant[212-88090].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88090].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=943]@data-family",
+      "evidence": "90|Medium-3#E2AD56|olive"
+    },
+    "hasVariant[212-88090].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88090].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88090].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=943]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88095].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=899]@data-sku"
+    },
+    "hasVariant[212-88095].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=899]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88095].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=899]@title"
+    },
+    "hasVariant[212-88095].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88095].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=899]@data-family",
+      "evidence": "95|Medium-3#E2AD56|pink"
+    },
+    "hasVariant[212-88095].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88095].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88095].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=899]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88100].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=942]@data-sku"
+    },
+    "hasVariant[212-88100].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=942]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88100].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=942]@title"
+    },
+    "hasVariant[212-88100].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88100].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=942]@data-family",
+      "evidence": "100|Medium-3#E2AD56|yellow"
+    },
+    "hasVariant[212-88100].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88100].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88100].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=942]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88105].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=941]@data-sku"
+    },
+    "hasVariant[212-88105].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=941]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88105].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=941]@title"
+    },
+    "hasVariant[212-88105].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88105].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=941]@data-family",
+      "evidence": "105|Medium-3#E2AD56|neutral"
+    },
+    "hasVariant[212-88105].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88105].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88105].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=941]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88110].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=903]@data-sku"
+    },
+    "hasVariant[212-88110].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=903]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88110].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=903]@title"
+    },
+    "hasVariant[212-88110].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88110].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=903]@data-family",
+      "evidence": "110|Medium-3#E2AD56|yellow"
+    },
+    "hasVariant[212-88110].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88110].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88110].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=903]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88115].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=897]@data-sku"
+    },
+    "hasVariant[212-88115].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=897]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88115].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=897]@title"
+    },
+    "hasVariant[212-88115].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88115].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=897]@data-family",
+      "evidence": "115|Medium-3#E2AD56|pink"
+    },
+    "hasVariant[212-88115].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88115].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88115].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=897]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88120].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=939]@data-sku"
+    },
+    "hasVariant[212-88120].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=939]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88120].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=939]@title"
+    },
+    "hasVariant[212-88120].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88120].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=939]@data-family",
+      "evidence": "120|Medium-3#E2AD56|neutral"
+    },
+    "hasVariant[212-88120].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88120].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88120].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=939]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88125].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=938]@data-sku"
+    },
+    "hasVariant[212-88125].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=938]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88125].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=938]@title"
+    },
+    "hasVariant[212-88125].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88125].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=938]@data-family",
+      "evidence": "125|Medium-3#E2AD56|yellow"
+    },
+    "hasVariant[212-88125].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88125].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88125].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=938]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88130].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=905]@data-sku"
+    },
+    "hasVariant[212-88130].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=905]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88130].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=905]@title"
+    },
+    "hasVariant[212-88130].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88130].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=905]@data-family",
+      "evidence": "130|Medium-3#E2AD56|pink"
+    },
+    "hasVariant[212-88130].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88130].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88130].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=905]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88135].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=937]@data-sku"
+    },
+    "hasVariant[212-88135].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=937]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88135].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=937]@title"
+    },
+    "hasVariant[212-88135].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88135].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=937]@data-family",
+      "evidence": "135|Tan-3#C17C43|pink"
+    },
+    "hasVariant[212-88135].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88135].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88135].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=937]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88140].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=936]@data-sku"
+    },
+    "hasVariant[212-88140].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=936]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88140].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=936]@title"
+    },
+    "hasVariant[212-88140].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88140].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=936]@data-family",
+      "evidence": "140|Tan-3#C17C43|yellow"
+    },
+    "hasVariant[212-88140].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88140].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88140].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=936]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88145].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=935]@data-sku"
+    },
+    "hasVariant[212-88145].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=935]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88145].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=935]@title"
+    },
+    "hasVariant[212-88145].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88145].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=935]@data-family",
+      "evidence": "145|Tan-3#C17C43|neutral"
+    },
+    "hasVariant[212-88145].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88145].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88145].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=935]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88150].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=893]@data-sku"
+    },
+    "hasVariant[212-88150].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=893]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88150].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=893]@title"
+    },
+    "hasVariant[212-88150].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88150].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=893]@data-family",
+      "evidence": "150|Tan-3#C17C43|pink"
+    },
+    "hasVariant[212-88150].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88150].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88150].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=893]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88155].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=934]@data-sku"
+    },
+    "hasVariant[212-88155].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=934]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88155].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=934]@title"
+    },
+    "hasVariant[212-88155].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88155].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=934]@data-family",
+      "evidence": "155|Tan-3#C17C43|yellow"
+    },
+    "hasVariant[212-88155].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88155].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88155].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=934]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88160].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=933]@data-sku"
+    },
+    "hasVariant[212-88160].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=933]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88160].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=933]@title"
+    },
+    "hasVariant[212-88160].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88160].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=933]@data-family",
+      "evidence": "160|Tan-3#C17C43|neutral"
+    },
+    "hasVariant[212-88160].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88160].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88160].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=933]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88165].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=932]@data-sku"
+    },
+    "hasVariant[212-88165].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=932]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88165].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=932]@title"
+    },
+    "hasVariant[212-88165].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88165].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=932]@data-family",
+      "evidence": "165|Tan-3#C17C43|pink"
+    },
+    "hasVariant[212-88165].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88165].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88165].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=932]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88175].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=930]@data-sku"
+    },
+    "hasVariant[212-88175].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=930]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88175].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=930]@title"
+    },
+    "hasVariant[212-88175].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88175].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=930]@data-family",
+      "evidence": "175|Tan-3#C17C43|yellow"
+    },
+    "hasVariant[212-88175].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88175].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88175].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=930]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88180].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=929]@data-sku"
+    },
+    "hasVariant[212-88180].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=929]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88180].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=929]@title"
+    },
+    "hasVariant[212-88180].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88180].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=929]@data-family",
+      "evidence": "180|Tan-3#C17C43|yellow"
+    },
+    "hasVariant[212-88180].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88180].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88180].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=929]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88185].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=947]@data-sku"
+    },
+    "hasVariant[212-88185].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=947]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88185].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=947]@title"
+    },
+    "hasVariant[212-88185].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88185].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=947]@data-family",
+      "evidence": "185|Tan-3#C17C43|neutral"
+    },
+    "hasVariant[212-88185].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88185].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88185].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=947]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88190].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=948]@data-sku"
+    },
+    "hasVariant[212-88190].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=948]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88190].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=948]@title"
+    },
+    "hasVariant[212-88190].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88190].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=948]@data-family",
+      "evidence": "190|Tan-3#C17C43|pink"
+    },
+    "hasVariant[212-88190].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88190].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88190].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=948]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88195].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=949]@data-sku"
+    },
+    "hasVariant[212-88195].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=949]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88195].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=949]@title"
+    },
+    "hasVariant[212-88195].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88195].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=949]@data-family",
+      "evidence": "195|Deep-3#915422|yellow"
+    },
+    "hasVariant[212-88195].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88195].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88195].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=949]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88200].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=950]@data-sku"
+    },
+    "hasVariant[212-88200].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=950]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88200].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=950]@title"
+    },
+    "hasVariant[212-88200].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88200].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=950]@data-family",
+      "evidence": "200|Deep-3#915422|neutral"
+    },
+    "hasVariant[212-88200].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88200].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88200].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=950]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88205].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=951]@data-sku"
+    },
+    "hasVariant[212-88205].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=951]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88205].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=951]@title"
+    },
+    "hasVariant[212-88205].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88205].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=951]@data-family",
+      "evidence": "205|Deep-3#915422|pink"
+    },
+    "hasVariant[212-88205].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88205].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88205].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=951]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88210].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=952]@data-sku"
+    },
+    "hasVariant[212-88210].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=952]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88210].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=952]@title"
+    },
+    "hasVariant[212-88210].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88210].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=952]@data-family",
+      "evidence": "210|Deep-3#915422|yellow"
+    },
+    "hasVariant[212-88210].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88210].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88210].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=952]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88215].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=904]@data-sku"
+    },
+    "hasVariant[212-88215].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=904]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88215].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=904]@title"
+    },
+    "hasVariant[212-88215].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88215].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=904]@data-family",
+      "evidence": "215|Deep-3#915422|yellow"
+    },
+    "hasVariant[212-88215].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88215].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88215].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=904]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88220].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=953]@data-sku"
+    },
+    "hasVariant[212-88220].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=953]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88220].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=953]@title"
+    },
+    "hasVariant[212-88220].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88220].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=953]@data-family",
+      "evidence": "220|Deep-3#915422|neutral"
+    },
+    "hasVariant[212-88220].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88220].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88220].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=953]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88225].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=954]@data-sku"
+    },
+    "hasVariant[212-88225].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=954]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88225].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=954]@title"
+    },
+    "hasVariant[212-88225].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88225].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=954]@data-family",
+      "evidence": "225|Deep-3#915422|pink"
+    },
+    "hasVariant[212-88225].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88225].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88225].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=954]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88230].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=955]@data-sku"
+    },
+    "hasVariant[212-88230].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=955]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88230].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=955]@title"
+    },
+    "hasVariant[212-88230].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88230].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=955]@data-family",
+      "evidence": "230|Deep-3#915422|yellow"
+    },
+    "hasVariant[212-88230].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88230].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88230].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=955]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88235].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=956]@data-sku"
+    },
+    "hasVariant[212-88235].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=956]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88235].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=956]@title"
+    },
+    "hasVariant[212-88235].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88235].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=956]@data-family",
+      "evidence": "235|Deep-3#915422|neutral"
+    },
+    "hasVariant[212-88235].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88235].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88235].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=956]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88240].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=957]@data-sku"
+    },
+    "hasVariant[212-88240].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=957]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88240].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=957]@title"
+    },
+    "hasVariant[212-88240].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88240].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=957]@data-family",
+      "evidence": "240|Deep-3#915422|pink"
+    },
+    "hasVariant[212-88240].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88240].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88240].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=957]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-88245].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=958]@data-sku"
+    },
+    "hasVariant[212-88245].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=958]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88245].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=958]@title"
+    },
+    "hasVariant[212-88245].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88245].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=958]@data-family",
+      "evidence": "245|Deep-3#915422|neutral"
+    },
+    "hasVariant[212-88245].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88245].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88245].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=958]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-88250].sku": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=959]@data-sku"
+    },
+    "hasVariant[212-88250].name": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=959]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-88250].color": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=959]@title"
+    },
+    "hasVariant[212-88250].image": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:meta[property=og:image]",
+      "note": "no per-shade image on this page; product image used"
+    },
+    "hasVariant[212-88250].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-color-container[data-shade=959]@data-family",
+      "evidence": "250|Deep-3#915422|neutral"
+    },
+    "hasVariant[212-88250].offers.price": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88250].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-88250].offers.availability": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:div.amconf-image-container[data-id=959]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "BreadcrumbList.itemListElement[1]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.breadcrumbs li"
+    },
+    "BreadcrumbList.itemListElement[2]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.breadcrumbs li"
+    },
+    "BreadcrumbList.itemListElement[3]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.breadcrumbs li"
+    },
+    "BreadcrumbList.itemListElement[4]": {
+      "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+      "method": "dom:.breadcrumbs li"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# rendered HTML of live runs (about 9 MB); trimmed copies live in tests/fixtures/
+snapshots/

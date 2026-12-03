@@ -1,0 +1,26 @@
+# Foundation products and the market pages checked.
+# url_source says where each URL came from, so nothing in the kit rests on a guessed URL.
+markets:
+  US: {currency: USD, symbol: "$", country: US, language: en-US, faq: "https://www.ilmakiage.com/faq"}
+  UK: {currency: GBP, symbol: "£", country: GB, language: en-GB, faq: "https://www.ilmakiage.com/uk/faq"}
+  DE: {currency: EUR, symbol: "€", country: DE, language: de-DE, faq: "https://www.ilmakiage.com/de/faq"}
+
+products:
+  - key: wult-classic
+    label: Woke Up Like This Classic
+    pages:
+      US: {url: "https://www.ilmakiage.com/im212-600000-woke-up-like-this", url_source: "Storefront Quality Gate URL list"}
+      UK: {url: "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this", url_source: "linked from /uk/face/foundation-bff"}
+      DE: {url: "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this", url_source: "linked from /de/face/foundation-bff"}
+  - key: wult-glow
+    label: Woke Up Like This Glow
+    pages:
+      US: {url: "https://www.ilmakiage.com/im212-220000-woke-up-like-this", url_source: "Storefront Quality Gate URL list"}
+      UK: {url: "https://www.ilmakiage.com/uk/im212-220000-woke-up-like-this", url_source: "hreflang en-gb on the US page"}
+      DE: {url: "https://www.ilmakiage.com/de/im212-220000-woke-up-like-this", url_source: "hreflang de-de on the US page"}
+  - key: after-party
+    label: After Party
+    pages:
+      US: {url: "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party", url_source: "Storefront Quality Gate URL list"}
+      UK: {url: "https://www.ilmakiage.com/uk/212-88105-after-party", url_source: "hreflang en-gb on the US page"}
+      DE: {url: "https://www.ilmakiage.com/de/212-88105-after-party", url_source: "hreflang de-de on the US page"}

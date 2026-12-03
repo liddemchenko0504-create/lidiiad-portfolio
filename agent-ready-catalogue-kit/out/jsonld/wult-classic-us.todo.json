@@ -1,0 +1,2369 @@
+{
+  "page": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+  "todo": [
+    {
+      "where": "jsonld/wult-classic-us.json",
+      "field": "OfferShippingDetails.deliveryTime.handlingTime",
+      "reason": "handling time (days before dispatch) is not stated on the FAQ page"
+    },
+    {
+      "where": "jsonld/wult-classic-us.json",
+      "field": "additionalProperty Skin type",
+      "reason": "the page names no skin types (it says \"all skin tones\", which is about shade range)"
+    }
+  ],
+  "sources": {
+    "MerchantReturnPolicy.applicableCountry": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "store market",
+      "note": "country of the store this FAQ belongs to"
+    },
+    "MerchantReturnPolicy.merchantReturnDays": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…non-Try Before you Buy order in the US or Canada, you must initiate the return or exchange within 90 days of your purchase date…"
+    },
+    "MerchantReturnPolicy.returnPolicyCategory": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…non-Try Before you Buy order in the US or Canada, you must initiate the return or exchange within 90 days of your purchase date…",
+      "note": "a fixed number of days = finite window"
+    },
+    "MerchantReturnPolicy.returnFees": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…download a prepaid return label…",
+      "note": "prepaid return label"
+    },
+    "MerchantReturnPolicy.returnMethod": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…download a prepaid return label…"
+    },
+    "MerchantReturnPolicy.returnLabelSource": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"What is your return and exchange policy?\"",
+      "evidence": "…download a prepaid return label…"
+    },
+    "OfferShippingDetails.shippingRate": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"WHAT SHIPPING OPTIONS ARE OFFERED IN THE US?\"",
+      "evidence": "…All other BUY orders ship for $5.00…",
+      "note": "one unit at 45 USD is under the 50 free-shipping threshold"
+    },
+    "OfferShippingDetails.shippingDestination": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "store market",
+      "note": "country of the store this FAQ belongs to"
+    },
+    "OfferShippingDetails.deliveryTime.transitTime": {
+      "url": "https://www.ilmakiage.com/faq",
+      "method": "faq:\"WHAT SHIPPING OPTIONS ARE OFFERED IN THE US?\"",
+      "evidence": "…delivered within 2–10 business days…"
+    },
+    "ProductGroup.name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.name"
+    },
+    "ProductGroup.description": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.prod-description"
+    },
+    "ProductGroup.url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:link[rel=canonical]",
+      "note": "canonical URL of the page"
+    },
+    "ProductGroup.image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:meta[property=og:image]"
+    },
+    "ProductGroup.brand.name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:Brand.name"
+    },
+    "ProductGroup.productGroupID": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:section.encore-helper@data-sku",
+      "evidence": "data-product-name=\"woke up like this\""
+    },
+    "ProductGroup.variesBy": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=713]@title",
+      "note": "the page's shade picker is the only variant choice; shades map to schema.org/color"
+    },
+    "ProductGroup.additionalProperty[Finish]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.tab_left ul li (product details)",
+      "evidence": "Natural-matte finish"
+    },
+    "ProductGroup.additionalProperty[Coverage]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.tab_left ul li (product details)",
+      "evidence": "Buildable medium-to-high coverage"
+    },
+    "ProductGroup.aggregateRating": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:a.yotpo-sr-bottom-line-summary@aria-label",
+      "evidence": "4.3 out of 5 star rating. 1236684 Reviews"
+    },
+    "hasVariant[212-66005].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=713]@data-sku"
+    },
+    "hasVariant[212-66005].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=713]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66005].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66005].gtin"
+    },
+    "hasVariant[212-66005].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66005].color"
+    },
+    "hasVariant[212-66005].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66005].image"
+    },
+    "hasVariant[212-66005].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=713]@data-family",
+      "evidence": "5|Light-#FCD085|neutral"
+    },
+    "hasVariant[212-66005].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1451].url"
+    },
+    "hasVariant[212-66005].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66005].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66005].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=713]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66010].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=428]@data-sku"
+    },
+    "hasVariant[212-66010].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=428]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66010].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66010].gtin"
+    },
+    "hasVariant[212-66010].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66010].color"
+    },
+    "hasVariant[212-66010].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66010].image"
+    },
+    "hasVariant[212-66010].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=428]@data-family",
+      "evidence": "10|Light-#FCD085|pink"
+    },
+    "hasVariant[212-66010].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1452].url"
+    },
+    "hasVariant[212-66010].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66010].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66010].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=428]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66015].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=714]@data-sku"
+    },
+    "hasVariant[212-66015].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=714]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66015].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66015].gtin"
+    },
+    "hasVariant[212-66015].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66015].color"
+    },
+    "hasVariant[212-66015].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66015].image"
+    },
+    "hasVariant[212-66015].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=714]@data-family",
+      "evidence": "15|Light-#FCD085|yellow"
+    },
+    "hasVariant[212-66015].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1453].url"
+    },
+    "hasVariant[212-66015].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66015].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66015].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=714]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66020].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=433]@data-sku"
+    },
+    "hasVariant[212-66020].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=433]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66020].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66020].gtin"
+    },
+    "hasVariant[212-66020].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66020].color"
+    },
+    "hasVariant[212-66020].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66020].image"
+    },
+    "hasVariant[212-66020].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=433]@data-family",
+      "evidence": "20|Light-#FCD085|neutral"
+    },
+    "hasVariant[212-66020].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1454].url"
+    },
+    "hasVariant[212-66020].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66020].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66020].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=433]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66025].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=715]@data-sku"
+    },
+    "hasVariant[212-66025].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=715]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66025].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66025].gtin"
+    },
+    "hasVariant[212-66025].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66025].color"
+    },
+    "hasVariant[212-66025].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66025].image"
+    },
+    "hasVariant[212-66025].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=715]@data-family",
+      "evidence": "25|Light-#FCD085|yellow"
+    },
+    "hasVariant[212-66025].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1455].url"
+    },
+    "hasVariant[212-66025].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66025].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66025].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=715]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66030].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=716]@data-sku"
+    },
+    "hasVariant[212-66030].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=716]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66030].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66030].gtin"
+    },
+    "hasVariant[212-66030].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66030].color"
+    },
+    "hasVariant[212-66030].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66030].image"
+    },
+    "hasVariant[212-66030].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=716]@data-family",
+      "evidence": "30|Light-#FCD085|yellow"
+    },
+    "hasVariant[212-66030].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1456].url"
+    },
+    "hasVariant[212-66030].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66030].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66030].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=716]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66035].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=717]@data-sku"
+    },
+    "hasVariant[212-66035].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=717]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66035].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66035].gtin"
+    },
+    "hasVariant[212-66035].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66035].color"
+    },
+    "hasVariant[212-66035].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66035].image"
+    },
+    "hasVariant[212-66035].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=717]@data-family",
+      "evidence": "35|Light-#FCD085|pink"
+    },
+    "hasVariant[212-66035].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1457].url"
+    },
+    "hasVariant[212-66035].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66035].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66035].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=717]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66040].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=718]@data-sku"
+    },
+    "hasVariant[212-66040].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=718]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66040].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66040].gtin"
+    },
+    "hasVariant[212-66040].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66040].color"
+    },
+    "hasVariant[212-66040].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66040].image"
+    },
+    "hasVariant[212-66040].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=718]@data-family",
+      "evidence": "40|Light-#FCD085|neutral"
+    },
+    "hasVariant[212-66040].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1458].url"
+    },
+    "hasVariant[212-66040].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66040].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66040].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=718]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66045].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=719]@data-sku"
+    },
+    "hasVariant[212-66045].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=719]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66045].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66045].gtin"
+    },
+    "hasVariant[212-66045].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66045].color"
+    },
+    "hasVariant[212-66045].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66045].image"
+    },
+    "hasVariant[212-66045].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=719]@data-family",
+      "evidence": "45|Light-#FCD085|neutral"
+    },
+    "hasVariant[212-66045].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1459].url"
+    },
+    "hasVariant[212-66045].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66045].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66045].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=719]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66050].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=720]@data-sku"
+    },
+    "hasVariant[212-66050].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=720]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66050].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66050].gtin"
+    },
+    "hasVariant[212-66050].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66050].color"
+    },
+    "hasVariant[212-66050].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66050].image"
+    },
+    "hasVariant[212-66050].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=720]@data-family",
+      "evidence": "50|Light-#FCD085|yellow"
+    },
+    "hasVariant[212-66050].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1460].url"
+    },
+    "hasVariant[212-66050].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66050].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66050].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=720]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66055].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=721]@data-sku"
+    },
+    "hasVariant[212-66055].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=721]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66055].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66055].gtin"
+    },
+    "hasVariant[212-66055].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66055].color"
+    },
+    "hasVariant[212-66055].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66055].image"
+    },
+    "hasVariant[212-66055].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=721]@data-family",
+      "evidence": "55|Light-#FCD085|pink"
+    },
+    "hasVariant[212-66055].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1461].url"
+    },
+    "hasVariant[212-66055].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66055].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66055].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=721]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66060].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=722]@data-sku"
+    },
+    "hasVariant[212-66060].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=722]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66060].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66060].gtin"
+    },
+    "hasVariant[212-66060].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66060].color"
+    },
+    "hasVariant[212-66060].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66060].image"
+    },
+    "hasVariant[212-66060].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=722]@data-family",
+      "evidence": "60|Light-#FCD085|neutral"
+    },
+    "hasVariant[212-66060].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1462].url"
+    },
+    "hasVariant[212-66060].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66060].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66060].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=722]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66065].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=723]@data-sku"
+    },
+    "hasVariant[212-66065].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=723]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66065].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66065].gtin"
+    },
+    "hasVariant[212-66065].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66065].color"
+    },
+    "hasVariant[212-66065].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66065].image"
+    },
+    "hasVariant[212-66065].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=723]@data-family",
+      "evidence": "65|Medium-#E2AD56|yellow"
+    },
+    "hasVariant[212-66065].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1463].url"
+    },
+    "hasVariant[212-66065].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66065].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66065].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=723]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66070].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=724]@data-sku"
+    },
+    "hasVariant[212-66070].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=724]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66070].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66070].gtin"
+    },
+    "hasVariant[212-66070].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66070].color"
+    },
+    "hasVariant[212-66070].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66070].image"
+    },
+    "hasVariant[212-66070].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=724]@data-family",
+      "evidence": "70|Medium-#E2AD56|neutral"
+    },
+    "hasVariant[212-66070].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1464].url"
+    },
+    "hasVariant[212-66070].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66070].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66070].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=724]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66075].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=725]@data-sku"
+    },
+    "hasVariant[212-66075].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=725]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66075].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66075].gtin"
+    },
+    "hasVariant[212-66075].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66075].color"
+    },
+    "hasVariant[212-66075].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66075].image"
+    },
+    "hasVariant[212-66075].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=725]@data-family",
+      "evidence": "75|Medium-#E2AD56|pink"
+    },
+    "hasVariant[212-66075].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1465].url"
+    },
+    "hasVariant[212-66075].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66075].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66075].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=725]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66080].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=726]@data-sku"
+    },
+    "hasVariant[212-66080].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=726]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66080].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66080].gtin"
+    },
+    "hasVariant[212-66080].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66080].color"
+    },
+    "hasVariant[212-66080].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66080].image"
+    },
+    "hasVariant[212-66080].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=726]@data-family",
+      "evidence": "80|Medium-#E2AD56|yellow"
+    },
+    "hasVariant[212-66080].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1466].url"
+    },
+    "hasVariant[212-66080].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66080].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66080].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=726]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66085].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=727]@data-sku"
+    },
+    "hasVariant[212-66085].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=727]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66085].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66085].gtin"
+    },
+    "hasVariant[212-66085].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66085].color"
+    },
+    "hasVariant[212-66085].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66085].image"
+    },
+    "hasVariant[212-66085].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=727]@data-family",
+      "evidence": "85|Medium-#E2AD56|neutral"
+    },
+    "hasVariant[212-66085].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1467].url"
+    },
+    "hasVariant[212-66085].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66085].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66085].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=727]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66090].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=728]@data-sku"
+    },
+    "hasVariant[212-66090].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=728]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66090].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66090].gtin"
+    },
+    "hasVariant[212-66090].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66090].color"
+    },
+    "hasVariant[212-66090].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66090].image"
+    },
+    "hasVariant[212-66090].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=728]@data-family",
+      "evidence": "90|Medium-#E2AD56|olive"
+    },
+    "hasVariant[212-66090].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1468].url"
+    },
+    "hasVariant[212-66090].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66090].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66090].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=728]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66095].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=729]@data-sku"
+    },
+    "hasVariant[212-66095].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=729]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66095].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66095].gtin"
+    },
+    "hasVariant[212-66095].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66095].color"
+    },
+    "hasVariant[212-66095].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66095].image"
+    },
+    "hasVariant[212-66095].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=729]@data-family",
+      "evidence": "95|Medium-#E2AD56|pink"
+    },
+    "hasVariant[212-66095].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1469].url"
+    },
+    "hasVariant[212-66095].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66095].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66095].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=729]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66100].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=730]@data-sku"
+    },
+    "hasVariant[212-66100].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=730]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66100].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66100].gtin"
+    },
+    "hasVariant[212-66100].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66100].color"
+    },
+    "hasVariant[212-66100].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66100].image"
+    },
+    "hasVariant[212-66100].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=730]@data-family",
+      "evidence": "100|Medium-#E2AD56|yellow"
+    },
+    "hasVariant[212-66100].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1470].url"
+    },
+    "hasVariant[212-66100].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66100].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66100].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=730]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66105].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=731]@data-sku"
+    },
+    "hasVariant[212-66105].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=731]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66105].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66105].gtin"
+    },
+    "hasVariant[212-66105].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66105].color"
+    },
+    "hasVariant[212-66105].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66105].image"
+    },
+    "hasVariant[212-66105].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=731]@data-family",
+      "evidence": "105|Medium-#E2AD56|neutral"
+    },
+    "hasVariant[212-66105].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1471].url"
+    },
+    "hasVariant[212-66105].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66105].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66105].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=731]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66110].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=732]@data-sku"
+    },
+    "hasVariant[212-66110].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=732]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66110].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66110].gtin"
+    },
+    "hasVariant[212-66110].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66110].color"
+    },
+    "hasVariant[212-66110].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66110].image"
+    },
+    "hasVariant[212-66110].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=732]@data-family",
+      "evidence": "110|Medium-#E2AD56|olive"
+    },
+    "hasVariant[212-66110].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1472].url"
+    },
+    "hasVariant[212-66110].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66110].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66110].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=732]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66115].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=733]@data-sku"
+    },
+    "hasVariant[212-66115].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=733]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66115].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66115].gtin"
+    },
+    "hasVariant[212-66115].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66115].color"
+    },
+    "hasVariant[212-66115].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66115].image"
+    },
+    "hasVariant[212-66115].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=733]@data-family",
+      "evidence": "115|Medium-#E2AD56|pink"
+    },
+    "hasVariant[212-66115].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1473].url"
+    },
+    "hasVariant[212-66115].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66115].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66115].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=733]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66120].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=734]@data-sku"
+    },
+    "hasVariant[212-66120].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=734]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66120].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66120].gtin"
+    },
+    "hasVariant[212-66120].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66120].color"
+    },
+    "hasVariant[212-66120].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66120].image"
+    },
+    "hasVariant[212-66120].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=734]@data-family",
+      "evidence": "120|Medium-#E2AD56|neutral"
+    },
+    "hasVariant[212-66120].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1474].url"
+    },
+    "hasVariant[212-66120].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66120].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66120].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=734]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66125].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=735]@data-sku"
+    },
+    "hasVariant[212-66125].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=735]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66125].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66125].gtin"
+    },
+    "hasVariant[212-66125].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66125].color"
+    },
+    "hasVariant[212-66125].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66125].image"
+    },
+    "hasVariant[212-66125].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=735]@data-family",
+      "evidence": "125|Medium-#E2AD56|yellow"
+    },
+    "hasVariant[212-66125].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1475].url"
+    },
+    "hasVariant[212-66125].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66125].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66125].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=735]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66130].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=736]@data-sku"
+    },
+    "hasVariant[212-66130].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=736]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66130].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66130].gtin"
+    },
+    "hasVariant[212-66130].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66130].color"
+    },
+    "hasVariant[212-66130].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66130].image"
+    },
+    "hasVariant[212-66130].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=736]@data-family",
+      "evidence": "130|Medium-#E2AD56|pink"
+    },
+    "hasVariant[212-66130].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1476].url"
+    },
+    "hasVariant[212-66130].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66130].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66130].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=736]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66135].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=737]@data-sku"
+    },
+    "hasVariant[212-66135].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=737]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66135].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66135].gtin"
+    },
+    "hasVariant[212-66135].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66135].color"
+    },
+    "hasVariant[212-66135].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66135].image"
+    },
+    "hasVariant[212-66135].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=737]@data-family",
+      "evidence": "135|Tan-#C17C43|pink"
+    },
+    "hasVariant[212-66135].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1477].url"
+    },
+    "hasVariant[212-66135].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66135].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66135].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=737]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66140].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=738]@data-sku"
+    },
+    "hasVariant[212-66140].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=738]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66140].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66140].gtin"
+    },
+    "hasVariant[212-66140].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66140].color"
+    },
+    "hasVariant[212-66140].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66140].image"
+    },
+    "hasVariant[212-66140].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=738]@data-family",
+      "evidence": "140|Tan-#C17C43|yellow"
+    },
+    "hasVariant[212-66140].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1478].url"
+    },
+    "hasVariant[212-66140].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66140].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66140].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=738]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66145].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=739]@data-sku"
+    },
+    "hasVariant[212-66145].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=739]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66145].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66145].gtin"
+    },
+    "hasVariant[212-66145].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66145].color"
+    },
+    "hasVariant[212-66145].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66145].image"
+    },
+    "hasVariant[212-66145].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=739]@data-family",
+      "evidence": "145|Tan-#C17C43|neutral"
+    },
+    "hasVariant[212-66145].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1479].url"
+    },
+    "hasVariant[212-66145].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66145].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66145].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=739]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66150].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=740]@data-sku"
+    },
+    "hasVariant[212-66150].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=740]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66150].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66150].gtin"
+    },
+    "hasVariant[212-66150].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66150].color"
+    },
+    "hasVariant[212-66150].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66150].image"
+    },
+    "hasVariant[212-66150].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=740]@data-family",
+      "evidence": "150|Tan-#C17C43|pink"
+    },
+    "hasVariant[212-66150].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1480].url"
+    },
+    "hasVariant[212-66150].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66150].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66150].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=740]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66155].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=741]@data-sku"
+    },
+    "hasVariant[212-66155].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=741]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66155].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66155].gtin"
+    },
+    "hasVariant[212-66155].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66155].color"
+    },
+    "hasVariant[212-66155].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66155].image"
+    },
+    "hasVariant[212-66155].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=741]@data-family",
+      "evidence": "155|Tan-#C17C43|yellow"
+    },
+    "hasVariant[212-66155].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1481].url"
+    },
+    "hasVariant[212-66155].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66155].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66155].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=741]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66160].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=742]@data-sku"
+    },
+    "hasVariant[212-66160].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=742]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66160].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66160].gtin"
+    },
+    "hasVariant[212-66160].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66160].color"
+    },
+    "hasVariant[212-66160].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66160].image"
+    },
+    "hasVariant[212-66160].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=742]@data-family",
+      "evidence": "160|Tan-#C17C43|neutral"
+    },
+    "hasVariant[212-66160].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1482].url"
+    },
+    "hasVariant[212-66160].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66160].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66160].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=742]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66165].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=743]@data-sku"
+    },
+    "hasVariant[212-66165].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=743]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66165].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66165].gtin"
+    },
+    "hasVariant[212-66165].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66165].color"
+    },
+    "hasVariant[212-66165].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66165].image"
+    },
+    "hasVariant[212-66165].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=743]@data-family",
+      "evidence": "165|Tan-#C17C43|pink"
+    },
+    "hasVariant[212-66165].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1483].url"
+    },
+    "hasVariant[212-66165].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66165].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66165].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=743]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66170].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=744]@data-sku"
+    },
+    "hasVariant[212-66170].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=744]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66170].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66170].gtin"
+    },
+    "hasVariant[212-66170].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66170].color"
+    },
+    "hasVariant[212-66170].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66170].image"
+    },
+    "hasVariant[212-66170].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=744]@data-family",
+      "evidence": "170|Tan-#C17C43|pink"
+    },
+    "hasVariant[212-66170].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1484].url"
+    },
+    "hasVariant[212-66170].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66170].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66170].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=744]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66175].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=745]@data-sku"
+    },
+    "hasVariant[212-66175].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=745]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66175].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66175].gtin"
+    },
+    "hasVariant[212-66175].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66175].color"
+    },
+    "hasVariant[212-66175].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66175].image"
+    },
+    "hasVariant[212-66175].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=745]@data-family",
+      "evidence": "175|Tan-#C17C43|yellow"
+    },
+    "hasVariant[212-66175].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1485].url"
+    },
+    "hasVariant[212-66175].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66175].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66175].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=745]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66180].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=746]@data-sku"
+    },
+    "hasVariant[212-66180].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=746]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66180].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66180].gtin"
+    },
+    "hasVariant[212-66180].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66180].color"
+    },
+    "hasVariant[212-66180].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66180].image"
+    },
+    "hasVariant[212-66180].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=746]@data-family",
+      "evidence": "180|Tan-#C17C43|yellow"
+    },
+    "hasVariant[212-66180].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1486].url"
+    },
+    "hasVariant[212-66180].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66180].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66180].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=746]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66185].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=747]@data-sku"
+    },
+    "hasVariant[212-66185].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=747]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66185].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66185].gtin"
+    },
+    "hasVariant[212-66185].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66185].color"
+    },
+    "hasVariant[212-66185].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66185].image"
+    },
+    "hasVariant[212-66185].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=747]@data-family",
+      "evidence": "185|Tan-#C17C43|neutral"
+    },
+    "hasVariant[212-66185].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1487].url"
+    },
+    "hasVariant[212-66185].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66185].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66185].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=747]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66190].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=748]@data-sku"
+    },
+    "hasVariant[212-66190].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=748]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66190].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66190].gtin"
+    },
+    "hasVariant[212-66190].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66190].color"
+    },
+    "hasVariant[212-66190].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66190].image"
+    },
+    "hasVariant[212-66190].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=748]@data-family",
+      "evidence": "190|Tan-#C17C43|pink"
+    },
+    "hasVariant[212-66190].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1488].url"
+    },
+    "hasVariant[212-66190].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66190].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66190].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=748]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66195].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=749]@data-sku"
+    },
+    "hasVariant[212-66195].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=749]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66195].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66195].gtin"
+    },
+    "hasVariant[212-66195].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66195].color"
+    },
+    "hasVariant[212-66195].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66195].image"
+    },
+    "hasVariant[212-66195].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=749]@data-family",
+      "evidence": "195|Deep-#915422|yellow"
+    },
+    "hasVariant[212-66195].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1489].url"
+    },
+    "hasVariant[212-66195].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66195].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66195].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=749]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66200].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=750]@data-sku"
+    },
+    "hasVariant[212-66200].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=750]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66200].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66200].gtin"
+    },
+    "hasVariant[212-66200].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66200].color"
+    },
+    "hasVariant[212-66200].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66200].image"
+    },
+    "hasVariant[212-66200].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=750]@data-family",
+      "evidence": "200|Deep-#915422|neutral"
+    },
+    "hasVariant[212-66200].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1490].url"
+    },
+    "hasVariant[212-66200].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66200].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66200].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=750]@data-qty",
+      "evidence": "data-qty=\"0\""
+    },
+    "hasVariant[212-66205].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=751]@data-sku"
+    },
+    "hasVariant[212-66205].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=751]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66205].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66205].gtin"
+    },
+    "hasVariant[212-66205].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66205].color"
+    },
+    "hasVariant[212-66205].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66205].image"
+    },
+    "hasVariant[212-66205].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=751]@data-family",
+      "evidence": "205|Deep-#915422|pink"
+    },
+    "hasVariant[212-66205].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1491].url"
+    },
+    "hasVariant[212-66205].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66205].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66205].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=751]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66210].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=752]@data-sku"
+    },
+    "hasVariant[212-66210].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=752]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66210].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66210].gtin"
+    },
+    "hasVariant[212-66210].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66210].color"
+    },
+    "hasVariant[212-66210].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66210].image"
+    },
+    "hasVariant[212-66210].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=752]@data-family",
+      "evidence": "210|Deep-#915422|yellow"
+    },
+    "hasVariant[212-66210].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1492].url"
+    },
+    "hasVariant[212-66210].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66210].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66210].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=752]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66215].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=753]@data-sku"
+    },
+    "hasVariant[212-66215].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=753]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66215].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66215].gtin"
+    },
+    "hasVariant[212-66215].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66215].color"
+    },
+    "hasVariant[212-66215].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66215].image"
+    },
+    "hasVariant[212-66215].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=753]@data-family",
+      "evidence": "215|Deep-#915422|yellow"
+    },
+    "hasVariant[212-66215].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1493].url"
+    },
+    "hasVariant[212-66215].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66215].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66215].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=753]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66220].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=754]@data-sku"
+    },
+    "hasVariant[212-66220].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=754]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66220].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66220].gtin"
+    },
+    "hasVariant[212-66220].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66220].color"
+    },
+    "hasVariant[212-66220].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66220].image"
+    },
+    "hasVariant[212-66220].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=754]@data-family",
+      "evidence": "220|Deep-#915422|neutral"
+    },
+    "hasVariant[212-66220].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1494].url"
+    },
+    "hasVariant[212-66220].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66220].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66220].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=754]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66225].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=755]@data-sku"
+    },
+    "hasVariant[212-66225].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=755]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66225].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66225].gtin"
+    },
+    "hasVariant[212-66225].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66225].color"
+    },
+    "hasVariant[212-66225].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66225].image"
+    },
+    "hasVariant[212-66225].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=755]@data-family",
+      "evidence": "225|Deep-#915422|pink"
+    },
+    "hasVariant[212-66225].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1495].url"
+    },
+    "hasVariant[212-66225].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66225].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66225].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=755]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66230].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=756]@data-sku"
+    },
+    "hasVariant[212-66230].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=756]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66230].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66230].gtin"
+    },
+    "hasVariant[212-66230].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66230].color"
+    },
+    "hasVariant[212-66230].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66230].image"
+    },
+    "hasVariant[212-66230].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=756]@data-family",
+      "evidence": "230|Deep-#915422|yellow"
+    },
+    "hasVariant[212-66230].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1496].url"
+    },
+    "hasVariant[212-66230].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66230].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66230].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=756]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66235].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=757]@data-sku"
+    },
+    "hasVariant[212-66235].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=757]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66235].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66235].gtin"
+    },
+    "hasVariant[212-66235].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66235].color"
+    },
+    "hasVariant[212-66235].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66235].image"
+    },
+    "hasVariant[212-66235].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=757]@data-family",
+      "evidence": "235|Deep-#915422|neutral"
+    },
+    "hasVariant[212-66235].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1497].url"
+    },
+    "hasVariant[212-66235].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66235].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66235].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=757]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66240].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=758]@data-sku"
+    },
+    "hasVariant[212-66240].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=758]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66240].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66240].gtin"
+    },
+    "hasVariant[212-66240].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66240].color"
+    },
+    "hasVariant[212-66240].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66240].image"
+    },
+    "hasVariant[212-66240].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=758]@data-family",
+      "evidence": "240|Deep-#915422|pink"
+    },
+    "hasVariant[212-66240].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1498].url"
+    },
+    "hasVariant[212-66240].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66240].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66240].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=758]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66245].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=759]@data-sku"
+    },
+    "hasVariant[212-66245].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=759]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66245].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66245].gtin"
+    },
+    "hasVariant[212-66245].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66245].color"
+    },
+    "hasVariant[212-66245].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66245].image"
+    },
+    "hasVariant[212-66245].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=759]@data-family",
+      "evidence": "245|Deep-#915422|neutral"
+    },
+    "hasVariant[212-66245].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1499].url"
+    },
+    "hasVariant[212-66245].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66245].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66245].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=759]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "hasVariant[212-66250].sku": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=760]@data-sku"
+    },
+    "hasVariant[212-66250].name": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=760]@title",
+      "note": "product name + \" - Shade \" + the shade label shown in the picker"
+    },
+    "hasVariant[212-66250].gtin": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66250].gtin"
+    },
+    "hasVariant[212-66250].color": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66250].color"
+    },
+    "hasVariant[212-66250].image": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "jsonld:ProductGroup.hasVariant[sku=212-66250].image"
+    },
+    "hasVariant[212-66250].additionalProperty[Undertone]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-color-container[data-shade=760]@data-family",
+      "evidence": "250|Deep-#915422|neutral"
+    },
+    "hasVariant[212-66250].url": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "script:usedProductsData[1500].url"
+    },
+    "hasVariant[212-66250].offers.price": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66250].offers.priceCurrency": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.price-box .price (currency symbol)",
+      "evidence": "$45"
+    },
+    "hasVariant[212-66250].offers.availability": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:div.amconf-image-container[data-id=760]@data-qty",
+      "evidence": "data-qty=\"1\""
+    },
+    "BreadcrumbList.itemListElement[1]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.breadcrumbs li"
+    },
+    "BreadcrumbList.itemListElement[2]": {
+      "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+      "method": "dom:.breadcrumbs li"
+    }
+  }
+}

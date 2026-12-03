@@ -1,0 +1,71 @@
+# Fields the gap report checks for every product × market.
+# level: required | recommended | optional   (the headline counts "required" only)
+# schema.org rows check the JSON-LD on the page; Merchant Center and Conversational rows check whether
+# the public page gives the value the feed needs (the feed itself isn't public).
+# Sources read 3 Dec 2026:
+#   SD-variants  https://developers.google.com/search/docs/appearance/structured-data/product-variants
+#   SD-merchant  https://developers.google.com/search/docs/appearance/structured-data/merchant-listing
+#   SD-snippet   https://developers.google.com/search/docs/appearance/structured-data/product-snippet
+#   SD-return    https://developers.google.com/search/docs/appearance/structured-data/return-policy
+#   SD-shipping  https://developers.google.com/search/docs/appearance/structured-data/shipping-policy
+#   MC-spec      https://support.google.com/merchants/answer/7052112
+#   MC-conv      https://support.google.com/merchants/answer/17085370
+docs:
+  SD-variants: https://developers.google.com/search/docs/appearance/structured-data/product-variants
+  SD-merchant: https://developers.google.com/search/docs/appearance/structured-data/merchant-listing
+  SD-snippet: https://developers.google.com/search/docs/appearance/structured-data/product-snippet
+  SD-return: https://developers.google.com/search/docs/appearance/structured-data/return-policy
+  SD-shipping: https://developers.google.com/search/docs/appearance/structured-data/shipping-policy
+  MC-spec: https://support.google.com/merchants/answer/7052112
+  MC-conv: https://support.google.com/merchants/answer/17085370
+
+fields:
+  # --- schema.org (JSON-LD on the page) ---
+  - {id: sd_productgroup, group: schema.org, field: "ProductGroup", level: required, doc: SD-variants,
+     note: "Needed to describe 50 shades as variants of one product."}
+  - {id: sd_name, group: schema.org, field: "name", level: required, doc: SD-merchant}
+  - {id: sd_image, group: schema.org, field: "image", level: required, doc: SD-merchant}
+  - {id: sd_variants, group: schema.org, field: "hasVariant (one Product per shade)", level: recommended, doc: SD-variants}
+  - {id: sd_variesby, group: schema.org, field: "variesBy", level: recommended, doc: SD-variants}
+  - {id: sd_variant_id, group: schema.org, field: "variant sku / gtin", level: required, doc: SD-variants}
+  - {id: sd_color, group: schema.org, field: "variant color", level: recommended, doc: SD-merchant}
+  - {id: sd_gtin, group: schema.org, field: "variant gtin", level: recommended, doc: SD-merchant}
+  - {id: sd_variant_url, group: schema.org, field: "variant url", level: recommended, doc: SD-variants}
+  - {id: sd_offer, group: schema.org, field: "Offer", level: required, doc: SD-merchant}
+  - {id: sd_price, group: schema.org, field: "Offer.price + priceCurrency", level: required, doc: SD-merchant}
+  - {id: sd_availability, group: schema.org, field: "Offer.availability", level: recommended, doc: SD-merchant}
+  - {id: sd_rating, group: schema.org, field: "AggregateRating", level: recommended, doc: SD-snippet}
+  - {id: sd_return, group: schema.org, field: "MerchantReturnPolicy", level: recommended, doc: SD-return}
+  - {id: sd_shipping, group: schema.org, field: "OfferShippingDetails", level: recommended, doc: SD-shipping}
+  - {id: sd_breadcrumb, group: schema.org, field: "BreadcrumbList", level: recommended, doc: SD-merchant}
+  - {id: sd_brand, group: schema.org, field: "Brand", level: recommended, doc: SD-merchant}
+  - {id: sd_description, group: schema.org, field: "description", level: recommended, doc: SD-merchant}
+
+  # --- Merchant Center (is the value on the page?) ---
+  - {id: mc_id, group: Merchant Center, field: "id", level: required, doc: MC-spec}
+  - {id: mc_item_group_id, group: Merchant Center, field: "item_group_id", level: required, doc: MC-spec}
+  - {id: mc_title, group: Merchant Center, field: "title", level: required, doc: MC-spec}
+  - {id: mc_description, group: Merchant Center, field: "description", level: required, doc: MC-spec}
+  - {id: mc_link, group: Merchant Center, field: "link (per shade)", level: required, doc: MC-spec}
+  - {id: mc_price, group: Merchant Center, field: "price", level: required, doc: MC-spec}
+  - {id: mc_availability, group: Merchant Center, field: "availability", level: required, doc: MC-spec}
+  - {id: mc_gtin, group: Merchant Center, field: "gtin", level: required, doc: MC-spec,
+     note: "Required for products that have one; don't guess."}
+  - {id: mc_color, group: Merchant Center, field: "color / shade", level: recommended, doc: MC-spec,
+     note: "Numbers aren't accepted as color."}
+  - {id: mc_detail_finish, group: Merchant Center, field: "product_detail: finish", level: recommended, doc: MC-spec}
+  - {id: mc_detail_coverage, group: Merchant Center, field: "product_detail: coverage", level: recommended, doc: MC-spec}
+  - {id: mc_detail_skin, group: Merchant Center, field: "product_detail: skin type", level: recommended, doc: MC-spec}
+  - {id: mc_detail_undertone, group: Merchant Center, field: "product_detail: undertone", level: recommended, doc: MC-spec}
+
+  # --- Conversational attributes ---
+  - {id: cv_qa, group: Conversational, field: "question_and_answer", level: optional, doc: MC-conv}
+  - {id: cv_variant_option, group: Conversational, field: "variant_option", level: optional, doc: MC-conv}
+  - {id: cv_related, group: Conversational, field: "related_product", level: optional, doc: MC-conv}
+  - {id: cv_document, group: Conversational, field: "document_link", level: optional, doc: MC-conv}
+  - {id: cv_group_title, group: Conversational, field: "item_group_title", level: optional, doc: MC-conv}
+
+  # --- Consistency (same fact stated differently) ---
+  - {id: x_reviews, group: Consistency, field: "rating and review count across markets", level: recommended, doc: SD-snippet,
+     note: "Same product, same reviews widget: counts should match or the difference should be explained."}
+  - {id: x_copy, group: Consistency, field: "finish / coverage stated the same everywhere on the page", level: recommended, doc: MC-spec}

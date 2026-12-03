@@ -1,0 +1,3817 @@
+{
+ "generated_at": "2026-12-03T20:59:18Z",
+ "headline": {
+  "cells": 5,
+  "required": 70,
+  "present_before": 48,
+  "present_after": 68,
+  "inconsistent_before": 7
+ },
+ "crawl": {
+  "started_at": "2026-12-03T20:57:39Z",
+  "finished_at": "2026-12-03T20:59:18Z",
+  "duration_s": 98.9,
+  "mode": "live",
+  "navigations": 12,
+  "robots_status": 200,
+  "pages": [
+   {
+    "key": "wult-classic-us",
+    "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:57:52Z"
+   },
+   {
+    "key": "wult-classic-uk",
+    "url": "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:01Z"
+   },
+   {
+    "key": "wult-classic-de",
+    "url": "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:09Z"
+   },
+   {
+    "key": "wult-glow-us",
+    "url": "https://www.ilmakiage.com/im212-220000-woke-up-like-this",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:18Z"
+   },
+   {
+    "key": "wult-glow-uk",
+    "url": "https://www.ilmakiage.com/uk/im212-220000-woke-up-like-this",
+    "status": 404,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:25Z"
+   },
+   {
+    "key": "wult-glow-de",
+    "url": "https://www.ilmakiage.com/de/im212-220000-woke-up-like-this",
+    "status": 404,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:32Z"
+   },
+   {
+    "key": "after-party-us",
+    "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:42Z"
+   },
+   {
+    "key": "after-party-uk",
+    "url": "https://www.ilmakiage.com/uk/212-88105-after-party",
+    "status": 404,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:49Z"
+   },
+   {
+    "key": "after-party-de",
+    "url": "https://www.ilmakiage.com/de/212-88105-after-party",
+    "status": 404,
+    "error": null,
+    "fetched_at": "2026-12-03T20:58:56Z"
+   },
+   {
+    "key": "faq-us",
+    "url": "https://www.ilmakiage.com/faq",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:59:03Z"
+   },
+   {
+    "key": "faq-uk",
+    "url": "https://www.ilmakiage.com/uk/faq",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:59:10Z"
+   },
+   {
+    "key": "faq-de",
+    "url": "https://www.ilmakiage.com/de/faq",
+    "status": 200,
+    "error": null,
+    "fetched_at": "2026-12-03T20:59:18Z"
+   }
+  ],
+  "blocked_count": 321
+ },
+ "cells": [
+  {
+   "product": "wult-classic",
+   "market": "US",
+   "url": "https://www.ilmakiage.com/im212-600000-woke-up-like-this",
+   "status": 200,
+   "error": null,
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "present",
+     "evidence": "ProductGroup with productGroupID IM212-600000",
+     "after": "present",
+     "after_note": "ProductGroup with productGroupID IM212-600000",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "present",
+     "evidence": "name: Woke Up Like This Classic Foundation (Series CL)",
+     "after": "present",
+     "after_note": "name: Woke Up Like This Classic Foundation (Series CL)",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "present",
+     "evidence": "image: [{'@type': 'ImageObject', 'url': 'https://media.ilmakiage.com/media/catalog/prod",
+     "after": "present",
+     "after_note": "image: https://media.ilmakiage.com/media/catalog/product/o/g/og-img-template-wult.png",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 variants = 50 shades in the picker",
+     "after": "present",
+     "after_note": "50 variants = 50 shades in the picker",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "variesBy ['https://schema.org/color']",
+     "after": "present",
+     "after_note": "variesBy ['https://schema.org/color']",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 variants have sku or gtin",
+     "after": "present",
+     "after_note": "50 of 50 variants have sku or gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 variants have color",
+     "after": "present",
+     "after_note": "50 of 50 variants have color",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 variants have gtin",
+     "after": "present",
+     "after_note": "50 of 50 variants have gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "50 variant URLs differ from the shade URL the page publishes, e.g. https://www.ilmakiage.com/im212-600000-woke-up-like-this?shade=212-66010 vs https://www.ilmakiage.com/212-66010-woke-up-like-this",
+     "after": "present",
+     "after_note": "50 of 50 variants have url",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 variants have an Offer",
+     "after": "present",
+     "after_note": "50 of 50 variants have an Offer",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "present",
+     "evidence": "45 USD matches the page price",
+     "after": "present",
+     "after_note": "45 USD matches the page price",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "markup availability matches the page for all 50 shades",
+     "after": "present",
+     "after_note": "markup availability matches the page for all 50 shades",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 4.3 / 1,236,684 reviews, markup has no AggregateRating",
+     "after": "present",
+     "after_note": "ratingValue 4.3, 1236684 reviews",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no MerchantReturnPolicy (product or organisation level)",
+     "after": "present",
+     "after_note": "90 days, FreeReturn",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no OfferShippingDetails; organisation-level ShippingService \"US standard shipping\" only",
+     "after": "present",
+     "after_note": "OfferShippingDetails on the Offers",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "Home › Woke Up Like This Classic Foundation",
+     "after": "present",
+     "after_note": "Home › Woke Up Like This Classic Foundation",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "brand: IL MAKIAGE",
+     "after": "present",
+     "after_note": "brand: IL MAKIAGE",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "description: Woke Up Like This Classic (Series CL) is a makeup-skincare hybrid liquid foundation with medium-to-h",
+     "after": "present",
+     "after_note": "description: Woke Up Like This is a powerful, streak-free foundation that smoothes and evens the skin with an adv",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades show a SKU",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "present",
+     "evidence": "IM212-600000 (dom:section.encore-helper@data-sku)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "present",
+     "evidence": "WOKE UP LIKE THIS Flawless Base Foundation Series CL, Original Natural Matte",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "present",
+     "evidence": "Woke Up Like This is a powerful, streak-free foundation that smoothes and evens the skin w…",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades have their own URL",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "present",
+     "evidence": "$45",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "present",
+     "evidence": "49 of 50 shades in stock",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades have a GTIN in markup",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "shades are labelled by number (5, 10, 15, 20 …); Google doesn't accept numbers as color · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: shade label is \"5\"; Google doesn't accept numbers as color. Needs a shade name from the merchant, or leave color empty and rely on variant_option",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Natural-matte\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Buildable medium-to-high\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "skin type not stated on the page",
+     "after": "missing",
+     "after_note": "not in product_detail: not stated on the page",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 shades show an undertone (swatch data-family)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "present",
+     "evidence": "13 Q&As on the page",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "present",
+     "evidence": "50 shades in the picker",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no related-product relationship with an id or GTIN on the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no related-product facts on the page with an id or GTIN; merchant decision",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no PDF linked from the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no PDF (ingredient list, SDS) linked from the page",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "present",
+     "evidence": "Woke Up Like This Classic Foundation (Series CL)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "US: 4.3 ★, 1,236,684 reviews; UK: 4.3 ★, 1,236,684 reviews; DE: 4.5 ★, 852,134 reviews · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "inconsistent",
+     "after_note": "the kit copies each market's own figures; the difference stays visible",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "finish and coverage agree wherever they're stated",
+     "after": "present",
+     "after_note": "content fix on the page; the kit uses the product-details bullet",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/wult-classic-us.json",
+     "field": "OfferShippingDetails.deliveryTime.handlingTime",
+     "reason": "handling time (days before dispatch) is not stated on the FAQ page"
+    },
+    {
+     "where": "jsonld/wult-classic-us.json",
+     "field": "additionalProperty Skin type",
+     "reason": "the page names no skin types (it says \"all skin tones\", which is about shade range)"
+    }
+   ],
+   "validation": {
+    "vocabulary": [],
+    "google": [
+     {
+      "level": "warning",
+      "path": "OfferShippingDetails[https://www.ilmakiage.com/faq#shipping-us].deliveryTime",
+      "message": "handlingTime recommended"
+     }
+    ],
+    "errors": 0,
+    "warnings": 1
+   }
+  },
+  {
+   "product": "wult-classic",
+   "market": "UK",
+   "url": "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",
+   "status": 200,
+   "error": null,
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Product or ProductGroup markup (types on page: Organization) · Needed to describe 50 shades as variants of one product.",
+     "after": "present",
+     "after_note": "ProductGroup with productGroupID IM212-600000",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "name: WOKE UP LIKE THIS Flawless Base Foundation",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "image: https://media.ilmakiage.com/media/catalog/product/cache/3/image/300x300/9df78eab33525d08d6e5fb8d2713",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 50 shades, markup has no variants",
+     "after": "present",
+     "after_note": "50 variants = 50 shades in the picker",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variesBy",
+     "after": "present",
+     "after_note": "variesBy ['https://schema.org/color']",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have sku or gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have color",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have url",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Offer in the markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have an Offer",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Offer price",
+     "after": "present",
+     "after_note": "39 GBP matches the page price",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no availability in the markup",
+     "after": "present",
+     "after_note": "markup availability matches the page for all 50 shades",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 4.3 / 1,236,684 reviews, markup has no AggregateRating",
+     "after": "present",
+     "after_note": "ratingValue 4.3, 1236684 reviews",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no MerchantReturnPolicy (product or organisation level)",
+     "after": "present",
+     "after_note": "60 days, FreeReturn",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no shipping markup",
+     "after": "present",
+     "after_note": "OfferShippingDetails on the Offers",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no BreadcrumbList; page shows Home › WOKE UP LIKE THIS",
+     "after": "present",
+     "after_note": "Home › WOKE UP LIKE THIS",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "brand: IL MAKIAGE",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "description: Woke Up Like This is a powerful, streak-free foundation that smoothes and evens the skin with an adv",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades show a SKU",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "present",
+     "evidence": "IM212-600000 (dom:section.encore-helper@data-sku)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "present",
+     "evidence": "WOKE UP LIKE THIS Flawless Base Foundation",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "present",
+     "evidence": "Woke Up Like This is a powerful, streak-free foundation that smoothes and evens the skin w…",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades have their own URL",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "present",
+     "evidence": "£39",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades in stock",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no GTIN on this page · Required for products that have one; don't guess.",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "shades are labelled by number (5, 10, 15, 20 …); Google doesn't accept numbers as color · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: shade label is \"5\"; Google doesn't accept numbers as color. Needs a shade name from the merchant, or leave color empty and rely on variant_option",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Natural-matte\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Buildable medium-to-high\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "skin type not stated on the page",
+     "after": "missing",
+     "after_note": "not in product_detail: not stated on the page",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 shades show an undertone (swatch data-family)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no FAQ on the product page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: the product page has no FAQ",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "present",
+     "evidence": "50 shades in the picker",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no related-product relationship with an id or GTIN on the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no related-product facts on the page with an id or GTIN; merchant decision",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no PDF linked from the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no PDF (ingredient list, SDS) linked from the page",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "present",
+     "evidence": "WOKE UP LIKE THIS Flawless Base Foundation",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "UK: 4.3 ★, 1,236,684 reviews; US: 4.3 ★, 1,236,684 reviews; DE: 4.5 ★, 852,134 reviews · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "inconsistent",
+     "after_note": "the kit copies each market's own figures; the difference stays visible",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "finish and coverage agree wherever they're stated",
+     "after": "present",
+     "after_note": "content fix on the page; the kit uses the product-details bullet",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/wult-classic-uk.json",
+     "field": "OfferShippingDetails.deliveryTime.handlingTime",
+     "reason": "handling time (days before dispatch) is not stated on the FAQ page"
+    },
+    {
+     "where": "jsonld/wult-classic-uk.json",
+     "field": "additionalProperty Skin type",
+     "reason": "the page names no skin types (it says \"all skin tones\", which is about shade range)"
+    }
+   ],
+   "validation": {
+    "vocabulary": [],
+    "google": [
+     {
+      "level": "warning",
+      "path": "OfferShippingDetails[https://www.ilmakiage.com/uk/faq#shipping-gb].deliveryTime",
+      "message": "handlingTime recommended"
+     }
+    ],
+    "errors": 0,
+    "warnings": 1
+   }
+  },
+  {
+   "product": "wult-classic",
+   "market": "DE",
+   "url": "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",
+   "status": 200,
+   "error": null,
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Product or ProductGroup markup (types on page: Organization) · Needed to describe 50 shades as variants of one product.",
+     "after": "present",
+     "after_note": "ProductGroup with productGroupID IM212-600000",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "name: WOKE UP LIKE THIS Flawless Base Foundation",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "image: https://media.ilmakiage.com/media/catalog/product/cache/4/image/300x300/9df78eab33525d08d6e5fb8d2713",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 50 shades, markup has no variants",
+     "after": "present",
+     "after_note": "50 variants = 50 shades in the picker",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variesBy",
+     "after": "present",
+     "after_note": "variesBy ['https://schema.org/color']",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have sku or gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have color",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have url",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Offer in the markup",
+     "after": "present",
+     "after_note": "50 of 50 variants have an Offer",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Offer price",
+     "after": "present",
+     "after_note": "49 EUR matches the page price",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no availability in the markup",
+     "after": "present",
+     "after_note": "markup availability matches the page for all 50 shades",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 4.5 / 852,134 reviews, markup has no AggregateRating",
+     "after": "present",
+     "after_note": "ratingValue 4.5, 852134 reviews",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no MerchantReturnPolicy (product or organisation level)",
+     "after": "present",
+     "after_note": "60 days, FreeReturn",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no shipping markup",
+     "after": "missing",
+     "after_note": "no shipping markup",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no BreadcrumbList; page shows Startseite › WOKE UP LIKE THIS",
+     "after": "present",
+     "after_note": "Startseite › WOKE UP LIKE THIS",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "brand: IL MAKIAGE",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "description: Woke Up Like This ist eine hochwirksame Foundation, die dank einer fortschrittlichen und innovativen",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades show a SKU",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "present",
+     "evidence": "IM212-600000 (dom:section.encore-helper@data-sku)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "present",
+     "evidence": "WOKE UP LIKE THIS Flawless Base Foundation",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "present",
+     "evidence": "Woke Up Like This ist eine hochwirksame Foundation, die dank einer fortschrittlichen und i…",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades have their own URL",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "present",
+     "evidence": "49€",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades in stock",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no GTIN on this page · Required for products that have one; don't guess.",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "shades are labelled by number (5, 10, 15, 20 …); Google doesn't accept numbers as color · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: shade label is \"5\"; Google doesn't accept numbers as color. Needs a shade name from the merchant, or leave color empty and rely on variant_option",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Natürliches, mattes\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Mehrfach auftragbare, mittlere bis starke\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"alle\"",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 shades show an undertone (swatch data-family)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no FAQ on the product page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: the product page has no FAQ",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "present",
+     "evidence": "50 shades in the picker",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no related-product relationship with an id or GTIN on the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no related-product facts on the page with an id or GTIN; merchant decision",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no PDF linked from the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no PDF (ingredient list, SDS) linked from the page",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "present",
+     "evidence": "WOKE UP LIKE THIS Flawless Base Foundation",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "DE: 4.5 ★, 852,134 reviews; US: 4.3 ★, 1,236,684 reviews; UK: 4.3 ★, 1,236,684 reviews · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "inconsistent",
+     "after_note": "the kit copies each market's own figures; the difference stays visible",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "finish and coverage agree wherever they're stated",
+     "after": "present",
+     "after_note": "content fix on the page; the kit uses the product-details bullet",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/wult-classic-de.json",
+     "field": "OfferShippingDetails",
+     "reason": "left out: Google requires deliveryTime, and the answer to \"WELCHE VERSANDOPTIONEN BIETET IHR IN DEUTSCHLAND AN?\" gives the delivery time for Österreich, not Deutschland: check the copy before using it."
+    }
+   ],
+   "validation": {
+    "vocabulary": [],
+    "google": [],
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "product": "wult-glow",
+   "market": "US",
+   "url": "https://www.ilmakiage.com/im212-220000-woke-up-like-this",
+   "status": 200,
+   "error": null,
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "present",
+     "evidence": "ProductGroup with productGroupID IM212-220000",
+     "after": "present",
+     "after_note": "ProductGroup with productGroupID IM212-220000",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "present",
+     "evidence": "name: Woke Up Like This Foundation (Series GL)",
+     "after": "present",
+     "after_note": "name: Woke Up Like This Foundation (Series GL)",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "present",
+     "evidence": "image: [{'@type': 'ImageObject', 'url': 'https://media.ilmakiage.com/media/catalog/prod",
+     "after": "present",
+     "after_note": "image: https://media.ilmakiage.com/media/catalog/product/o/g/og-img-template-wult-lumi.png",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 variants = 50 shades in the picker",
+     "after": "present",
+     "after_note": "50 variants = 50 shades in the picker",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "variesBy ['https://schema.org/color']",
+     "after": "present",
+     "after_note": "variesBy ['https://schema.org/color']",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 variants have sku or gtin",
+     "after": "present",
+     "after_note": "50 of 50 variants have sku or gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 variants have color",
+     "after": "present",
+     "after_note": "50 of 50 variants have color",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 variants have gtin",
+     "after": "present",
+     "after_note": "50 of 50 variants have gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "50 variant URLs differ from the shade URL the page publishes, e.g. https://www.ilmakiage.com/im212-220000-woke-up-like-this?shade=212-22005 vs https://www.ilmakiage.com/212-22005-woke-up-like-this",
+     "after": "present",
+     "after_note": "50 of 50 variants have url",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 variants have an Offer",
+     "after": "present",
+     "after_note": "50 of 50 variants have an Offer",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "present",
+     "evidence": "45 USD matches the page price",
+     "after": "present",
+     "after_note": "45 USD matches the page price",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "markup availability matches the page for all 50 shades",
+     "after": "present",
+     "after_note": "markup availability matches the page for all 50 shades",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 4.2 / 7,383 reviews, markup has no AggregateRating",
+     "after": "present",
+     "after_note": "ratingValue 4.2, 7383 reviews",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no MerchantReturnPolicy (product or organisation level)",
+     "after": "present",
+     "after_note": "90 days, FreeReturn",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no OfferShippingDetails; organisation-level ShippingService \"US standard shipping\" only",
+     "after": "present",
+     "after_note": "OfferShippingDetails on the Offers",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "Home › Woke Up Like This Foundation (Series GL)",
+     "after": "present",
+     "after_note": "Home › Woke Up Like This Foundation (Series GL)",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "brand: IL MAKIAGE",
+     "after": "present",
+     "after_note": "brand: IL MAKIAGE",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "description: Woke Up Like This (Series GL) is a makeup-skincare hybrid liquid foundation with an ultra-fluid text",
+     "after": "present",
+     "after_note": "description: Woke Up Like This Foundation delivers flawless, nourished, and youthful looking skin with a cutting-",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades show a SKU",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "present",
+     "evidence": "IM212-220000 (dom:section.encore-helper@data-sku)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "present",
+     "evidence": "WOKE UP LIKE THIS Flawless Base Foundation Series GL, Radiant Glow",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "present",
+     "evidence": "Woke Up Like This Foundation delivers flawless, nourished, and youthful looking skin with …",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades have their own URL",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "present",
+     "evidence": "$45",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades in stock",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "present",
+     "evidence": "50 of 50 shades have a GTIN in markup",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "shades are labelled by number (5, 10, 15, 20 …); Google doesn't accept numbers as color · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: shade label is \"5\"; Google doesn't accept numbers as color. Needs a shade name from the merchant, or leave color empty and rely on variant_option",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Radiant dewy\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Buildable light-to-medium\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "skin type not stated on the page",
+     "after": "missing",
+     "after_note": "not in product_detail: not stated on the page",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "50 of 50 shades show an undertone (swatch data-family)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "present",
+     "evidence": "13 Q&As on the page",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "present",
+     "evidence": "50 shades in the picker",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no related-product relationship with an id or GTIN on the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no related-product facts on the page with an id or GTIN; merchant decision",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no PDF linked from the page",
+     "after": "missing",
+     "after_note": "0 of 50 rows filled; TODO: no PDF (ingredient list, SDS) linked from the page",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "present",
+     "evidence": "Woke Up Like This Foundation (Series GL)",
+     "after": "present",
+     "after_note": "50 of 50 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "n/a",
+     "evidence": "no other live market page for this product · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "n/a",
+     "after_note": "the kit copies each market's own figures; the difference stays visible",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "finish stated as \"Radiant dewy\" and \"Radiant glow\"",
+     "after": "inconsistent",
+     "after_note": "content fix on the page; the kit uses the product-details bullet",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/wult-glow-us.json",
+     "field": "OfferShippingDetails.deliveryTime.handlingTime",
+     "reason": "handling time (days before dispatch) is not stated on the FAQ page"
+    },
+    {
+     "where": "jsonld/wult-glow-us.json",
+     "field": "additionalProperty Skin type",
+     "reason": "the page names no skin types (it says \"all skin tones\", which is about shade range)"
+    }
+   ],
+   "validation": {
+    "vocabulary": [],
+    "google": [
+     {
+      "level": "warning",
+      "path": "OfferShippingDetails[https://www.ilmakiage.com/faq#shipping-us].deliveryTime",
+      "message": "handlingTime recommended"
+     }
+    ],
+    "errors": 0,
+    "warnings": 1
+   }
+  },
+  {
+   "product": "wult-glow",
+   "market": "UK",
+   "url": "https://www.ilmakiage.com/uk/im212-220000-woke-up-like-this",
+   "status": 404,
+   "error": "HTTP 404",
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Needed to describe 50 shades as variants of one product.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Required for products that have one; don't guess.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/wult-glow-uk.json",
+     "field": "(page)",
+     "reason": "No live page to describe: HTTP 404"
+    }
+   ],
+   "validation": null
+  },
+  {
+   "product": "wult-glow",
+   "market": "DE",
+   "url": "https://www.ilmakiage.com/de/im212-220000-woke-up-like-this",
+   "status": 404,
+   "error": "HTTP 404",
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Needed to describe 50 shades as variants of one product.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Required for products that have one; don't guess.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/wult-glow-de.json",
+     "field": "(page)",
+     "reason": "No live page to describe: HTTP 404"
+    }
+   ],
+   "validation": null
+  },
+  {
+   "product": "after-party",
+   "market": "US",
+   "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
+   "status": 200,
+   "error": null,
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Product or ProductGroup markup (types on page: Organization) · Needed to describe 50 shades as variants of one product.",
+     "after": "present",
+     "after_note": "ProductGroup with productGroupID IM212-99000",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "name: AFTER PARTY Next Gen Full Coverage Foundation",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "image: https://media.ilmakiage.com/media/catalog/product/cache/1/image/300x300/9df78eab33525d08d6e5fb8d2713",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 49 shades, markup has no variants",
+     "after": "present",
+     "after_note": "49 variants = 49 shades in the picker",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variesBy",
+     "after": "present",
+     "after_note": "variesBy ['https://schema.org/color']",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "49 of 49 variants have sku or gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "present",
+     "after_note": "49 of 49 variants have color",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "missing",
+     "after_note": "0 of 49 variants have gtin",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no variants in markup",
+     "after": "missing",
+     "after_note": "variants have no url",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Offer in the markup",
+     "after": "present",
+     "after_note": "49 of 49 variants have an Offer",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no Offer price",
+     "after": "present",
+     "after_note": "45 USD matches the page price",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no availability in the markup",
+     "after": "present",
+     "after_note": "markup availability matches the page for all 49 shades",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page shows 4.2 / 102,990 reviews, markup has no AggregateRating",
+     "after": "present",
+     "after_note": "ratingValue 4.2, 102990 reviews",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no MerchantReturnPolicy (product or organisation level)",
+     "after": "present",
+     "after_note": "90 days, FreeReturn",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no shipping markup",
+     "after": "present",
+     "after_note": "OfferShippingDetails on the Offers",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no BreadcrumbList; page shows Home › Face › Foundation › AFTER PARTY",
+     "after": "present",
+     "after_note": "Home › Face › Foundation › AFTER PARTY",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "brand: IL MAKIAGE",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "no product markup",
+     "after": "present",
+     "after_note": "description: After Party is a full-coverage, long-wear foundation that instantly conceals the look of imperfectio",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "present",
+     "evidence": "49 of 49 shades show a SKU",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "present",
+     "evidence": "IM212-99000 (dom:section.encore-helper@data-sku)",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "present",
+     "evidence": "AFTER PARTY Next Gen Full Coverage Foundation",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "present",
+     "evidence": "After Party is a full-coverage, long-wear foundation that instantly conceals the look of i…",
+     "after": "present",
+     "after_note": "primary-feed field, not in the supplemental feed; value on the page shown",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "missing",
+     "evidence": "the page publishes no per-shade URL",
+     "after": "missing",
+     "after_note": "0 of 49 rows filled; TODO: no per-shade URL on the page (primary feed link stays)",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "present",
+     "evidence": "$45",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "present",
+     "evidence": "41 of 49 shades in stock",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "no GTIN on this page · Required for products that have one; don't guess.",
+     "after": "missing",
+     "after_note": "0 of 49 rows filled; TODO: no GTIN on any page for this SKU",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "shades are labelled by number (5, 10, 15, 20 …); Google doesn't accept numbers as color · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "0 of 49 rows filled; TODO: shade label is \"5\"; Google doesn't accept numbers as color. Needs a shade name from the merchant, or leave color empty and rely on variant_option",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Natural-matte\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "\"Full\" (dom:div.tab_left ul li (product details))",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "skin type not stated on the page",
+     "after": "missing",
+     "after_note": "not in product_detail: not stated on the page",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "present",
+     "evidence": "49 of 49 shades show an undertone (swatch data-family)",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no FAQ on the product page",
+     "after": "missing",
+     "after_note": "0 of 49 rows filled; TODO: the product page has no FAQ",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "present",
+     "evidence": "49 shades in the picker",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no related-product relationship with an id or GTIN on the page",
+     "after": "missing",
+     "after_note": "0 of 49 rows filled; TODO: no related-product facts on the page with an id or GTIN; merchant decision",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "no PDF linked from the page",
+     "after": "missing",
+     "after_note": "0 of 49 rows filled; TODO: no PDF (ingredient list, SDS) linked from the page",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "present",
+     "evidence": "AFTER PARTY Next Gen Full Coverage Foundation",
+     "after": "present",
+     "after_note": "49 of 49 rows filled",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "n/a",
+     "evidence": "no other live market page for this product · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "n/a",
+     "after_note": "the kit copies each market's own figures; the difference stays visible",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "inconsistent",
+     "evidence": "coverage stated as \"Full\" (dom) / \"medium-to-full buildable\" (dom)",
+     "after": "inconsistent",
+     "after_note": "content fix on the page; the kit uses the product-details bullet",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/after-party-us.json",
+     "field": "OfferShippingDetails.deliveryTime.handlingTime",
+     "reason": "handling time (days before dispatch) is not stated on the FAQ page"
+    },
+    {
+     "where": "jsonld/after-party-us.json",
+     "field": "additionalProperty Skin type",
+     "reason": "the page names no skin types (it says \"all skin tones\", which is about shade range)"
+    },
+    {
+     "where": "jsonld/after-party-us.json",
+     "field": "hasVariant[*].gtin",
+     "reason": "no GTIN on any page for this SKU: 49 of 49 shades (212-88005, 212-88010, 212-88015 …)"
+    },
+    {
+     "where": "jsonld/after-party-us.json",
+     "field": "hasVariant[*].url",
+     "reason": "the page publishes no per-shade URL; Google needs one URL per variant: 49 of 49 shades (212-88005, 212-88010, 212-88015 …)"
+    }
+   ],
+   "validation": {
+    "vocabulary": [],
+    "google": [
+     {
+      "level": "warning",
+      "path": "OfferShippingDetails[https://www.ilmakiage.com/faq#shipping-us].deliveryTime",
+      "message": "handlingTime recommended"
+     }
+    ],
+    "errors": 0,
+    "warnings": 1
+   }
+  },
+  {
+   "product": "after-party",
+   "market": "UK",
+   "url": "https://www.ilmakiage.com/uk/212-88105-after-party",
+   "status": 404,
+   "error": "HTTP 404",
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Needed to describe 50 shades as variants of one product.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Required for products that have one; don't guess.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/after-party-uk.json",
+     "field": "(page)",
+     "reason": "No live page to describe: HTTP 404"
+    }
+   ],
+   "validation": null
+  },
+  {
+   "product": "after-party",
+   "market": "DE",
+   "url": "https://www.ilmakiage.com/de/212-88105-after-party",
+   "status": 404,
+   "error": "HTTP 404",
+   "gaps": [
+    {
+     "group": "schema.org",
+     "field": "ProductGroup",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Needed to describe 50 shades as variants of one product.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "name",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "image",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "hasVariant (one Product per shade)",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variesBy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant sku / gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant color",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant gtin",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "variant url",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-variants"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.price + priceCurrency",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Offer.availability",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "AggregateRating",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "schema.org",
+     "field": "MerchantReturnPolicy",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/return-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "OfferShippingDetails",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
+    },
+    {
+     "group": "schema.org",
+     "field": "BreadcrumbList",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "Brand",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "schema.org",
+     "field": "description",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "item_group_id",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "title",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "description",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "link (per shade)",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "price",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "availability",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "gtin",
+     "level": "required",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Required for products that have one; don't guess.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "color / shade",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Numbers aren't accepted as color.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: finish",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: coverage",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: skin type",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Merchant Center",
+     "field": "product_detail: undertone",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    },
+    {
+     "group": "Conversational",
+     "field": "question_and_answer",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "variant_option",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "related_product",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "document_link",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Conversational",
+     "field": "item_group_title",
+     "level": "optional",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/17085370"
+    },
+    {
+     "group": "Consistency",
+     "field": "rating and review count across markets",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404 · Same product, same reviews widget: counts should match or the difference should be explained.",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+    },
+    {
+     "group": "Consistency",
+     "field": "finish / coverage stated the same everywhere on the page",
+     "level": "recommended",
+     "status": "missing",
+     "evidence": "page not live: HTTP 404",
+     "after": "missing",
+     "after_note": "nothing generated for a page that doesn't exist",
+     "doc": "https://support.google.com/merchants/answer/7052112"
+    }
+   ],
+   "todo": [
+    {
+     "where": "jsonld/after-party-de.json",
+     "field": "(page)",
+     "reason": "No live page to describe: HTTP 404"
+    }
+   ],
+   "validation": null
+  }
+ ],
+ "findings": [
+  {
+   "title": "4 of 9 product pages don't exist",
+   "body": "Woke Up Like This Glow UK: HTTP 404 (https://www.ilmakiage.com/uk/im212-220000-woke-up-like-this, URL from hreflang en-gb on the US page); Woke Up Like This Glow DE: HTTP 404 (https://www.ilmakiage.com/de/im212-220000-woke-up-like-this, URL from hreflang de-de on the US page); After Party UK: HTTP 404 (https://www.ilmakiage.com/uk/212-88105-after-party, URL from hreflang en-gb on the US page); After Party DE: HTTP 404 (https://www.ilmakiage.com/de/212-88105-after-party, URL from hreflang de-de on the US page)"
+  },
+  {
+   "title": "3 live product pages have no product markup at all",
+   "body": "Woke Up Like This Classic UK, Woke Up Like This Classic DE, After Party US carry only an Organization block, so Google and agents get no price, stock, shade or rating data from them."
+  },
+  {
+   "title": "Woke Up Like This Classic US: variant url",
+   "body": "50 variant URLs differ from the shade URL the page publishes, e.g. https://www.ilmakiage.com/im212-600000-woke-up-like-this?shade=212-66010 vs https://www.ilmakiage.com/212-66010-woke-up-like-this",
+   "kind": "inconsistent"
+  },
+  {
+   "title": "Woke Up Like This Classic: rating and review count across markets",
+   "body": "US: 4.3 ★, 1,236,684 reviews; UK: 4.3 ★, 1,236,684 reviews; DE: 4.5 ★, 852,134 reviews",
+   "kind": "inconsistent"
+  },
+  {
+   "title": "Woke Up Like This Glow US: variant url",
+   "body": "50 variant URLs differ from the shade URL the page publishes, e.g. https://www.ilmakiage.com/im212-220000-woke-up-like-this?shade=212-22005 vs https://www.ilmakiage.com/212-22005-woke-up-like-this",
+   "kind": "inconsistent"
+  },
+  {
+   "title": "Woke Up Like This Glow US: finish / coverage stated the same everywhere on the page",
+   "body": "finish stated as \"Radiant dewy\" and \"Radiant glow\"",
+   "kind": "inconsistent"
+  },
+  {
+   "title": "After Party US: finish / coverage stated the same everywhere on the page",
+   "body": "coverage stated as \"Full\" (dom) / \"medium-to-full buildable\" (dom)",
+   "kind": "inconsistent"
+  },
+  {
+   "title": "DE FAQ: delivery-time copy",
+   "body": "The answer to \"WELCHE VERSANDOPTIONEN BIETET IHR IN DEUTSCHLAND AN?\" gives the delivery time for Österreich, not Deutschland: check the copy before using it.",
+   "kind": "inconsistent"
+  },
+  {
+   "title": "Try Before You Buy in UK?",
+   "kind": "inconsistent",
+   "body": "US FAQ: \"Try Before You Buy is only available in the US and Canada\"; the UK FAQ describes a 14-day trial."
+  },
+  {
+   "title": "Try Before You Buy in DE?",
+   "kind": "inconsistent",
+   "body": "US FAQ: \"Try Before You Buy is only available in the US and Canada\"; the DE FAQ describes a 14-day trial."
+  },
+  {
+   "title": "No skin types on the English pages",
+   "body": "US and UK pages say \"for all skin tones\" (shade range), never which skin types the formula suits; the DE page says \"für alle Hauttypen\" (all skin types). Skin type stays TODO where it isn't stated."
+  },
+  {
+   "title": "Shades are numbers",
+   "body": "Merchant Center doesn't accept numbers as color. The feed uses variant_option Shade:<n> and leaves color as TODO for a merchant-supplied shade name."
+  }
+ ]
+}

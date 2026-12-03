@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent-Ready Catalogue Kit · IL MAKIAGE foundations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --pink:#e8317c; --pink-soft:#fde8f1; --ink:#0b0b0b; --grey:#6b6b6b; --line:#e6e6e6; --bg:#fff; --soft:#f6f6f6;
+          --ok:#0b0b0b; --miss:#e8317c; --inc:#b8860b; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:15px/1.55 Inter, system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+  h1,h2,h3,h4,.osw { font-family:Oswald, Impact, sans-serif; text-transform:uppercase; letter-spacing:.02em; font-weight:600; margin:0; }
+  a { color:var(--ink); text-decoration-color:var(--pink); text-underline-offset:3px; }
+  a:hover { color:var(--pink); }
+  code, pre, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:12.5px; }
+  header.top { background:var(--ink); color:#fff; padding:28px 40px 22px; }
+  header.top .brand { font-family:Oswald; font-size:13px; letter-spacing:.25em; color:var(--pink); text-transform:uppercase; }
+  header.top h1 { font-size:42px; line-height:1.05; margin:6px 0 8px; }
+  header.top .meta { color:#bdbdbd; font-size:13px; }
+  header.top .meta b { color:#fff; font-weight:600; }
+  nav.toc { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:10px 40px; display:flex; gap:22px; flex-wrap:wrap; }
+  nav.toc a { font-family:Oswald; text-transform:uppercase; font-size:14px; letter-spacing:.06em; text-decoration:none; }
+  nav.toc a:hover { color:var(--pink); }
+  main { max-width:1320px; margin:0 auto; padding:0 40px 80px; }
+  section { padding-top:44px; }
+  section > h2 { font-size:28px; border-bottom:3px solid var(--ink); padding-bottom:6px; margin-bottom:18px; display:flex; justify-content:space-between; align-items:baseline; }
+  section > h2 small { font-family:Inter; text-transform:none; letter-spacing:0; font-size:13px; color:var(--grey); font-weight:400; }
+  .lead { color:var(--grey); max-width:900px; }
+  .hero { display:grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap:0; border:2px solid var(--ink); margin-top:28px; }
+  .hero > div { padding:20px 22px; border-right:1px solid var(--line); }
+  .hero > div:last-child { border-right:0; }
+  .hero .big { font-family:Oswald; font-size:64px; line-height:1; font-weight:600; }
+  .hero .big .of { color:var(--grey); font-size:34px; }
+  .hero .big.pink { color:var(--pink); }
+  .hero .lbl { font-family:Oswald; text-transform:uppercase; letter-spacing:.06em; font-size:14px; margin-top:6px; }
+  .hero .sub { color:var(--grey); font-size:13px; margin-top:4px; }
+  .arrow { color:var(--pink); font-family:Oswald; font-size:34px; margin:0 6px; }
+  .bar { height:8px; background:var(--soft); margin-top:12px; position:relative; }
+  .bar i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+  .bar i.after { background:var(--pink); opacity:.35; }
+  table { border-collapse:collapse; width:100%; }
+  th { font-family:Oswald; text-transform:uppercase; font-weight:500; letter-spacing:.05em; font-size:13px; text-align:left; border-bottom:2px solid var(--ink); padding:8px 10px; white-space:nowrap; }
+  td { border-bottom:1px solid var(--line); padding:8px 10px; vertical-align:top; }
+  .matrix td, .matrix th { text-align:center; }
+  .matrix td:first-child, .matrix th:first-child { text-align:left; }
+  .cellbox { display:block; text-decoration:none; border:1px solid var(--line); padding:10px; min-width:170px; }
+  .cellbox:hover { border-color:var(--pink); }
+  .cellbox .n { font-family:Oswald; font-size:26px; }
+  .cellbox.dead { background:repeating-linear-gradient(135deg,#fff,#fff 6px,var(--pink-soft) 6px,var(--pink-soft) 12px); border-color:var(--pink); }
+  .badge { display:inline-block; font-family:Oswald; text-transform:uppercase; font-size:11.5px; letter-spacing:.06em; padding:2px 7px; border:1.5px solid; white-space:nowrap; }
+  .b-present { color:#fff; background:var(--ink); border-color:var(--ink); }
+  .b-missing { color:var(--pink); border-color:var(--pink); }
+  .b-inconsistent { color:#fff; background:var(--pink); border-color:var(--pink); }
+  .b-na { color:var(--grey); border-color:var(--line); }
+  .lvl { font-size:12px; color:var(--grey); }
+  .lvl.required { color:var(--ink); font-weight:600; }
+  .findings { display:grid; grid-template-columns:repeat(auto-fill,minmax(380px,1fr)); gap:14px; }
+  .finding { border-left:4px solid var(--ink); background:var(--soft); padding:12px 16px; }
+  .finding.inconsistent { border-left-color:var(--pink); }
+  .finding h4 { font-size:15px; margin-bottom:4px; }
+  .finding p { margin:0; font-size:13.5px; color:#333; word-break:break-word; }
+  details.cell { border:2px solid var(--ink); margin:18px 0; }
+  details.cell > summary { list-style:none; cursor:pointer; padding:14px 18px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  details.cell > summary::-webkit-details-marker { display:none; }
+  details.cell > summary h3 { font-size:22px; }
+  details.cell > summary .url { font-size:12.5px; color:var(--grey); word-break:break-all; }
+  details.cell > summary .chev { margin-left:auto; font-family:Oswald; color:var(--pink); }
+  details.cell[open] > summary { border-bottom:1px solid var(--line); }
+  details.cell[open] > summary .chev::after { content:"Close"; }
+  details.cell:not([open]) > summary .chev::after { content:"Open"; }
+  .cell-body { padding:18px; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px; }
+  .codebox { border:1px solid var(--ink); display:flex; flex-direction:column; min-width:0; }
+  .codebox .hd { display:flex; justify-content:space-between; align-items:center; background:var(--ink); color:#fff; padding:6px 10px; }
+  .codebox .hd span { font-family:Oswald; text-transform:uppercase; letter-spacing:.06em; font-size:13px; }
+  .codebox.after .hd { background:var(--pink); }
+  .codebox pre { margin:0; padding:12px; overflow:auto; max-height:520px; background:#fff; white-space:pre; }
+  button.copy { font-family:Oswald; text-transform:uppercase; letter-spacing:.06em; font-size:12px; background:#fff; color:var(--ink); border:0; padding:4px 10px; cursor:pointer; }
+  button.copy:hover { background:var(--pink-soft); }
+  button.copy.done { background:#fff; color:var(--pink); }
+  .todo li { margin:3px 0; }
+  .todo code { background:var(--pink-soft); padding:1px 4px; }
+  .muted { color:var(--grey); }
+  .small { font-size:13px; }
+  .pill { display:inline-block; border:1px solid var(--line); padding:1px 8px; font-size:12px; margin:2px 4px 2px 0; }
+  .ev { font-size:13px; word-break:break-word; width:38%; }
+  table.gaps { table-layout:fixed; }
+  table.gaps col.c-group { width:110px; } table.gaps col.c-field { width:190px; } table.gaps col.c-lvl { width:100px; }
+  table.gaps col.c-st { width:120px; } table.gaps col.c-ev { width:auto; } table.gaps col.c-note { width:24%; }
+  .note { font-size:12px; color:var(--grey); word-break:break-word; }
+  th a { text-transform:none; letter-spacing:0; }
+  .checklist h3 { font-size:18px; margin:22px 0 8px; }
+  .chk { display:grid; grid-template-columns: 170px 1fr; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+  .chk .st { font-family:Oswald; text-transform:uppercase; font-size:12.5px; letter-spacing:.05em; }
+  .st-ok { color:var(--ink); } .st-todo { color:var(--grey); } .st-notelig, .st-confirm { color:var(--pink); } .st-check { color:var(--inc); } .st-notseen { color:var(--grey); }
+  .chk ul { margin:6px 0 0; padding-left:18px; font-size:12.5px; color:#444; }
+  .chk li { word-break:break-word; }
+  .policy td:first-child { font-weight:600; white-space:nowrap; }
+  .policy td .src { display:block; font-size:11.5px; color:var(--grey); }
+  .feedtbl td { font-size:12.5px; max-width:340px; word-break:break-word; }
+  .tag-todo { color:var(--pink); font-weight:600; }
+  footer { border-top:3px solid var(--ink); margin-top:60px; padding-top:16px; color:var(--grey); font-size:13px; }
+  @media (max-width: 960px) { .hero, .twocol { grid-template-columns:1fr; } main, header.top, nav.toc { padding-left:18px; padding-right:18px; } }
+</style>
+</head>
+<body>
+{% set h = headline %}
+<header class="top">
+  <div class="brand">Agent-Ready Catalogue Kit · v{{ version }}</div>
+  <h1>How IL MAKIAGE foundations look to Google and AI agents</h1>
+  <div class="meta">
+    Woke Up Like This Classic, Woke Up Like This Glow, After Party · US, UK, DE stores ·
+    run <b>{{ crawl.finished_at }}</b> ({{ crawl.duration_s }} s, {{ crawl.mode }}) ·
+    {{ crawl.pages|length }} pages read{% if crawl.mode == 'live' %}, {{ crawl.navigations }} page loads, robots.txt HTTP {{ crawl.robots_status }}, {{ crawl.blocked|length }} non-GET requests stopped in the browser{% endif %} ·
+    user agent <b>{{ user_agent }}</b>
+  </div>
+</header>
+<nav class="toc">
+  <a href="#summary">Summary</a><a href="#findings">Findings</a><a href="#pages">Product × market</a>
+  <a href="#feed">Feed</a><a href="#ucp">UCP checklist</a><a href="#policy">Policies</a><a href="#validation">Validation</a><a href="#method">Method</a>
+</nav>
+<main>
+
+<section id="summary">
+  <div class="hero">
+    <div>
+      <div class="big">{{ h.present_before }}<span class="of"> of {{ h.required }}</span></div>
+      <div class="lbl">required fields present today</div>
+      <div class="sub">Across the {{ h.cells }} live product pages: schema.org required properties in the page's JSON-LD, and Merchant Center required attributes the page can supply.</div>
+      <div class="bar"><i class="after" style="width:{{ h.present_after|pct(h.required) }}"></i><i style="width:{{ h.present_before|pct(h.required) }}"></i></div>
+    </div>
+    <div>
+      <div class="big pink">{{ h.present_after }}<span class="of"> of {{ h.required }}</span></div>
+      <div class="lbl">with the generated files</div>
+      <div class="sub">Each value traced to a page; the rest stays TODO ({{ todo_count }} TODO items).</div>
+    </div>
+    <div>
+      <div class="big">{{ h.inconsistent_before }}</div>
+      <div class="lbl">inconsistencies</div>
+      <div class="sub">The same fact stated differently between markup and page, between places on a page, or between markets.</div>
+    </div>
+    <div>
+      {% set dead = cells|rejectattr('page.ok')|list %}
+      <div class="big {% if dead %}pink{% endif %}">{{ dead|length }}<span class="of"> of {{ cells|length }}</span></div>
+      <div class="lbl">product pages not live</div>
+      <div class="sub">Linked as hreflang alternates from the US pages, but the store shows its error page.</div>
+    </div>
+  </div>
+</section>
+
+<section id="findings">
+  <h2>Findings <small>what to fix first · each links to its evidence below</small></h2>
+  <div class="findings">
+    {% for f in findings %}
+    <div class="finding {{ f.kind or '' }}"><h4>{{ f.title }}</h4><p>{{ f.body }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="pages">
+  <h2>Product × market <small>required fields present: today → with the generated files</small></h2>
+  <table class="matrix">
+    <tr><th>Product</th>{% for m in markets %}<th>{{ m }}</th>{% endfor %}</tr>
+    {% for prod in products %}
+    <tr>
+      <td><b>{{ prod.label }}</b></td>
+      {% for m in markets %}
+      {% set c = cells|selectattr('page.product','equalto',prod.key)|selectattr('page.market','equalto',m)|first %}
+      <td>
+        {% if c.page.ok %}
+          {% set req = c.gaps.gaps|selectattr('level','equalto','required')|list %}
+          {% set nb = req|selectattr('status','equalto','present')|list|length %}
+          {% set na = req|selectattr('after','equalto','present')|list|length %}
+          {% set ni = c.gaps.gaps|selectattr('status','equalto','inconsistent')|list|length %}
+          <a class="cellbox" href="#{{ c.page.key }}"><span class="n">{{ nb }}</span><span class="arrow">→</span><span class="n" style="color:var(--pink)">{{ na }}</span><span class="muted"> / {{ req|length }}</span>
+          <br><span class="small muted">{{ c.page.shades|length }} shades · {{ c.page.existing.types|length }} markup types{% if ni %} · <b style="color:var(--pink)">{{ ni }} inconsistent</b>{% endif %}</span></a>
+        {% else %}
+          <a class="cellbox dead" href="#{{ c.page.key }}"><span class="osw" style="color:var(--pink)">Not live</span><br><span class="small">{{ c.page.error }}</span></a>
+        {% endif %}
+      </td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </table>
+
+  {% for c in cells %}
+  {% set p = c.page %}
+  <details class="cell" id="{{ p.key }}" {% if loop.first %}open{% endif %}>
+    <summary>
+      <h3>{{ p.label }} · {{ p.market }}</h3>
+      {% if p.ok %}<span class="badge b-present">HTTP {{ p.status }}</span>{% else %}<span class="badge b-inconsistent">Not live</span>{% endif %}
+      <span class="url"><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.url }}</a> · URL from {{ p.url_source }}</span>
+      <span class="chev"></span>
+    </summary>
+    <div class="cell-body">
+      {% if p.ok %}
+      <p class="small muted">
+        Read {{ p.fetched_at or crawl.finished_at }} · H1 “{{ p.name.value if p.name else '—' }}” ·
+        {{ p.price.source.evidence if p.price else 'no price' }} · {{ p.availability.source.evidence if p.availability else '' }} ·
+        {% if p.rating %}{{ p.rating.value or '—' }} ★ / {{ p.rating.count|num }} reviews ·{% endif %}
+        markup types on the page: {% for t in p.existing.types %}<span class="pill">{{ t }}</span>{% else %}none{% endfor %}
+      </p>
+      {% endif %}
+      <table class="gaps">
+        <colgroup><col class="c-group"><col class="c-field"><col class="c-lvl"><col class="c-st"><col class="c-ev"><col class="c-st"><col class="c-note"></colgroup>
+        <tr><th>Group</th><th>Field</th><th>Level</th><th>Today</th><th>Evidence today</th><th>Generated</th><th>In the generated files</th></tr>
+        {% for g in c.gaps.gaps %}
+        <tr>
+          <td class="small">{{ g.group }}</td>
+          <td><a href="{{ g.doc }}" target="_blank" rel="noopener">{{ g.field }}</a></td>
+          <td class="lvl {{ g.level }}">{{ g.level }}</td>
+          <td><span class="badge b-{{ g.status|replace('/','') }}">{{ g.status|status }}</span></td>
+          <td class="ev">{{ g.evidence }}</td>
+          <td>{% if g.after %}<span class="badge b-{{ g.after|replace('/','') }}">{{ g.after|status }}</span>{% endif %}</td>
+          <td class="note">{{ g.after_note }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+
+      {% if p.ok %}
+      <div class="twocol">
+        <div class="codebox">
+          <div class="hd"><span>Before · JSON-LD on the page</span><button class="copy" data-target="before-{{ p.key }}">Copy</button></div>
+          <pre id="before-{{ p.key }}">{{ c.before }}</pre>
+        </div>
+        <div class="codebox after">
+          <div class="hd"><span>After · <a style="color:#fff" href="{{ out }}/jsonld/{{ p.key }}.json">jsonld/{{ p.key }}.json</a></span><button class="copy" data-target="after-{{ p.key }}">Copy</button></div>
+          <pre id="after-{{ p.key }}">{{ c.after or '// nothing generated' }}</pre>
+        </div>
+      </div>
+      {% if c.validation %}
+      <p class="small"><b>Local validation:</b> {{ c.validation.errors }} errors, {{ c.validation.warnings }} warnings.
+        {% for i in c.validation.vocabulary + c.validation.google %}<br><span class="{{ 'tag-todo' if i.level == 'error' else 'muted' }}">{{ i.level }}</span> <code>{{ i.path }}</code> {{ i.message }}{% endfor %}</p>
+      {% endif %}
+      {% endif %}
+      {% if c.todos %}
+      <h4 style="margin-top:18px">TODO · not on any page, so not generated <span class="muted small" style="text-transform:none">(also in <a href="{{ out }}/jsonld/{{ p.key }}.todo.json">{{ p.key }}.todo.json</a>)</span></h4>
+      <ul class="todo small">{% for t in c.todos %}<li><code>{{ t.field }}</code> {{ t.reason }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+  </details>
+  {% endfor %}
+</section>
+
+<section id="feed">
+  <h2>Merchant Center supplemental feed <small>one row per shade · upload one file per market data source</small></h2>
+  <p class="lead">Files: {% for m, n in feed_counts.items() %}<a href="{{ out }}/feed/supplemental-{{ m|lower }}.tsv">supplemental-{{ m|lower }}.tsv</a> ({{ n }} rows){% if not loop.last %} · {% endif %}{% endfor %}
+    · <a href="{{ out }}/feed/supplemental.tsv">supplemental.tsv</a> (all markets, with TODO markers, for review)
+    · <a href="{{ out }}/feed/supplemental.sources.tsv">supplemental.sources.tsv</a> (where every value came from).
+    Upload files leave unknown cells empty: an empty cell in a supplemental source changes nothing in the primary feed.</p>
+  <table class="feedtbl">
+    <tr><th>Market · product</th><th>First row (example)</th><th>TODO in every row</th><th>Notes</th></tr>
+    {% for r in feed_preview %}
+    <tr>
+      <td><b>{{ r.market }}</b><br>{{ r.product }}</td>
+      <td>{% for k, v in r.cells.items() %}<div><code>{{ k }}</code> {{ v[:220] }}{% if v|length > 220 %} … ({{ v|length|num }} chars){% endif %}</div>{% endfor %}</td>
+      <td>{% for k, v in r.todo.items() %}<div><code class="tag-todo">{{ k }}</code> {{ v }}</div>{% endfor %}</td>
+      <td class="note">{% for n in r.notes %}<div>{{ n }}</div>{% endfor %}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</section>
+
+<section id="ucp" class="checklist">
+  <h2>UCP readiness <small><a href="{{ out }}/feed/ucp_checklist.md">ucp_checklist.md</a> · agentic checkout through Google</small></h2>
+  {% for title, checks in checklist.sections %}
+  <h3>{{ title }}</h3>
+  {% for ch in checks %}
+  <div class="chk">
+    <div class="st st-{{ ch.status|stclass }}">{{ ch.status }}</div>
+    <div><b>{{ ch.item }}</b> · {{ ch.detail }}
+      {% if ch.evidence %}<ul>{% for e in ch.evidence %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}</div>
+  </div>
+  {% endfor %}
+  {% endfor %}
+</section>
+
+<section id="policy">
+  <h2>Return, trial and shipping facts <small>read from each store's /faq page</small></h2>
+  <table class="policy">
+    <tr><th>Fact</th>{% for m, pol in policies.items() %}<th>{{ m }} · <a href="{{ pol.url }}">{{ pol.url }}</a></th>{% endfor %}</tr>
+    {% set rows = [('Return window (days)','return_days'),('Free return (prepaid label)','free_returns'),('Return by mail','return_by_mail'),
+                   ('Returns in store','in_store_returns'),('International returns','international_returns'),
+                   ('Try Before You Buy trial (days)','trial_days'),('Trial payment','trial_charge'),('Trial countries','trial_countries'),
+                   ('Subscription','auto_replenishment'),('Prepaid annual plan','prepaid_plan'),
+                   ('Free shipping from','ship_free_over'),('Standard shipping rate','ship_rate'),('Transit time (days)','ship_transit')] %}
+    {% for label, attr in rows %}
+    <tr><td>{{ label }}</td>
+      {% for m, pol in policies.items() %}{% set f = pol[attr] %}
+      <td>{% if f %}{% if attr == 'ship_transit' %}{{ f.value[0] }}–{{ f.value[1] }}{% elif f.value is sameas true %}yes{% elif f.value is sameas false %}no{% else %}{{ f.value }}{% endif %}<span class="src">{{ f.source.method }}</span>{% else %}<span class="tag-todo">TODO</span> <span class="src">not stated</span>{% endif %}</td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+    <tr><td>Copy problems</td>{% for m, pol in policies.items() %}<td class="small">{{ pol.ship_notes|join(' ') or '—' }}</td>{% endfor %}</tr>
+  </table>
+</section>
+
+<section id="validation">
+  <h2>Validation <small>local schema.org check + what only Google can confirm</small></h2>
+  <table>
+    <tr><th>File</th><th>schema.org vocabulary</th><th>Google required fields</th></tr>
+    {% for c in cells if c.validation %}
+    <tr><td><a href="{{ out }}/jsonld/{{ c.page.key }}.json">jsonld/{{ c.page.key }}.json</a></td>
+      <td>{% set v = c.validation.vocabulary %}{% if v %}{% for i in v %}<div class="small"><span class="tag-todo">{{ i.level }}</span> {{ i.path }}: {{ i.message }}</div>{% endfor %}{% else %}<span class="badge b-present">Valid</span>{% endif %}</td>
+      <td>{% set v = c.validation.google %}{% if v %}{% for i in v %}<div class="small"><span class="{{ 'tag-todo' if i.level == 'error' else 'muted' }}">{{ i.level }}</span> {{ i.message }}</div>{% endfor %}{% else %}<span class="badge b-present">All present</span>{% endif %}</td></tr>
+    {% endfor %}
+  </table>
+  <h3 style="margin:26px 0 8px;font-size:18px">Confirm in Google's Rich Results Test / Merchant Center</h3>
+  <table>{% for t, d in confirm %}<tr><td style="width:260px"><b>{{ t }}</b></td><td class="small">{{ d }}</td></tr>{% endfor %}</table>
+</section>
+
+<section id="method">
+  <h2>Method</h2>
+  <ul class="small">
+    <li><b>Read-only.</b> Only GET requests leave the browser; every other method is answered locally with an empty 204 ({{ crawl.blocked|length }} stopped this run). Nothing is clicked, typed or submitted; no cart, no login. robots.txt is respected; one page every 2 seconds; user agent {{ user_agent }}.</li>
+    <li><b>Never invent.</b> Every generated value carries its page URL and how it was read (<code>*.todo.json</code>, <code>supplemental.sources.tsv</code>). A value not on any page is left out and listed as TODO. Two derived values are labelled as such: the variant name (product name + shade label) and the product-level shipping rate (one unit below the free-shipping threshold).</li>
+    <li><b>GTINs</b> appear only in the US JSON-LD; UK and DE variants get them by identical SKU, marked as joined.</li>
+    <li><b>Merchant Center rows</b> check whether the public page can supply the value; the actual feed isn't public.</li>
+    <li>Sources: Google Search Central structured-data pages (product variants, merchant listing, product snippet, return and shipping policy), Merchant Center product data specification and conversational attributes, Google UCP Merchant Center guide; all read 3 Dec 2026.</li>
+  </ul>
+  <footer>Agent-Ready Catalogue Kit v{{ version }} · generated {{ crawl.finished_at }} · <a href="data.json">data.json</a></footer>
+</section>
+</main>
+<script>
+document.querySelectorAll('button.copy').forEach(b => b.addEventListener('click', async () => {
+  const el = document.getElementById(b.dataset.target);
+  const text = el.textContent;
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); s.removeAllRanges(); }
+  b.textContent = 'Copied'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('done'); }, 1600);
+}));
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', () => {
+  const d = document.getElementById(a.getAttribute('href').slice(1)); if (d && d.tagName === 'DETAILS') d.open = true;
+}));
+</script>
+</body>
+</html>

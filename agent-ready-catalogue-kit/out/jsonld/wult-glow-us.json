@@ -1,0 +1,1592 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProductGroup",
+      "@id": "https://www.ilmakiage.com/im212-220000-woke-up-like-this#product",
+      "name": "Woke Up Like This Foundation (Series GL)",
+      "description": "Woke Up Like This Foundation delivers flawless, nourished, and youthful looking skin with a cutting-edge, ultra-fluid formula, light-to-medium buildable coverage, and radiant finish. Plus, it’s supremely blendable, streak-free, and weightless for a perfected, glowy base that wears comfortably all day. Available in 50 diverse shades for all skin tones.",
+      "url": "https://www.ilmakiage.com/im212-220000-woke-up-like-this",
+      "image": "https://media.ilmakiage.com/media/catalog/product/o/g/og-img-template-wult-lumi.png",
+      "brand": {
+        "@type": "Brand",
+        "name": "IL MAKIAGE"
+      },
+      "productGroupID": "IM212-220000",
+      "variesBy": [
+        "https://schema.org/color"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Finish",
+          "value": "Radiant dewy"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Coverage",
+          "value": "Buildable light-to-medium"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.2,
+        "reviewCount": 7383,
+        "bestRating": 5
+      },
+      "hasVariant": [
+        {
+          "@type": "Product",
+          "sku": "212-22005",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 5",
+          "gtin": "7290110993627",
+          "color": "Shade 5",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22005.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22005-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22005-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22010",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 10",
+          "gtin": "7290110993634",
+          "color": "Shade 10",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22010.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22010-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22010-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22015",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 15",
+          "gtin": "7290110993641",
+          "color": "Shade 15",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22015.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22015-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22015-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22020",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 20",
+          "gtin": "7290110993658",
+          "color": "Shade 20",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22020.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22020-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22020-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22025",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 25",
+          "gtin": "7290110993665",
+          "color": "Shade 25",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22025.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22025-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22025-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22030",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 30",
+          "gtin": "7290110993672",
+          "color": "Shade 30",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22030.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22030-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22030-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22035",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 35",
+          "gtin": "7290110993689",
+          "color": "Shade 35",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22035.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22035-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22035-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22040",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 40",
+          "gtin": "7290110993696",
+          "color": "Shade 40",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22040.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22040-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22040-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22045",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 45",
+          "gtin": "7290110993702",
+          "color": "Shade 45",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22045.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22045-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22045-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22050",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 50",
+          "gtin": "7290110993719",
+          "color": "Shade 50",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22050.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22050-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22050-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22055",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 55",
+          "gtin": "7290110993726",
+          "color": "Shade 55",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22055.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22055-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22055-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22060",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 60",
+          "gtin": "7290110993733",
+          "color": "Shade 60",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22060.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22060-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22060-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22065",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 65",
+          "gtin": "7290110993740",
+          "color": "Shade 65",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22065.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22065-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22065-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22070",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 70",
+          "gtin": "7290110993757",
+          "color": "Shade 70",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22070.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22070-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22070-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22075",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 75",
+          "gtin": "7290110993764",
+          "color": "Shade 75",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22075.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22075-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22075-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22080",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 80",
+          "gtin": "7290110993771",
+          "color": "Shade 80",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22080.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22080-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22080-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22085",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 85",
+          "gtin": "7290110993788",
+          "color": "Shade 85",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22085.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22085-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22085-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22090",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 90",
+          "gtin": "7290110993795",
+          "color": "Shade 90",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22090.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "olive"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22090-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22090-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22095",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 95",
+          "gtin": "7290110993801",
+          "color": "Shade 95",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22095.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22095-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22095-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22100",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 100",
+          "gtin": "7290110993818",
+          "color": "Shade 100",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22100.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22100-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22100-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22105",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 105",
+          "gtin": "7290110993825",
+          "color": "Shade 105",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22105.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22105-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22105-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22110",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 110",
+          "gtin": "7290110993832",
+          "color": "Shade 110",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22110.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "olive"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22110-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22110-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22115",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 115",
+          "gtin": "7290110993849",
+          "color": "Shade 115",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22115.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22115-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22115-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22120",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 120",
+          "gtin": "7290110993856",
+          "color": "Shade 120",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22120.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22120-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22120-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22125",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 125",
+          "gtin": "7290110993863",
+          "color": "Shade 125",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22125.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22125-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22125-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22130",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 130",
+          "gtin": "7290110993870",
+          "color": "Shade 130",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22130.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22130-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22130-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22135",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 135",
+          "gtin": "7290110993887",
+          "color": "Shade 135",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22135.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22135-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22135-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22140",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 140",
+          "gtin": "7290110993894",
+          "color": "Shade 140",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22140.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22140-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22140-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22145",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 145",
+          "gtin": "7290110993900",
+          "color": "Shade 145",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22145.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22145-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22145-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22150",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 150",
+          "gtin": "7290110993917",
+          "color": "Shade 150",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22150.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22150-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22150-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22155",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 155",
+          "gtin": "7290110993924",
+          "color": "Shade 155",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22155.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22155-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22155-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22160",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 160",
+          "gtin": "7290110993931",
+          "color": "Shade 160",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22160.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22160-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22160-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22165",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 165",
+          "gtin": "7290110993948",
+          "color": "Shade 165",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22165.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22165-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22165-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22170",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 170",
+          "gtin": "7290110993955",
+          "color": "Shade 170",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22170.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22170-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22170-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22175",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 175",
+          "gtin": "7290110993962",
+          "color": "Shade 175",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22175.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22175-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22175-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22180",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 180",
+          "gtin": "7290110993979",
+          "color": "Shade 180",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22180.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22180-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22180-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22185",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 185",
+          "gtin": "7290110993986",
+          "color": "Shade 185",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22185.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22185-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22185-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22190",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 190",
+          "gtin": "7290110993993",
+          "color": "Shade 190",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22190.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22190-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22190-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22195",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 195",
+          "gtin": "7290110994006",
+          "color": "Shade 195",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22195.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22195-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22195-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22200",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 200",
+          "gtin": "7290110994013",
+          "color": "Shade 200",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22200.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22200-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22200-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22205",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 205",
+          "gtin": "7290110994020",
+          "color": "Shade 205",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22205.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22205-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22205-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22210",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 210",
+          "gtin": "7290110994037",
+          "color": "Shade 210",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22210.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22210-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22210-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22215",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 215",
+          "gtin": "7290110994044",
+          "color": "Shade 215",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22215.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22215-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22215-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22220",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 220",
+          "gtin": "7290110994051",
+          "color": "Shade 220",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22220.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22220-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22220-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22225",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 225",
+          "gtin": "7290110994068",
+          "color": "Shade 225",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22225.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22225-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22225-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22230",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 230",
+          "gtin": "7290110994075",
+          "color": "Shade 230",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22230.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "yellow"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22230-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22230-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22235",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 235",
+          "gtin": "7290110994082",
+          "color": "Shade 235",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22235.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22235-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22235-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22240",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 240",
+          "gtin": "7290110994099",
+          "color": "Shade 240",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22240.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "pink"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22240-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22240-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22245",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 245",
+          "gtin": "7290110994105",
+          "color": "Shade 245",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22245.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22245-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22245-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        },
+        {
+          "@type": "Product",
+          "sku": "212-22250",
+          "name": "Woke Up Like This Foundation (Series GL) - Shade 250",
+          "gtin": "7290110994112",
+          "color": "Shade 250",
+          "image": "https://media.ilmakiage.com/media/catalog/product/2/1/212-22250.jpg",
+          "inProductGroupWithID": "IM212-220000",
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "Undertone",
+              "value": "neutral"
+            }
+          ],
+          "url": "https://www.ilmakiage.com/212-22250-woke-up-like-this",
+          "offers": {
+            "@type": "Offer",
+            "price": 45,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.ilmakiage.com/212-22250-woke-up-like-this",
+            "hasMerchantReturnPolicy": {
+              "@id": "https://www.ilmakiage.com/faq#return-policy"
+            },
+            "shippingDetails": {
+              "@id": "https://www.ilmakiage.com/faq#shipping-us"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MerchantReturnPolicy",
+      "@id": "https://www.ilmakiage.com/faq#return-policy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 90,
+      "merchantReturnLink": "https://www.ilmakiage.com/faq",
+      "returnFees": "https://schema.org/FreeReturn",
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnLabelSource": "https://schema.org/ReturnLabelDownloadAndPrint"
+    },
+    {
+      "@type": "OfferShippingDetails",
+      "@id": "https://www.ilmakiage.com/faq#shipping-us",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 5,
+        "currency": "USD"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "US"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 2,
+          "maxValue": 10,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.ilmakiage.com/im212-220000-woke-up-like-this#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.ilmakiage.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Woke Up Like This Foundation (Series GL)",
+          "item": "https://www.ilmakiage.com/im212-220000-woke-up-like-this"
+        }
+      ]
+    }
+  ]
+}
