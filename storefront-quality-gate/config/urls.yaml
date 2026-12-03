@@ -1,0 +1,26 @@
+# Pages checked every night.
+#   id      unique, stable key (used in the database; don't rename casually)
+#   url     absolute URL
+#   type    home | category | pdp | quiz | guide | info
+#   market  US | UK | DE | AU
+# Optional:
+#   label   short column name on the dashboard (defaults to id)
+#   group   same product/template across markets (used by R06, R08, R14)
+pages:
+  - {id: home-us, url: "https://www.ilmakiage.com/", type: home, market: US, label: Home US, group: home}
+  - {id: home-uk, url: "https://www.ilmakiage.com/uk/", type: home, market: UK, label: Home UK, group: home}
+  - {id: home-de, url: "https://www.ilmakiage.com/de/", type: home, market: DE, label: Home DE, group: home}
+  - {id: home-au, url: "https://www.ilmakiage.com/au/", type: home, market: AU, label: Home AU, group: home}
+  - {id: cat-us, url: "https://www.ilmakiage.com/face/foundation-bff", type: category, market: US, label: Fdn cat. US, group: cat-foundation}
+  - {id: cat-uk, url: "https://www.ilmakiage.com/uk/face/foundation-bff", type: category, market: UK, label: Fdn cat. UK, group: cat-foundation}
+  - {id: cat-de, url: "https://www.ilmakiage.com/de/face/foundation-bff", type: category, market: DE, label: Fdn cat. DE, group: cat-foundation}
+  - {id: face-us, url: "https://www.ilmakiage.com/face", type: category, market: US, label: Face US, group: cat-face}
+  - {id: pdp-classic-us, url: "https://www.ilmakiage.com/im212-600000-woke-up-like-this", type: pdp, market: US, label: WULT Classic US, group: pdp-wult-classic}
+  - {id: pdp-glow-us, url: "https://www.ilmakiage.com/im212-220000-woke-up-like-this", type: pdp, market: US, label: WULT Glow US, group: pdp-wult-glow}
+  - {id: pdp-afterparty-us, url: "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party", type: pdp, market: US, label: After Party US, group: pdp-after-party}
+  - {id: pdp-classic-uk, url: "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this", type: pdp, market: UK, label: WULT Classic UK, group: pdp-wult-classic}
+  - {id: pdp-classic-de, url: "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this", type: pdp, market: DE, label: WULT Classic DE, group: pdp-wult-classic}
+  - {id: quiz-us, url: "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB", type: quiz, market: US, label: Quiz US, group: quiz}
+  - {id: guide-myths, url: "https://www.ilmakiage.com/foundation-myths-exposed", type: guide, market: US, label: Myths guide}
+  - {id: faq-us, url: "https://www.ilmakiage.com/faq", type: info, market: US, label: FAQ}
+  - {id: story-us, url: "https://www.ilmakiage.com/ourstory", type: info, market: US, label: Our story}

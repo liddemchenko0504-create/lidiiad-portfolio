@@ -1,0 +1,8 @@
+playwright>=1.48
+extruct>=0.17
+lxml>=5
+PyYAML>=6
+requests>=2.31
+python-dotenv>=1.0
+pycountry>=24.6
+pytest>=8

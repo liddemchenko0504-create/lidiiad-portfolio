@@ -1,0 +1,172 @@
+# Rules checked against every crawled page (or once per run for sitewide rules).
+#
+#   id          stable key, e.g. R18
+#   name        short name shown on the dashboard and in Slack
+#   severity    High | Medium | Low   (a NEW High failure makes the run exit with code 1)
+#   owner       team that fixes it
+#   description one or two sentences: what "good" looks like
+#   applies_to  "site" for one sitewide result per run, otherwise a filter for pages:
+#                 types:   [home, category, pdp, quiz, guide, info]   (omit = all types)
+#                 markets: [US, UK, DE, AU]                           (omit = all markets)
+#               Pages outside the filter get status "na".
+#   check       name of a function registered with @check("...") in gate/checks/
+#   params      optional settings passed to the check function
+#
+# Adding a rule = one entry here + one @check function. See README.md.
+
+settings:
+  brand: "IL MAKIAGE"
+  # Links whose href contains one of these strings count as "links to the quiz".
+  quiz_link_patterns: ["powermatch", "quiz"]
+
+rules:
+  - id: R01
+    name: One H1 per page
+    severity: Medium
+    owner: Front-end (template)
+    description: Exactly one H1, and it is the page's own visible heading. Hidden modal headings must not be H1s.
+    applies_to: {}
+    check: one_h1
+
+  - id: R02
+    name: Commercial pages are indexable
+    severity: High
+    owner: SEO
+    description: Robots meta and X-Robots-Tag must allow indexing on home, category, product, guide and info pages, and the page must return 200.
+    applies_to: {types: [home, category, pdp, guide, info]}
+    check: indexable
+
+  - id: R03
+    name: Self-referencing canonical
+    severity: High
+    owner: Front-end
+    description: Every page names itself as canonical, with the same trailing-slash form.
+    applies_to: {}
+    check: self_canonical
+
+  - id: R04
+    name: og:site_name is the brand
+    severity: Low
+    owner: Front-end (config)
+    description: Magento store-view names ("Default Store View", "UK", "DE") must not leak into social and AI previews.
+    applies_to: {}
+    check: og_site_name
+    params: {expected: "IL MAKIAGE"}
+
+  - id: R05
+    name: Unique meta description
+    severity: Medium
+    owner: Content
+    description: Every page has its own meta description instead of the brand tagline.
+    applies_to: {}
+    check: meta_description_not_tagline
+    params:
+      taglines:
+        - "High-standards makeup with the same swagger and substance as the bold, unapologetic women"
+      min_length: 50
+
+  - id: R06
+    name: DE store is localized
+    severity: Medium
+    owner: Localization
+    description: German store pages need German titles and html lang="de".
+    applies_to: {markets: [DE]}
+    check: de_localized
+
+  - id: R07
+    name: hreflang is clean
+    severity: High
+    owner: Front-end (international)
+    description: No ?country= parameters in hreflang targets, valid language-region codes, one URL per language-region.
+    applies_to: {}
+    check: hreflang_clean
+    params: {forbidden_params: [country]}
+
+  - id: R08
+    name: Product schema on product pages
+    severity: High
+    owner: Front-end
+    description: ProductGroup or Product JSON-LD on every product page in every storefront.
+    applies_to: {types: [pdp]}
+    check: product_schema
+
+  - id: R09
+    name: Rating in product schema
+    severity: High
+    owner: Front-end + reviews
+    description: AggregateRating in the product JSON-LD, with a review count matching the count shown on the page.
+    applies_to: {types: [pdp]}
+    check: aggregate_rating
+    # Differences up to this share of the visible count are a warning (caches lag), above it a failure.
+    params: {warn_tolerance: 0.01}
+
+  - id: R10
+    name: Breadcrumb includes the category
+    severity: Medium
+    owner: Front-end
+    description: Home › Face › Foundation › Product in the visible breadcrumb (BreadcrumbList gaps are noted in the evidence).
+    applies_to: {types: [pdp]}
+    check: pdp_breadcrumb_category
+
+  - id: R11
+    name: Category structured data
+    severity: Medium
+    owner: Front-end
+    description: BreadcrumbList and ItemList JSON-LD on category pages.
+    applies_to: {types: [category]}
+    check: category_schema
+    params: {required: [BreadcrumbList, ItemList]}
+
+  - id: R12
+    name: Category has real copy
+    severity: Medium
+    owner: Content
+    description: At least 400 words of visible text, including intro, FAQ and comparison.
+    applies_to: {types: [category]}
+    check: min_words
+    params: {min_words: 400}
+
+  - id: R13
+    name: Images have alt text
+    severity: Low
+    owner: Content + front-end
+    description: At least 90% of images carry alt text.
+    applies_to: {}
+    check: image_alt
+    # Below pass_ratio = warn; below fail_ratio = fail (0 = never fail, as in the prototype).
+    params: {pass_ratio: 0.9, fail_ratio: 0}
+
+  - id: R14
+    name: Review count is consistent across storefronts
+    severity: Medium
+    owner: Reviews (Yotpo)
+    description: The same product shows the same review count in every market, and homepage claims match.
+    applies_to: site
+    check: review_counts_consistent
+
+  - id: R15
+    name: An indexable shade-finder page explains the quiz
+    severity: Medium
+    owner: SEO + Content
+    description: The quiz itself may be noindex, but an indexable shade-finder page must explain it and link to it.
+    applies_to: site
+    check: quiz_explainer
+    params:
+      keywords: ["shade finder", "shade match", "find your shade", "find your foundation shade", "powermatch", "farbton"]
+
+  - id: R16
+    name: Sitemap is current
+    severity: Medium
+    owner: SEO + Platform
+    description: robots.txt lists sitemaps, the newest lastmod is within 30 days, and /sitemap.xml returns 200.
+    applies_to: site
+    check: sitemap_current
+    params: {max_age_days: 30, max_child_sitemaps: 20}
+
+  - id: R17
+    name: hreflang targets are consistent
+    severity: High
+    owner: Front-end (international)
+    description: Each hreflang code points to the same storefront on every template, and every code is valid.
+    applies_to: site
+    check: hreflang_consistent
