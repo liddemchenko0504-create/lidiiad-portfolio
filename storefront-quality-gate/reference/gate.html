@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storefront Quality Gate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a morning health check for an SEO and e-commerce team
+   IDEA a QA inspection sheet stamped on every page of the store, in the brand's black, white and hot pink
+   PICTURE a page-by-rule grid: every cell is one check, red where it fails
+   COLOUR white ground, black ink, IL MAKIAGE pink #e8317c as the fail accent, grey for n/a, green only for pass
+   TYPE Oswald (the brand's condensed caps feel) for titles and figures, Inter for text
+   LAYOUT title and figures on top, the grid full width, then rules, page detail and the alert preview */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f2f2f2);--mut:light-dark(#5e5e5e,#a8a8a8);--line:light-dark(#e2e2e2,#2c2c2c);--panel:light-dark(#f6f6f6,#1b1b1b);--fail:#e8317c;--warn:light-dark(#f0a500,#f3b733);--pass:light-dark(#1f8a4c,#3fbf73);--na:light-dark(#efefef,#222)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:Oswald,Impact,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.05}
+h2{font-size:26px;margin:0 0 12px}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px);overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+button,select{font:inherit;font-size:15px;min-height:44px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
+button:focus-visible,select:focus-visible,.cell:focus-visible{outline:3px solid var(--fail);outline-offset:2px}
+.sample{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end;border-bottom:4px solid var(--ink);padding-bottom:20px}
+.top h1{font-size:clamp(32px,4.4vw,50px);margin:0;text-wrap:balance}
+.top p{margin:10px 0 0;color:var(--mut);max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-left:1px solid var(--line)}
+.fg{padding:6px 14px;border-right:1px solid var(--line)}
+.fg .num{font-size:clamp(30px,3.6vw,44px);white-space:nowrap}
+.fg small{display:block;font-size:13px;color:var(--mut)}
+.fg.f .num{color:var(--fail)}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1 id="headline">No page passes every check. Three template fixes clear most failures.</h1>
+   <p>IL MAKIAGE storefront quality gate · run of 3 Dec 2026 · 17 public pages across US, UK, DE and AU checked against 17 rules. In production this runs every night and posts new failures to Slack.</p>
+  </div>
+  <div class="figs" id="figs"></div>
+ </div>
+</div></header>
+
+<style>
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.controls label{font-size:14px;color:var(--mut)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-left:auto}
+.legend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px}
+.grid{display:grid;gap:3px;min-width:1000px}
+.gh{font-size:11.5px;line-height:1.25;font-weight:600;text-align:center;padding:4px 0;cursor:pointer}
+.gh:hover{color:var(--fail)}
+.rl{font-size:13px;padding-right:10px;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.rl b{font-family:Oswald,sans-serif;font-weight:500;flex:none}
+.rl span{overflow:hidden;text-overflow:ellipsis}
+.cell{height:34px;border:0;padding:0;min-height:0;cursor:pointer}
+.c-pass{background:var(--pass);opacity:.85}
+.c-fail{background:var(--fail)}
+.c-warn{background:var(--warn)}
+.c-na{background:var(--na);cursor:default}
+.cell.sel{outline:3px solid var(--ink);outline-offset:1px}
+.mk{font-size:11px;color:var(--mut);text-align:center}
+</style>
+<section class="band" style="padding-top:8px"><div class="wrap">
+ <div class="controls">
+  <label for="fMkt">Market</label>
+  <select id="fMkt"><option value="">All</option><option>US</option><option>UK</option><option>DE</option><option>AU</option></select>
+  <label for="fType">Page type</label>
+  <select id="fType"><option value="">All</option><option value="home">Home</option><option value="category">Category</option><option value="pdp">Product</option><option value="quiz">Quiz</option><option value="guide">Guide</option><option value="info">Info</option></select>
+  <div class="legend"><span><i style="background:var(--fail)"></i>Fail</span><span><i style="background:var(--warn)"></i>Warning</span><span><i style="background:var(--pass)"></i>Pass</span><span><i style="background:var(--na)"></i>Not applicable</span></div>
+ </div>
+ <div class="scroll"><div class="grid" id="grid" role="grid" aria-label="Pages by rule, pass or fail"></div></div>
+ <p class="sample">Click any cell for the evidence. Columns are pages, rows are rules. Sitewide checks (sitemap, review counts, hreflang targets) are listed under the rules.</p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:8px 6px;font-size:13px}
+td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.rule{cursor:pointer}
+tr.rule:hover td{background:var(--panel)}
+.sev{font-size:12px;font-weight:600;padding:2px 8px;border:1px solid currentColor;white-space:nowrap}
+.sev.High{color:var(--fail)}.sev.Medium{color:var(--warn)}.sev.Low{color:var(--mut)}
+.bar{height:8px;background:var(--na);margin-top:6px}.bar span{display:block;height:100%;background:var(--fail)}
+.panel{background:var(--panel);padding:20px;border-top:4px solid var(--fail)}
+.panel h3{font-family:Oswald,sans-serif;font-weight:600;font-size:22px;margin:0 0 4px;line-height:1.1}
+.panel .url{font-size:13px;color:var(--mut);overflow-wrap:anywhere;margin-bottom:12px}
+.kv{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 12px;font-size:14px;margin:0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;overflow-wrap:anywhere}
+.ev{list-style:none;padding:0;margin:14px 0 0;font-size:14px}
+.ev li{padding:8px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px}
+.tag{font-size:12px;font-weight:600;text-transform:capitalize}
+.tag.fail{color:var(--fail)}.tag.warn{color:var(--warn)}.tag.pass{color:var(--pass)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+ <div>
+  <h2>Rules, worst first</h2>
+  <table class="stack"><thead><tr><th>Rule</th><th>Severity</th><th class="n">Failing</th><th>Fix owner</th></tr></thead><tbody id="rules"></tbody></table>
+  <h2 style="margin-top:28px">Sitewide checks</h2>
+  <ul class="ev" id="site"></ul>
+ </div>
+ <div class="panel" id="detail" aria-live="polite"></div>
+</div></section>
+
+<style>
+.slack{border:1px solid var(--line);background:var(--bg);padding:16px 18px;max-width:640px;font-size:14px}
+.slack b{font-weight:600}.slack .who{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.slack .av{width:32px;height:32px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:Oswald,sans-serif}
+.slack ul{margin:6px 0 0;padding-left:18px}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:900px){.foot{grid-template-columns:minmax(0,1fr)}}
+.foot ol{padding-left:20px;margin:0}.foot li{margin-bottom:6px}
+</style>
+<section class="band"><div class="wrap foot">
+ <div>
+  <h2>What tomorrow's alert looks like</h2>
+  <p style="margin-top:0;color:var(--mut)">Press the button to simulate a regression in the next nightly run: a template change sets the UK foundation category to noindex.</p>
+  <p><button id="sim" type="button">Simulate next run</button> <button id="reset" type="button">Reset</button></p>
+  <div class="slack" id="slack"></div>
+ </div>
+ <div>
+  <h2>How it runs in production</h2>
+  <ol>
+   <li>GitHub Actions starts a Playwright crawl of the URL list every night (all storefronts, all key templates).</li>
+   <li>Each page is checked against <code>rules.yaml</code>: robots, canonical, H1s, JSON-LD types and fields, visible vs marked-up review counts, breadcrumbs, hreflang, alt text, Lighthouse budgets.</li>
+   <li>Results land in a table (SQLite or BigQuery) with the evidence and the first day each failure appeared.</li>
+   <li>New failures post to Slack; high-severity failures on release branches block the deploy.</li>
+   <li>This page is the morning view of that table.</li>
+  </ol>
+  <p class="sample">Data on this page is a real snapshot of public pages taken in a desktop browser on 3 Dec 2026. Counts of visible text include navigation and footer. The "What is encore box?" heading is a hidden modal heading that the template marks as an H1.</p>
+ </div>
+</div></section>
+
+<script>
+{
+const RULES={
+R01:["One H1 per page","Medium","Front-end (template)","The hidden “What is encore box?” modal is an H1 in the template; make it a div or H2, and give the home page a real H1."],
+R02:["Commercial pages are indexable","High","SEO","Robots meta must allow indexing on home, category, product, guide and info pages."],
+R03:["Self-referencing canonical","High","Front-end","Every indexable page names itself as canonical, with the same trailing-slash form."],
+R04:["og:site_name is the brand","Low","Front-end (config)","Magento store-view names (“Default Store View”, “UK”, “DE”) leak into social and AI previews."],
+R05:["Unique meta description","Medium","Content","Guides, FAQ, story and quiz reuse the brand tagline instead of describing the page."],
+R06:["DE store is localized","Medium","Localization","German store pages need German titles and html lang=\"de\"."],
+R07:["hreflang is clean","High","Front-end (international)","No ?country= parameters in hreflang targets; one URL per language-region."],
+R08:["Product schema on product pages","High","Front-end","ProductGroup/Product JSON-LD on every product page in every storefront."],
+R09:["Rating in product schema","High","Front-end + reviews","AggregateRating from Yotpo, matching the count shown on the page."],
+R10:["Breadcrumb includes the category","Medium","Front-end","Home › Face › Foundation › Product, visible and in BreadcrumbList."],
+R11:["Category structured data","Medium","Front-end","BreadcrumbList and ItemList on category pages."],
+R12:["Category has real copy","Medium","Content","At least ~400 words of visible text, including intro, FAQ and comparison."],
+R13:["Images have alt text","Low","Content + front-end","At least 90% of images carry alt text."]
+};
+const SITE=[["R14","Review count is consistent across storefronts","warn","Review counts shown on WULT Classic: US 1,236,670 · UK 1,236,670 · DE 852,134. Homepage claims “over 1 million 5-star reviews”."],
+["R15","An indexable shade-finder page explains the quiz","fail","Quiz robots = NOINDEX,NOFOLLOW (allowed), but none of the 17 pages is an indexable explainer that links to it."],
+["R16","Sitemap is current","fail","robots.txt lists only /looks/sitemap-index.xml; its 3 child sitemaps have lastmod 2020-08-27; /sitemap.xml returns 404."],
+["R17","hreflang targets are consistent","fail","Home page: en-ca → ilmakiage.com/ while other pages use ilmakiageca.com; fr-ca → /fr/ (France store); “jp-jp” is not a valid language code."]];
+const PAGES=[
+{id:"home-us",url:"https://www.ilmakiage.com/",type:"home",mkt:"US",title:"IL MAKIAGE | Makeup & Beauty Products with High Standards",robots:null,canonical:null,h1:[],og:null,lang:"en",types:["Organization","Corporation"],words:435,reviews:null},
+{id:"home-uk",url:"https://www.ilmakiage.com/uk/",type:"home",mkt:"UK",title:"IL MAKIAGE | Makeup & Beauty Products with High Standards",robots:null,canonical:null,h1:[],og:null,lang:"en",types:["Organization","Corporation"],words:387,reviews:null},
+{id:"home-de",url:"https://www.ilmakiage.com/de/",type:"home",mkt:"DE",title:"IL MAKIAGE | Make-up & Beauty Produkte mit hohen Ansprüchen",robots:null,canonical:null,h1:[],og:null,lang:"en",types:["Organization","Corporation"],words:397,reviews:null},
+{id:"home-au",url:"https://www.ilmakiage.com/au/",type:"home",mkt:"AU",title:"IL MAKIAGE | Makeup & Beauty Products with High Standards",robots:null,canonical:null,h1:[],og:null,lang:"en",types:["Organization","Corporation"],words:348,reviews:null},
+{id:"cat-us",url:"https://www.ilmakiage.com/face/foundation-bff",type:"category",mkt:"US",title:"Foundation Makeup | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/face/foundation-bff",h1:["FOUNDATION","What is encore box?"],og:"Default Store View",lang:"en",types:["Organization"],words:233,reviews:null},
+{id:"cat-uk",url:"https://www.ilmakiage.com/uk/face/foundation-bff",type:"category",mkt:"UK",title:"Foundation Makeup | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/uk/face/foundation-bff",h1:["FOUNDATION","What is encore box?"],og:"UK",lang:"en",types:["Organization"],words:210,reviews:null},
+{id:"cat-de",url:"https://www.ilmakiage.com/de/face/foundation-bff",type:"category",mkt:"DE",title:"Foundation Make-up | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/de/face/foundation-bff",h1:["FOUNDATION","What is encore box?"],og:"DE",lang:"en",types:["Organization"],words:215,reviews:null},
+{id:"face-us",url:"https://www.ilmakiage.com/face",type:"category",mkt:"US",title:"Full Face Makeup Products | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/face",h1:["FACE","What is encore box?"],og:"Default Store View",lang:"en",types:["Organization"],words:300,reviews:null},
+{id:"pdp-classic-us",url:"https://www.ilmakiage.com/im212-600000-woke-up-like-this",type:"pdp",mkt:"US",title:"Woke Up Like This Foundation | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/im212-600000-woke-up-like-this",h1:["WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION SERIES CL, ORIGINAL NATURAL MATTE","What is encore box?"],og:"IL MAKIAGE",lang:"en",types:["Organization","Brand","WebSite","ItemPage/WebPage","BreadcrumbList","ProductGroup","FAQPage"],words:1126,reviews:"1236670"},
+{id:"pdp-glow-us",url:"https://www.ilmakiage.com/im212-220000-woke-up-like-this",type:"pdp",mkt:"US",title:"Woke Up Like This Foundation (Series GL) | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/im212-220000-woke-up-like-this",h1:["WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION SERIES GL, RADIANT GLOW","What is encore box?"],og:"IL MAKIAGE",lang:"en",types:["Organization","Brand","WebSite","ItemPage/WebPage","BreadcrumbList","ProductGroup","FAQPage"],words:1187,reviews:"7383"},
+{id:"pdp-afterparty-us",url:"https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",type:"pdp",mkt:"US",title:"After Party Full Coverage Foundation | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/212-88105-after-party/",h1:["AFTER PARTY NEXT GEN FULL COVERAGE FOUNDATION","What is encore box?"],og:"Default Store View",lang:"en",types:["Organization"],words:1102,reviews:"102989"},
+{id:"pdp-classic-uk",url:"https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",type:"pdp",mkt:"UK",title:"Woke Up Like This Foundation | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",h1:["WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION","What is encore box?"],og:"UK",lang:"en",types:["Organization"],words:979,reviews:"1236670"},
+{id:"pdp-classic-de",url:"https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",type:"pdp",mkt:"DE",title:"Woke Up Like This Foundation | IL MAKIAGE",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",h1:["WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION","What is encore box?"],og:"DE",lang:"en",types:["Organization"],words:1037,reviews:"852134"},
+{id:"quiz-us",url:"https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",type:"quiz",mkt:"US",title:"FIND YOUR FOUNDATION SHADE IN 90 SECONDS.",robots:"NOINDEX,NOFOLLOW",canonical:null,h1:["LET'S GET STARTED!"],og:"Ilmakiage Ny Store",lang:"en",types:["Organization"],words:25,reviews:null},
+{id:"guide-myths",url:"https://www.ilmakiage.com/foundation-myths-exposed",type:"guide",mkt:"US",title:"Top 5 Foundation Myths Exposed",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/foundation-myths-exposed/",h1:["TOP 5","What is encore box?"],og:"Default Store View",lang:"en",types:["Organization"],words:1147,reviews:null},
+{id:"faq-us",url:"https://www.ilmakiage.com/faq",type:"info",mkt:"US",title:"FAQ",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/faq",h1:["FAQ","What is encore box?"],og:"Default Store View",lang:"en",types:["FAQPage","Organization"],words:13711,reviews:null},
+{id:"story-us",url:"https://www.ilmakiage.com/ourstory",type:"info",mkt:"US",title:"Our saga",robots:"INDEX,FOLLOW",canonical:"https://www.ilmakiage.com/ourstory/",h1:["What is encore box?"],og:"Default Store View",lang:"en",types:["Organization"],words:312,reviews:null}];
+const RES=[["R01", "home-us", "fail", "No H1"], ["R02", "home-us", "pass", "robots=(none, defaults to index)"], ["R03", "home-us", "fail", "No canonical tag"], ["R04", "home-us", "fail", "og:site_name=(missing)"], ["R05", "home-us", "pass", "\"High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop mak…\""], ["R07", "home-us", "fail", "5 problem tags, e.g. en-ie → /eu/?country=IE; en-fi → /eu/?country=FI"], ["R13", "home-us", "warn", "124 of 241 images without alt"], ["R01", "home-uk", "fail", "No H1"], ["R02", "home-uk", "pass", "robots=(none, defaults to index)"], ["R03", "home-uk", "fail", "No canonical tag"], ["R04", "home-uk", "fail", "og:site_name=(missing)"], ["R05", "home-uk", "pass", "\"High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop mak…\""], ["R07", "home-uk", "fail", "5 problem tags, e.g. en-ie → /eu/?country=IE; en-fi → /eu/?country=FI"], ["R13", "home-uk", "warn", "91 of 176 images without alt"], ["R01", "home-de", "fail", "No H1"], ["R02", "home-de", "pass", "robots=(none, defaults to index)"], ["R03", "home-de", "fail", "No canonical tag"], ["R04", "home-de", "fail", "og:site_name=(missing)"], ["R05", "home-de", "pass", "\"Anspruchsvolles Make-up, mit dem gleichen „swagger“ und Substanz wie die mutigen, unverfro…\""], ["R06", "home-de", "fail", "title=\"IL MAKIAGE | Make-up & Beauty Produkte mit hohen Ansprüchen\" · html lang=\"en\""], ["R07", "home-de", "fail", "5 problem tags, e.g. en-ie → /eu/?country=IE; en-fi → /eu/?country=FI"], ["R13", "home-de", "warn", "93 of 180 images without alt"], ["R01", "home-au", "fail", "No H1"], ["R02", "home-au", "pass", "robots=(none, defaults to index)"], ["R03", "home-au", "fail", "No canonical tag"], ["R04", "home-au", "fail", "og:site_name=(missing)"], ["R05", "home-au", "pass", "\"High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop mak…\""], ["R07", "home-au", "fail", "5 problem tags, e.g. en-ie → /eu/?country=IE; en-fi → /eu/?country=FI"], ["R13", "home-au", "warn", "83 of 158 images without alt"], ["R01", "cat-us", "fail", "2 H1s: \"FOUNDATION\", \"What is encore box?\""], ["R02", "cat-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "cat-us", "pass", "canonical=https://www.ilmakiage.com/face/foundation-bff"], ["R04", "cat-us", "fail", "og:site_name=\"Default Store View\""], ["R05", "cat-us", "pass", "\"Shop foundation makeup online at IL MAKIAGE. Our medium-to-full coverage foundation makeup…\""], ["R07", "cat-us", "fail", "4 problem tags, e.g. de-at → /de/face/foundation-bff?country=AT; en-ie → /eu/face/foundation-bff?country=IE"], ["R11", "cat-us", "fail", "JSON-LD types: Organization"], ["R12", "cat-us", "fail", "233 words of visible text (incl. navigation and footer)"], ["R13", "cat-us", "pass", "20 of 226 images without alt"], ["R01", "cat-uk", "fail", "2 H1s: \"FOUNDATION\", \"What is encore box?\""], ["R02", "cat-uk", "pass", "robots=INDEX,FOLLOW"], ["R03", "cat-uk", "pass", "canonical=https://www.ilmakiage.com/uk/face/foundation-bff"], ["R04", "cat-uk", "fail", "og:site_name=\"UK\""], ["R05", "cat-uk", "pass", "\"Shop foundation makeup online at IL MAKIAGE. Our medium-to-full coverage foundation makeup…\""], ["R07", "cat-uk", "fail", "4 problem tags, e.g. de-at → /de/face/foundation-bff?country=AT; en-ie → /eu/face/foundation-bff?country=IE"], ["R11", "cat-uk", "fail", "JSON-LD types: Organization"], ["R12", "cat-uk", "fail", "210 words of visible text (incl. navigation and footer)"], ["R13", "cat-uk", "warn", "19 of 94 images without alt"], ["R01", "cat-de", "fail", "2 H1s: \"FOUNDATION\", \"What is encore box?\""], ["R02", "cat-de", "pass", "robots=INDEX,FOLLOW"], ["R03", "cat-de", "pass", "canonical=https://www.ilmakiage.com/de/face/foundation-bff"], ["R04", "cat-de", "fail", "og:site_name=\"DE\""], ["R05", "cat-de", "pass", "\"Kaufe Foundation Make-up online von IL MAKIAGE. Unser Foundation Make-up mit mittlerer bis…\""], ["R06", "cat-de", "fail", "title=\"Foundation Make-up | IL MAKIAGE\" · html lang=\"en\""], ["R07", "cat-de", "fail", "4 problem tags, e.g. de-at → /de/face/foundation-bff?country=AT; en-ie → /eu/face/foundation-bff?country=IE"], ["R11", "cat-de", "fail", "JSON-LD types: Organization"], ["R12", "cat-de", "fail", "215 words of visible text (incl. navigation and footer)"], ["R13", "cat-de", "warn", "19 of 87 images without alt"], ["R01", "face-us", "fail", "2 H1s: \"FACE\", \"What is encore box?\""], ["R02", "face-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "face-us", "pass", "canonical=https://www.ilmakiage.com/face"], ["R04", "face-us", "fail", "og:site_name=\"Default Store View\""], ["R05", "face-us", "pass", "\"Shop full face makeup products online from IL MAKIAGE. Check out our foundations, conceale…\""], ["R07", "face-us", "fail", "4 problem tags, e.g. de-at → /de/face?country=AT; en-ie → /eu/face?country=IE"], ["R11", "face-us", "fail", "JSON-LD types: Organization"], ["R12", "face-us", "fail", "300 words of visible text (incl. navigation and footer)"], ["R13", "face-us", "pass", "20 of 288 images without alt"], ["R01", "pdp-classic-us", "fail", "2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION SE\", \"What is encore box?\""], ["R02", "pdp-classic-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "pdp-classic-us", "pass", "canonical=https://www.ilmakiage.com/im212-600000-woke-up-like-this"], ["R04", "pdp-classic-us", "pass", "og:site_name=\"IL MAKIAGE\""], ["R05", "pdp-classic-us", "pass", "\"Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50…\""], ["R07", "pdp-classic-us", "fail", "4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE"], ["R08", "pdp-classic-us", "pass", "JSON-LD types: Organization, Brand, WebSite, ItemPage/WebPage, BreadcrumbList, ProductGroup, FAQPage"], ["R09", "pdp-classic-us", "fail", "No AggregateRating; page shows 1,236,670 reviews"], ["R10", "pdp-classic-us", "fail", "Visible breadcrumb: HOME › WOKE UP LIKE THIS CLASSIC FOUNDATION"], ["R13", "pdp-classic-us", "warn", "113 of 238 images without alt"], ["R01", "pdp-glow-us", "fail", "2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION SE\", \"What is encore box?\""], ["R02", "pdp-glow-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "pdp-glow-us", "pass", "canonical=https://www.ilmakiage.com/im212-220000-woke-up-like-this"], ["R04", "pdp-glow-us", "pass", "og:site_name=\"IL MAKIAGE\""], ["R05", "pdp-glow-us", "pass", "\"Radiant glow foundation with buildable light-to-medium coverage. 50 shades, 100% cruelty-f…\""], ["R07", "pdp-glow-us", "fail", "4 problem tags, e.g. de-at → /de/im212-220000-woke-up-like-this?country=AT; en-ie → /eu/im212-220000-woke-up-like-this?country=IE"], ["R08", "pdp-glow-us", "pass", "JSON-LD types: Organization, Brand, WebSite, ItemPage/WebPage, BreadcrumbList, ProductGroup, FAQPage"], ["R09", "pdp-glow-us", "fail", "No AggregateRating; page shows 7,383 reviews"], ["R10", "pdp-glow-us", "fail", "Visible breadcrumb: HOME › WOKE UP LIKE THIS FOUNDATION (SERIES GL)"], ["R13", "pdp-glow-us", "warn", "23 of 149 images without alt"], ["R01", "pdp-afterparty-us", "fail", "2 H1s: \"AFTER PARTY NEXT GEN FULL COVERAGE FOUNDATION\", \"What is encore box?\""], ["R02", "pdp-afterparty-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "pdp-afterparty-us", "fail", "canonical=https://www.ilmakiage.com/212-88105-after-party/ (a different URL from the page)"], ["R04", "pdp-afterparty-us", "fail", "og:site_name=\"Default Store View\""], ["R05", "pdp-afterparty-us", "pass", "\"Shop After Party from IL MAKIAGE, our Next Gen Full Coverage Foundation. This long-wear fo…\""], ["R07", "pdp-afterparty-us", "fail", "4 problem tags, e.g. de-at → /de/212-88105-after-party?country=AT; en-ie → /eu/212-88105-after-party?country=IE"], ["R08", "pdp-afterparty-us", "fail", "JSON-LD types: Organization"], ["R09", "pdp-afterparty-us", "fail", "No AggregateRating; page shows 102,989 reviews"], ["R10", "pdp-afterparty-us", "pass", "Visible breadcrumb: HOME › FACE › FOUNDATION › AFTER PARTY"], ["R13", "pdp-afterparty-us", "warn", "94 of 214 images without alt"], ["R01", "pdp-classic-uk", "fail", "2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION\", \"What is encore box?\""], ["R02", "pdp-classic-uk", "pass", "robots=INDEX,FOLLOW"], ["R03", "pdp-classic-uk", "pass", "canonical=https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this"], ["R04", "pdp-classic-uk", "fail", "og:site_name=\"UK\""], ["R05", "pdp-classic-uk", "pass", "\"Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50…\""], ["R07", "pdp-classic-uk", "fail", "4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE"], ["R08", "pdp-classic-uk", "fail", "JSON-LD types: Organization (the US page has ProductGroup)"], ["R09", "pdp-classic-uk", "fail", "No AggregateRating; page shows 1,236,670 reviews"], ["R10", "pdp-classic-uk", "fail", "Visible breadcrumb: HOME › WOKE UP LIKE THIS"], ["R13", "pdp-classic-uk", "warn", "112 of 210 images without alt"], ["R01", "pdp-classic-de", "fail", "2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION\", \"What is encore box?\""], ["R02", "pdp-classic-de", "pass", "robots=INDEX,FOLLOW"], ["R03", "pdp-classic-de", "pass", "canonical=https://www.ilmakiage.com/de/im212-600000-woke-up-like-this"], ["R04", "pdp-classic-de", "fail", "og:site_name=\"DE\""], ["R05", "pdp-classic-de", "pass", "\"Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50…\" (English text on the German store)"], ["R06", "pdp-classic-de", "fail", "title=\"Woke Up Like This Foundation | IL MAKIAGE\" · English meta description and H1 · html lang=\"en\""], ["R07", "pdp-classic-de", "fail", "4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE"], ["R08", "pdp-classic-de", "fail", "JSON-LD types: Organization (the US page has ProductGroup)"], ["R09", "pdp-classic-de", "fail", "No AggregateRating; page shows 852,134 reviews"], ["R10", "pdp-classic-de", "fail", "Visible breadcrumb: STARTSEITE › WOKE UP LIKE THIS"], ["R13", "pdp-classic-de", "warn", "111 of 200 images without alt"], ["R01", "quiz-us", "pass", "1 H1: \"LET'S GET STARTED!\""], ["R03", "quiz-us", "fail", "No canonical tag"], ["R04", "quiz-us", "fail", "og:site_name=\"Ilmakiage Ny Store\""], ["R05", "quiz-us", "fail", "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\""], ["R13", "quiz-us", "pass", "0 of 1 images without alt"], ["R01", "guide-myths", "fail", "2 H1s: \"TOP 5\", \"What is encore box?\""], ["R02", "guide-myths", "pass", "robots=INDEX,FOLLOW"], ["R03", "guide-myths", "warn", "canonical=https://www.ilmakiage.com/foundation-myths-exposed/ (trailing slash differs from the page URL)"], ["R04", "guide-myths", "fail", "og:site_name=\"Default Store View\""], ["R05", "guide-myths", "fail", "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\""], ["R07", "guide-myths", "fail", "4 problem tags, e.g. de-at → /de/foundation-myths-exposed?country=AT; en-ie → /eu/foundation-myths-exposed?country=IE"], ["R13", "guide-myths", "warn", "31 of 72 images without alt"], ["R01", "faq-us", "fail", "2 H1s: \"FAQ\", \"What is encore box?\""], ["R02", "faq-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "faq-us", "pass", "canonical=https://www.ilmakiage.com/faq"], ["R04", "faq-us", "fail", "og:site_name=\"Default Store View\""], ["R05", "faq-us", "fail", "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\""], ["R07", "faq-us", "fail", "4 problem tags, e.g. de-at → /de/faq?country=AT; en-ie → /eu/faq?country=IE"], ["R13", "faq-us", "warn", "18 of 59 images without alt"], ["R01", "story-us", "fail", "Only H1 is the hidden \"What is encore box?\" modal; the page has no H1 of its own"], ["R02", "story-us", "pass", "robots=INDEX,FOLLOW"], ["R03", "story-us", "warn", "canonical=https://www.ilmakiage.com/ourstory/ (trailing slash differs from the page URL)"], ["R04", "story-us", "fail", "og:site_name=\"Default Store View\""], ["R05", "story-us", "fail", "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\""], ["R07", "story-us", "fail", "4 problem tags, e.g. de-at → /de/ourstory?country=AT; en-ie → /eu/ourstory?country=IE"], ["R13", "story-us", "warn", "26 of 67 images without alt"]];
+const short={"home-us":"Home US","home-uk":"Home UK","home-de":"Home DE","home-au":"Home AU","cat-us":"Fdn cat. US","cat-uk":"Fdn cat. UK","cat-de":"Fdn cat. DE","face-us":"Face US","pdp-classic-us":"WULT Classic US","pdp-glow-us":"WULT Glow US","pdp-afterparty-us":"After Party US","pdp-classic-uk":"WULT Classic UK","pdp-classic-de":"WULT Classic DE","quiz-us":"Quiz US","guide-myths":"Myths guide","faq-us":"FAQ","story-us":"Our story"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let res=RES.map(r=>r.slice());
+let sel=null;
+const $=id=>document.getElementById(id);
+const get=(rule,page)=>res.find(r=>r[0]===rule&&r[1]===page);
+const ruleIds=Object.keys(RULES);
+function visiblePages(){const m=$("fMkt").value,t=$("fType").value;return PAGES.filter(p=>(!m||p.mkt===m)&&(!t||p.type===t))}
+function figs(){
+ const pr=res.filter(r=>RULES[r[0]]);
+ const f=pr.filter(r=>r[2]==="fail").length+SITE.filter(s=>s[2]==="fail").length;
+ const w=pr.filter(r=>r[2]==="warn").length+SITE.filter(s=>s[2]==="warn").length;
+ const p=pr.filter(r=>r[2]==="pass").length;
+ const top3=["R01","R07","R04"].reduce((a,k)=>a+pr.filter(r=>r[0]===k&&r[2]==="fail").length,0);
+ const pf=pr.filter(r=>r[2]==="fail").length;
+ $("figs").innerHTML=[["17","pages checked",""],[f,"failures","f"],[w,"warnings",""],[Math.round(top3/pf*100)+"%","of page failures fixed by 3 template changes","f"]].map(([n,l,c])=>`<div class="fg ${c}"><div class="num">${n}</div><small>${l}</small></div>`).join("");
+}
+function grid(){
+ const ps=visiblePages();
+ const g=$("grid");
+ g.style.gridTemplateColumns=`minmax(196px,1.6fr) repeat(${ps.length},minmax(52px,1fr))`;
+ let h=`<div></div>`+ps.map(p=>`<div class="gh" data-p="${p.id}" title="${esc(p.url)}">${esc(short[p.id]).replace(" ","<br>")}</div>`).join("");
+ for(const r of ruleIds){
+  h+=`<div class="rl" data-r="${r}" title="${esc(RULES[r][0])}"><b>${r}</b><span>${esc(RULES[r][0])}</span></div>`;
+  for(const p of ps){const x=get(r,p.id);const st=x?x[2]:"na";
+   h+=`<button class="cell c-${st}${sel&&sel.p===p.id&&sel.r===r?" sel":""}" data-p="${p.id}" data-r="${r}" ${st==="na"?'tabindex="-1" aria-disabled="true"':""} aria-label="${esc(short[p.id])}, ${r}: ${st}"></button>`}
+ }
+ g.innerHTML=h;
+}
+function rules(){
+ const rows=ruleIds.map(r=>{const all=res.filter(x=>x[0]===r);const f=all.filter(x=>x[2]==="fail").length;return {r,f,n:all.length}}).sort((a,b)=>({High:0,Medium:1,Low:2}[RULES[a.r][1]]-{High:0,Medium:1,Low:2}[RULES[b.r][1]])||b.f-a.f);
+ $("rules").innerHTML=rows.map(({r,f,n})=>`<tr class="rule" data-r="${r}"><td data-l="Rule"><b>${r}</b> ${esc(RULES[r][0])}<div class="bar"><span style="width:${n?f/n*100:0}%"></span></div></td><td data-l="Severity"><span class="sev ${RULES[r][1]}">${RULES[r][1]}</span></td><td class="n" data-l="Failing">${f} / ${n}</td><td data-l="Fix owner">${esc(RULES[r][2])}</td></tr>`).join("");
+ $("site").innerHTML=SITE.map(s=>`<li><span class="tag ${s[2]}">${s[2]==="warn"?"warning":s[2]}</span><span><b>${s[0]} ${esc(s[1])}.</b> ${esc(s[3])}</span></li>`).join("");
+}
+function pageDetail(pid,rule){
+ const p=PAGES.find(x=>x.id===pid);if(!p)return;
+ const rs=res.filter(x=>x[1]===pid&&RULES[x[0]]);
+ const order={fail:0,warn:1,pass:2};
+ rs.sort((a,b)=>order[a[2]]-order[b[2]]);
+ $("detail").innerHTML=`<h3>${esc(short[pid])}</h3><div class="url">${esc(p.url)}</div>
+ <dl class="kv"><dt>Title</dt><dd>${esc(p.title)}</dd><dt>Robots</dt><dd>${esc(p.robots||"none (index)")}</dd><dt>Canonical</dt><dd>${esc(p.canonical||"missing")}</dd><dt>H1</dt><dd>${p.h1.length?p.h1.map(esc).join(" · "):"none"}</dd><dt>og:site_name</dt><dd>${esc(p.og||"missing")}</dd><dt>html lang</dt><dd>${esc(p.lang)}</dd><dt>JSON-LD</dt><dd>${esc(p.types.join(", "))}</dd>${p.reviews?`<dt>Reviews shown</dt><dd>${Number(p.reviews).toLocaleString("en-US")}</dd>`:""}</dl>
+ <ul class="ev">${rs.map(x=>`<li${x[0]===rule?' style="background:color-mix(in srgb,var(--fail) 10%,transparent)"':""}><span class="tag ${x[2]}">${x[2]==="warn"?"warn":x[2]}</span><span><b>${x[0]} ${esc(RULES[x[0]][0])}.</b> ${esc(x[3])}</span></li>`).join("")}</ul>`;
+}
+function ruleDetail(r){
+ const all=res.filter(x=>x[0]===r);
+ $("detail").innerHTML=`<h3>${r} ${esc(RULES[r][0])}</h3><div class="url">${esc(RULES[r][1])} severity · owner: ${esc(RULES[r][2])}</div><p style="margin:0 0 6px">${esc(RULES[r][3])}</p>
+ <ul class="ev">${all.sort((a,b)=>(a[2]==="fail"?0:1)-(b[2]==="fail"?0:1)).map(x=>`<li><span class="tag ${x[2]}">${x[2]}</span><span><b>${esc(short[x[1]])}.</b> ${esc(x[3])}</span></li>`).join("")}</ul>`;
+}
+function slack(sim){
+ const base=`<div class="who"><div class="av">QG</div><b>Quality Gate</b><span class="sample">nightly run</span></div>`;
+ $("slack").innerHTML=sim?base+`<b>1 new high-severity failure</b> since yesterday:<ul><li><b>R02 Commercial pages are indexable</b> · Foundation UK now has robots = NOINDEX,FOLLOW. First seen today. Owner: SEO.</li></ul><span class="sample">Release branch blocked until this passes. Unchanged failures: ${res.filter(r=>r[2]==="fail").length-1}.</span>`:base+`No new failures since the last run. <span class="sample">${res.filter(r=>r[2]==="fail").length} known failures unchanged.</span>`;
+}
+function all(){figs();grid();rules();slack(res!==null&&res.some(r=>r[4]==="sim"))}
+document.addEventListener("click",e=>{
+ const c=e.target.closest(".cell");if(c&&!c.classList.contains("c-na")){sel={p:c.dataset.p,r:c.dataset.r};pageDetail(sel.p,sel.r);grid();return}
+ const h=e.target.closest(".gh");if(h){sel=null;pageDetail(h.dataset.p);grid();return}
+ const rl=e.target.closest(".rl,tr.rule");if(rl){ruleDetail(rl.dataset.r);if(window.innerWidth<900)$("detail").scrollIntoView({behavior:"smooth"});}
+});
+$("fMkt").addEventListener("change",grid);$("fType").addEventListener("change",grid);
+$("sim").addEventListener("click",()=>{const x=get("R02","cat-uk");if(x&&x[2]!=="fail"){x[2]="fail";x[3]="robots=NOINDEX,FOLLOW (changed since last run)";x[4]="sim"}all();sel={p:"cat-uk",r:"R02"};pageDetail("cat-uk","R02");grid()});
+$("reset").addEventListener("click",()=>{res=RAW();sel=null;all();pageDetail("cat-us","R11")});
+const RAW=()=>RES.map(r=>r.slice());
+all();pageDetail("cat-us","R11");
+}
+</script>
+</body>
+</html>

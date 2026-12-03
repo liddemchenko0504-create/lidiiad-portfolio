@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storefront Quality Gate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Live version of reference/gate.html: same look and interactions, data from results.json.
+   COLOUR white ground, black ink, IL MAKIAGE pink #e8317c as the fail accent, grey for n/a, green only for pass
+   TYPE Oswald for titles and figures, Inter for text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#f2f2f2);--mut:light-dark(#5e5e5e,#a8a8a8);--line:light-dark(#e2e2e2,#2c2c2c);--panel:light-dark(#f6f6f6,#1b1b1b);--fail:#e8317c;--warn:light-dark(#f0a500,#f3b733);--pass:light-dark(#1f8a4c,#3fbf73);--na:light-dark(#efefef,#222)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:Oswald,Impact,sans-serif;font-weight:600;letter-spacing:-.01em;line-height:1.05}
+h2{font-size:26px;margin:0 0 12px}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px);overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+button,select{font:inherit;font-size:15px;min-height:44px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
+button:focus-visible,select:focus-visible,.cell:focus-visible,input:focus-visible{outline:3px solid var(--fail);outline-offset:2px}
+.sample{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1.15fr);gap:32px;align-items:end;border-bottom:4px solid var(--ink);padding-bottom:20px}
+.top h1{font-size:clamp(32px,4.4vw,50px);margin:0;text-wrap:balance}
+.top p{margin:10px 0 0;color:var(--mut);max-width:62ch}
+.runmeta{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:14px}
+.runmeta b{font-weight:600}
+.runmeta .dry{color:var(--fail);font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-left:1px solid var(--line)}
+.fg{padding:6px 12px;border-right:1px solid var(--line)}
+.fg .num{font-size:clamp(28px,3.2vw,42px);white-space:nowrap}
+.fg small{display:block;font-size:13px;color:var(--mut);line-height:1.3}
+.fg.f .num{color:var(--fail)}
+@media(max-width:980px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.controls label{font-size:14px;color:var(--mut)}
+.controls .chk{display:flex;align-items:center;gap:6px;color:var(--ink);min-height:44px}
+.controls .chk input{width:18px;height:18px;accent-color:var(--fail)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;margin-left:auto}
+.legend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px}
+.grid{display:grid;gap:3px;min-width:1000px}
+.gh{font-size:11.5px;line-height:1.25;font-weight:600;text-align:center;padding:4px 0;cursor:pointer}
+.gh:hover{color:var(--fail)}
+.gh.err{color:var(--fail)}
+.rl{font-size:13px;padding-right:10px;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
+.rl b{font-family:Oswald,sans-serif;font-weight:500;flex:none}
+.rl span{overflow:hidden;text-overflow:ellipsis}
+.cell{height:34px;border:0;padding:0;min-height:0;cursor:pointer;position:relative;font:600 10px/1 Inter,sans-serif;letter-spacing:.04em;color:#fff}
+.c-pass{background:var(--pass);opacity:.85}
+.c-fail{background:var(--fail)}
+.c-warn{background:var(--warn);color:#111}
+.c-na{background:var(--na);cursor:default}
+.cell.dim{opacity:.18}
+.cell.sel{outline:3px solid var(--ink);outline-offset:1px}
+.nw{display:inline-block;padding:2px 4px;border:1.5px solid currentColor}
+
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:8px 6px;font-size:13px}
+td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.rule{cursor:pointer}
+tr.rule:hover td{background:var(--bg)}
+.sev{font-size:12px;font-weight:600;padding:2px 8px;border:1px solid currentColor;white-space:nowrap}
+.sev.High{color:var(--fail)}.sev.Medium{color:var(--warn)}.sev.Low{color:var(--mut)}
+.bar{height:8px;background:var(--na);margin-top:6px}.bar span{display:block;height:100%;background:var(--fail)}
+.spark{display:block}
+.newtag{font-size:11px;font-weight:600;color:var(--fail);border:1px solid var(--fail);padding:0 5px;margin-left:6px;white-space:nowrap;vertical-align:1px}
+.panel{background:var(--bg);padding:20px;border-top:4px solid var(--fail)}
+.panel h3{font-family:Oswald,sans-serif;font-weight:600;font-size:22px;margin:0 0 4px;line-height:1.1}
+.panel .url{font-size:13px;color:var(--mut);overflow-wrap:anywhere;margin-bottom:12px}
+.panel .url a{color:inherit}
+.kv{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 12px;font-size:14px;margin:0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;overflow-wrap:anywhere}
+.ev{list-style:none;padding:0;margin:14px 0 0;font-size:14px}
+.ev li{padding:8px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px}
+.ev li.hl{background:color-mix(in srgb,var(--fail) 10%,transparent)}
+.ev li.clk{cursor:pointer}
+.ev .since{display:block;font-size:12px;color:var(--mut)}
+.tag{font-size:12px;font-weight:600;text-transform:capitalize}
+.tag.fail{color:var(--fail)}.tag.warn{color:var(--warn)}.tag.pass{color:var(--pass)}.tag.na{color:var(--mut)}
+.hist{margin:16px 0 4px}
+.hist .cap{font-size:13px;color:var(--mut);display:flex;justify-content:space-between}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut)}}
+
+.slack{border:1px solid var(--line);background:var(--bg);padding:16px 18px;max-width:640px;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.slack .who{display:flex;gap:10px;align-items:center;margin-bottom:6px;white-space:normal}
+.slack .av{width:32px;height:32px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:Oswald,sans-serif}
+.slack a{color:inherit}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:900px){.foot{grid-template-columns:minmax(0,1fr)}}
+.foot ol{padding-left:20px;margin:0}.foot li{margin-bottom:6px}
+.err-box{border:2px solid var(--fail);padding:20px;max-width:70ch}
+code{font-size:.92em}
+</style>
+</head>
+<body>
+
+<header class="band"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1 id="headline">Loading the latest run…</h1>
+   <p id="sub"></p>
+   <div class="runmeta" id="runmeta"></div>
+  </div>
+  <div class="figs" id="figs"></div>
+ </div>
+</div></header>
+
+<main id="app">
+<section class="band" style="padding-top:8px"><div class="wrap">
+ <div class="controls">
+  <label for="fMkt">Market</label>
+  <select id="fMkt"><option value="">All</option><option>US</option><option>UK</option><option>DE</option><option>AU</option></select>
+  <label for="fType">Page type</label>
+  <select id="fType"><option value="">All</option><option value="home">Home</option><option value="category">Category</option><option value="pdp">Product</option><option value="quiz">Quiz</option><option value="guide">Guide</option><option value="info">Info</option></select>
+  <label class="chk"><input type="checkbox" id="fNew"> Only new since last run</label>
+  <div class="legend"><span><i style="background:var(--fail)"></i>Fail</span><span><i style="background:var(--warn)"></i>Warning</span><span><i style="background:var(--pass)"></i>Pass</span><span><i style="background:var(--na)"></i>Not applicable</span><span><span class="nw" style="font-size:10px;font-weight:600">NEW</span> since last run</span></div>
+ </div>
+ <div class="scroll"><div class="grid" id="grid" role="grid" aria-label="Pages by rule, pass or fail"></div></div>
+ <p class="sample">Click any cell for the evidence, a column head for the page, a rule for its history. Columns are pages, rows are rules. Sitewide checks (sitemap, review counts, hreflang targets) are listed under the rules.</p>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+ <div>
+  <h2>Rules, worst first</h2>
+  <table class="stack"><thead><tr><th>Rule</th><th>Severity</th><th class="n">Failing</th><th>Last 30 runs</th><th>Fix owner</th></tr></thead><tbody id="rules"></tbody></table>
+  <h2 style="margin-top:28px">Sitewide checks</h2>
+  <ul class="ev" id="site"></ul>
+ </div>
+ <div class="panel" id="detail" aria-live="polite"></div>
+</div></section>
+
+<section class="band"><div class="wrap foot">
+ <div>
+  <h2>This run's Slack alert</h2>
+  <p style="margin-top:0;color:var(--mut)" id="slackNote">Only failures that are new since the previous run are posted, grouped by severity.</p>
+  <div class="slack" id="slack"></div>
+ </div>
+ <div>
+  <h2>How it runs</h2>
+  <ol>
+   <li>Every night GitHub Actions loads each URL in <code>config/urls.yaml</code> in Chromium (Playwright): GET requests only, robots.txt respected, one page every 2 seconds, user agent <code>IL-MAKIAGE-QualityGate/1.0</code>. Nothing is clicked or submitted.</li>
+   <li>Each page is checked against <code>config/rules.yaml</code>: robots, canonical, H1s, JSON-LD types and ratings, visible vs marked-up review counts, breadcrumbs, hreflang, alt text, word count and sitemaps.</li>
+   <li>Results go to SQLite with the evidence and the first day each status appeared.</li>
+   <li>New failures post to Slack; a new High-severity failure makes the run exit with code 1, which can block a release.</li>
+   <li>This page is the morning view of the latest run.</li>
+  </ol>
+  <p class="sample">Word counts include navigation and footer. Hidden headings (such as a modal's) still count as H1s, as search engines see them.</p>
+ </div>
+</div></section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SEV={High:0,Medium:1,Low:2};
+const ORDER={fail:0,warn:1,pass:2,na:3};
+let D=null, RULES={}, PAGES=[], PAGE={}, RES=[], RESIDX={}, sel=null;
+
+const fmtDate=(iso,opts)=>iso?new Date(iso).toLocaleString(undefined,opts||{day:"numeric",month:"short",year:"numeric"}):"";
+const fmtDateTime=iso=>fmtDate(iso,{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",timeZoneName:"short"});
+const fmtDur=s=>{s=Math.round(s||0);const m=Math.floor(s/60);return m?`${m} min ${s%60} s`:`${s} s`};
+const get=(rule,page)=>RESIDX[rule+"|"+page];
+const label=pid=>pid==="_site"?"Sitewide":(PAGE[pid]?.label||pid);
+const pageRules=()=>D.rules.filter(r=>r.scope==="page");
+const siteRules=()=>D.rules.filter(r=>r.scope==="site");
+
+async function load(){
+ try{
+  const r=await fetch("results.json",{cache:"no-store"});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  D=await r.json();
+ }catch(e){
+  $("headline").textContent="No results yet";
+  $("app").innerHTML=`<section class="band"><div class="wrap"><div class="err-box"><h2>results.json could not be loaded</h2><p>${esc(e.message)}. Run <code>python -m gate run</code> to create <code>dashboard/results.json</code>, then serve this folder, for example <code>python -m http.server -d dashboard 8000</code>, and open <code>http://localhost:8000</code>. Browsers don't let a page opened as a file read other files.</p></div></div></section>`;
+  return;
+ }
+ D.rules.forEach(r=>RULES[r.id]=r);
+ PAGES=D.pages; PAGES.forEach(p=>PAGE[p.id]=p);
+ RES=D.results; RES.forEach(x=>RESIDX[x.rule+"|"+x.page]=x);
+ all(); defaultDetail();
+}
+
+function figs(){
+ const pr=RES.filter(r=>r.page!=="_site"&&r.status!=="na");
+ const f=RES.filter(r=>r.status==="fail").length, w=RES.filter(r=>r.status==="warn").length;
+ const nw=RES.filter(r=>r.is_new).length;
+ const pf=pr.filter(r=>r.status==="fail");
+ const byRule={};pf.forEach(r=>byRule[r.rule]=(byRule[r.rule]||0)+1);
+ const top=Object.entries(byRule).sort((a,b)=>b[1]-a[1]).slice(0,3);
+ const share=pf.length?Math.round(top.reduce((a,[,n])=>a+n,0)/pf.length*100):0;
+ const loaded=D.run.pages_loaded??PAGES.length;
+ $("figs").innerHTML=[
+  [PAGES.length,`pages checked${loaded<PAGES.length?` (${PAGES.length-loaded} did not load)`:""}`,""],
+  [f,"failures","f"],[w,"warnings",""],
+  [D.run.baseline?"—":nw,D.run.baseline?"new failures (first run: baseline)":"new failures since the last run",nw?"f":""],
+  [share+"%",`of page failures are in 3 rules (${top.map(t=>t[0]).join(", ")||"none"})`,"f"]
+ ].map(([n,l,c])=>`<div class="fg ${c}"><div class="num">${esc(n)}</div><small>${esc(l)}</small></div>`).join("");
+ // headline
+ const failing=new Set(pr.filter(r=>r.status==="fail").map(r=>r.page));
+ const clean=PAGES.filter(p=>!failing.has(p.id)).length;
+ const a=clean===0?"No page passes every check.":`${clean} of ${PAGES.length} pages pass every check.`;
+ const newHigh=RES.filter(r=>r.is_new&&RULES[r.rule]?.severity==="High").length;
+ let b="";
+ if(newHigh)b=` ${newHigh} new High-severity failure${newHigh>1?"s":""}: release gate closed.`;
+ else if(nw)b=` ${nw} new failure${nw>1?"s":""} since the last run.`;
+ else if(share>=50)b=" Three rule fixes clear most failures.";
+ $("headline").textContent=a+b;
+ const mk=[...new Set(PAGES.map(p=>p.market))];
+ $("sub").textContent=`IL MAKIAGE storefront quality gate · run of ${fmtDate(D.run.started_at)} · ${PAGES.length} public pages across ${mk.join(", ").replace(/, ([^,]*)$/," and $1")} checked against ${D.rules.length} rules. Runs every night and posts new failures to Slack.`;
+ const prev=D.previous_run;
+ $("runmeta").innerHTML=[
+  `<span>Last run <b>${esc(fmtDateTime(D.run.started_at))}</b></span>`,
+  `<span>Took <b>${esc(fmtDur(D.run.duration_s))}</b></span>`,
+  prev?`<span>Compared with ${esc(fmtDateTime(prev.started_at))}</span>`:`<span>First run (baseline)</span>`,
+  D.run.dry_run?`<span class="dry">Dry run: not stored</span>`:""
+ ].join("");
+}
+
+function visiblePages(){const m=$("fMkt").value,t=$("fType").value;return PAGES.filter(p=>(!m||p.market===m)&&(!t||p.type===t))}
+
+function grid(){
+ const ps=visiblePages(), onlyNew=$("fNew").checked;
+ const g=$("grid");
+ g.style.gridTemplateColumns=`minmax(196px,1.6fr) repeat(${ps.length},minmax(52px,1fr))`;
+ let h=`<div></div>`+ps.map(p=>{const bad=p.error||(p.status_code&&p.status_code>=400);
+  return `<div class="gh${bad?" err":""}" data-p="${esc(p.id)}" title="${esc(p.url)}${bad?" — did not load":""}">${esc(p.label).replace(" ","<br>")}</div>`}).join("");
+ for(const r of pageRules()){
+  h+=`<div class="rl" data-r="${r.id}" title="${esc(r.name)}"><b>${r.id}</b><span>${esc(r.name)}</span></div>`;
+  for(const p of ps){const x=get(r.id,p.id);const st=x?x.status:"na";
+   const isSel=sel&&sel.p===p.id&&sel.r===r.id;
+   const dim=onlyNew&&!(x&&x.is_new);
+   h+=`<button class="cell c-${st}${isSel?" sel":""}${dim?" dim":""}" data-p="${esc(p.id)}" data-r="${r.id}" ${st==="na"?'tabindex="-1" aria-disabled="true"':""} aria-label="${esc(p.label)}, ${r.id}: ${st}${x&&x.is_new?", new":""}" title="${esc(x?x.evidence:"")}">${x&&x.is_new?'<span class="nw">NEW</span>':""}</button>`}
+ }
+ g.innerHTML=h;
+}
+
+function spark(rule,w=96,h=22){
+ const hs=(D.history?.rules||{})[rule]||[];
+ if(!hs.length)return "";
+ const max=Math.max(1,...hs.map(x=>x.fail+x.warn+x.pass));
+ const bw=w/30;
+ const off=30-hs.length;
+ return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Failures over the last ${hs.length} runs">`+
+  hs.map((x,i)=>{const fh=Math.max(x.fail?2:0,x.fail/max*h);return `<rect x="${(off+i)*bw+.5}" y="${h-fh}" width="${bw-1}" height="${fh}" fill="var(--fail)"><title>${esc(fmtDate(x.started_at))}: ${x.fail} failing</title></rect><rect x="${(off+i)*bw+.5}" y="${h-1}" width="${bw-1}" height="1" fill="var(--line)"/>`}).join("")+`</svg>`;
+}
+
+function histChart(rule){
+ const hs=(D.history?.rules||{})[rule]||[];
+ if(!hs.length)return "";
+ const W=420,H=90,bw=W/Math.max(hs.length,10);
+ const max=Math.max(1,...hs.map(x=>x.fail+x.warn+x.pass));
+ let bars="";
+ hs.forEach((x,i)=>{let y=H;
+  for(const [k,c] of [["fail","var(--fail)"],["warn","var(--warn)"],["pass","var(--pass)"]]){
+   const hh=x[k]/max*H; if(!hh)continue; y-=hh;
+   bars+=`<rect x="${i*bw+1}" y="${y}" width="${bw-2}" height="${hh}" fill="${c}"${k==="pass"?' opacity=".85"':""}><title>${esc(fmtDate(x.started_at))}: ${x.fail} fail · ${x.warn} warn · ${x.pass} pass</title></rect>`;
+  }});
+ return `<div class="hist"><svg width="100%" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="height:${H}px;display:block" role="img" aria-label="${esc(rule)} history: fail, warn and pass counts per run">${bars}</svg>
+ <div class="cap"><span>${esc(fmtDate(hs[0].started_at))}</span><span>last ${hs.length} run${hs.length>1?"s":""}</span><span>${esc(fmtDate(hs[hs.length-1].started_at))}</span></div></div>`;
+}
+
+function rules(){
+ const rows=pageRules().map(r=>{const all=RES.filter(x=>x.rule===r.id&&x.status!=="na");const f=all.filter(x=>x.status==="fail").length;const nw=all.filter(x=>x.is_new).length;return {r,f,n:all.length,nw}})
+  .sort((a,b)=>SEV[a.r.severity]-SEV[b.r.severity]||b.f-a.f||a.r.id.localeCompare(b.r.id));
+ $("rules").innerHTML=rows.map(({r,f,n,nw})=>`<tr class="rule" data-r="${r.id}"><td data-l="Rule"><b>${r.id}</b> ${esc(r.name)}${nw?`<span class="newtag">${nw} new</span>`:""}<div class="bar"><span style="width:${n?f/n*100:0}%"></span></div></td><td data-l="Severity"><span class="sev ${r.severity}">${r.severity}</span></td><td class="n" data-l="Failing">${f} / ${n}</td><td data-l="Last 30 runs">${spark(r.id)}</td><td data-l="Fix owner">${esc(r.owner)}</td></tr>`).join("");
+ $("site").innerHTML=siteRules().sort((a,b)=>SEV[a.severity]-SEV[b.severity]||a.id.localeCompare(b.id)).map(r=>{const x=get(r.id,"_site")||{status:"na",evidence:""};
+  return `<li class="clk" data-r="${r.id}"><span class="tag ${x.status}">${x.status==="warn"?"warning":x.status==="na"?"n/a":x.status}</span><span><b>${r.id} ${esc(r.name)}.</b>${x.is_new?'<span class="newtag">new</span>':""} ${esc(x.evidence)}</span></li>`}).join("");
+}
+
+function since(x){
+ if(!x||x.status==="pass"||x.status==="na")return "";
+ if(x.is_new)return `<span class="since">New since the last run${x.prev_status?` (was ${esc(x.prev_status)})`:""}</span>`;
+ return `<span class="since">${x.status==="fail"?"Failing":"Warning"} since ${esc(fmtDate(x.first_seen))}</span>`;
+}
+
+function pageDetail(pid,rule){
+ const p=PAGE[pid];if(!p)return;
+ const rs=RES.filter(x=>x.page===pid&&x.status!=="na").sort((a,b)=>ORDER[a.status]-ORDER[b.status]||a.rule.localeCompare(b.rule));
+ const ar=p.aggregate_rating;
+ const kv=[
+  ["Title",p.title],
+  p.final_url&&p.final_url.replace(/\/$/,"")!==p.url.replace(/\/$/,"")?["Final URL",p.final_url]:null,
+  ["Status",p.error?`Not loaded: ${p.error}`:p.status_code],
+  ["Robots",p.robots||"none (index)"],
+  ["Canonical",p.canonical||"missing"],
+  ["H1",(p.h1s||[]).length?p.h1s.map(h=>h.text+(h.visible?"":" (hidden)")).join(" · "):"none"],
+  ["og:site_name",p.og_site_name??"missing"],
+  ["html lang",p.html_lang||"missing"],
+  ["JSON-LD",(p.jsonld_types||[]).join(", ")||"none"],
+  p.reviews_visible!=null?["Reviews shown",Number(p.reviews_visible).toLocaleString("en-US")]:null,
+  ar?["AggregateRating",`${ar.ratingValue??"?"} from ${ar.reviewCount??ar.ratingCount??"?"}`]:null,
+  (p.breadcrumb_visible||[]).length?["Breadcrumb",p.breadcrumb_visible.join(" › ")]:null,
+  ["Visible words",(p.word_count||0).toLocaleString("en-US")],
+  ["Images w/o alt",`${p.images_no_alt||0} of ${p.images_total||0}`],
+ ].filter(Boolean);
+ $("detail").innerHTML=`<h3>${esc(p.label)}</h3><div class="url"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a> · ${esc(p.type)} · ${esc(p.market)}</div>
+ <dl class="kv">${kv.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+ <ul class="ev">${rs.map(x=>`<li class="clk${x.rule===rule?" hl":""}" data-r="${x.rule}"><span class="tag ${x.status}">${x.status}</span><span><b>${x.rule} ${esc(RULES[x.rule]?.name)}.</b>${x.is_new?'<span class="newtag">new</span>':""} ${esc(x.evidence)}${since(x)}</span></li>`).join("")}</ul>`;
+}
+
+function ruleDetail(r){
+ const R=RULES[r];if(!R)return;
+ const all=RES.filter(x=>x.rule===r&&x.status!=="na").sort((a,b)=>ORDER[a.status]-ORDER[b.status]||(b.is_new-a.is_new));
+ $("detail").innerHTML=`<h3>${r} ${esc(R.name)}</h3><div class="url">${esc(R.severity)} severity · owner: ${esc(R.owner)}</div><p style="margin:0 0 6px">${esc(R.description)}</p>
+ ${histChart(r)}
+ <ul class="ev">${all.map(x=>`<li${x.page!=="_site"?` class="clk" data-p="${esc(x.page)}" data-r="${r}"`:""}><span class="tag ${x.status}">${x.status}</span><span><b>${esc(label(x.page))}.</b>${x.is_new?'<span class="newtag">new</span>':""} ${esc(x.evidence)}${since(x)}</span></li>`).join("")||'<li><span></span><span class="sample">Not applicable to any page in this run.</span></li>'}</ul>`;
+}
+
+function slackHtml(t){
+ // Render Slack mrkdwn: <url|text>, *bold*, emoji shortcodes used by the gate.
+ const em={":red_circle:":"🔴",":large_orange_circle:":"🟠",":white_circle:":"⚪",":white_check_mark:":"✅"};
+ let s=esc(t||"");
+ s=s.replace(/&lt;(https?:[^|&]+)\|([^&]+?)&gt;/g,(m,u,l)=>`<a href="${u}" target="_blank" rel="noopener">${l}</a>`);
+ s=s.replace(/\*([^*\n]+)\*/g,"<b>$1</b>");
+ s=s.replace(/:[a-z_]+:/g,m=>em[m]||m);
+ return s;
+}
+function slack(){
+ $("slack").innerHTML=`<div class="who"><div class="av">QG</div><b>Quality Gate</b><span class="sample">${D.run.dry_run?"dry run, not posted":"nightly run"}</span></div>`+slackHtml(D.slack);
+ const code=D.exit_code;
+ $("slackNote").textContent=`Only failures that are new since the previous run are posted, grouped by severity. This run exited with code ${code}${code===1?": a new High-severity failure, so the release gate is closed":""}.`;
+}
+
+function defaultDetail(){
+ const pick=RES.filter(x=>x.page!=="_site"&&x.status==="fail")
+  .sort((a,b)=>(b.is_new-a.is_new)||SEV[RULES[a.rule].severity]-SEV[RULES[b.rule].severity]||a.rule.localeCompare(b.rule))[0];
+ if(pick){sel={p:pick.page,r:pick.rule};pageDetail(pick.page,pick.rule);grid();}
+ else if(PAGES[0])pageDetail(PAGES[0].id);
+}
+
+function all(){figs();grid();rules();slack()}
+
+document.addEventListener("click",e=>{
+ if(!D)return;
+ const c=e.target.closest(".cell");if(c&&!c.classList.contains("c-na")){sel={p:c.dataset.p,r:c.dataset.r};pageDetail(sel.p,sel.r);grid();return}
+ const h=e.target.closest(".gh");if(h){sel=null;pageDetail(h.dataset.p);grid();return}
+ const li=e.target.closest("#detail li.clk[data-p]");if(li){sel={p:li.dataset.p,r:li.dataset.r};pageDetail(sel.p,sel.r);grid();return}
+ const rl=e.target.closest(".rl,tr.rule,li.clk[data-r]");if(rl){ruleDetail(rl.dataset.r);if(window.innerWidth<900)$("detail").scrollIntoView({behavior:"smooth"});}
+});
+$("fMkt").addEventListener("change",()=>D&&grid());$("fType").addEventListener("change",()=>D&&grid());$("fNew").addEventListener("change",()=>D&&grid());
+load();
+}
+</script>
+</body>
+</html>

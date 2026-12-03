@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Page that tries to write</title></head>
+<body><h1>Beacon test</h1>
+<form id="f" action="/newsletter/subscriber/new" method="post"><input name="email" value="x@example.com"></form>
+<script>
+  fetch('/checkout/cart/add', {method: 'POST', body: 'product=1'}).catch(() => {});
+  navigator.sendBeacon && navigator.sendBeacon('/analytics/collect', 'x');
+  document.getElementById('f').submit();
+</script>
+</body></html>
