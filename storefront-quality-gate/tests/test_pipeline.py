@@ -185,3 +185,13 @@ def test_user_agent():
     from gate.fetcher import Http
     assert USER_AGENT == "IL-MAKIAGE-QualityGate/1.0"
     assert Http(RateLimiter(0)).session.headers["User-Agent"] == USER_AGENT
+
+
+def test_run_workflow_url_from_github_actions(monkeypatch):
+    from gate.report import run_workflow_url
+    monkeypatch.delenv("RUN_WORKFLOW_URL", raising=False)
+    monkeypatch.setenv("GITHUB_REPOSITORY", "owner/repo")
+    monkeypatch.setenv("GITHUB_WORKFLOW_REF", "owner/repo/.github/workflows/storefront-quality-gate.yml@refs/heads/main")
+    assert run_workflow_url() == "https://github.com/owner/repo/actions/workflows/storefront-quality-gate.yml"
+    monkeypatch.setenv("RUN_WORKFLOW_URL", "https://example.test/run")
+    assert run_workflow_url() == "https://example.test/run"

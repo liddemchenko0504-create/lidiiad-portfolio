@@ -115,6 +115,18 @@ the page × rule heatmap (filter by market, page type or "only new"), rules sort
 with a 30-run history, sitewide checks, page and rule detail with evidence and the date each
 failure was first seen, and this run's Slack message.
 
+### Run a check now (from the dashboard)
+
+The dashboard has a **Run check now** button. It opens the workflow on GitHub; press
+**Run workflow** there (you need to be signed in with write access to the repository). The run
+takes about 3–5 minutes, including the GitHub Pages update. Leave the dashboard open: after the
+button is pressed it checks for new results every 20 seconds (otherwise every minute) and
+redraws by itself when a newer run lands, keeping your filters and the selected cell.
+
+The page itself never runs checks and holds no token, so nobody else can start a crawl from it.
+The button's link comes from `run_workflow_url` in `results.json` (filled in by GitHub Actions),
+or from the `gate-run-url` meta tag in `dashboard/index.html`.
+
 ### Tests
 
 ```bash
