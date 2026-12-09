@@ -1,33 +1,33 @@
 {
  "schema": 1,
  "run": {
-  "started_at": "2026-12-08T13:12:23Z",
-  "finished_at": "2026-12-08T13:14:34Z",
-  "duration_s": 131.5,
+  "started_at": "2026-12-09T14:50:12Z",
+  "finished_at": "2026-12-09T14:52:30Z",
+  "duration_s": 138.1,
   "pages_checked": 17,
   "pages_loaded": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 499,
+  "blocked_requests": 419,
   "dry_run": false,
   "baseline": false,
-  "id": 8
+  "id": 9
  },
  "previous_run": {
-  "id": 7,
-  "started_at": "2026-12-07T11:31:34Z",
-  "finished_at": "2026-12-07T11:33:52Z",
-  "duration_s": 137.6,
+  "id": 8,
+  "started_at": "2026-12-08T13:12:23Z",
+  "finished_at": "2026-12-08T13:14:34Z",
+  "duration_s": 131.5,
   "pages_checked": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 497,
-  "exit_code": 1,
-  "git_sha": "3c4500055f914a2ab355e01f073493ff7cefb3f8"
+  "blocked_requests": 499,
+  "exit_code": 0,
+  "git_sha": "f713467a4c6d938dfd9af2db6033ed08044e7ccb"
  },
- "exit_code": 0,
+ "exit_code": 1,
  "rules": [
   {
    "id": "R01",
@@ -224,16 +224,11 @@
    "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Beauty for maximalists",
-   "meta_description": "High-standards makeup with the same swagger and substance as the bold, unapologetic women we created it for.",
-   "robots": "index,follow",
-   "canonical": "https://www.ilmakiage.com/",
-   "h1s": [
-    {
-     "text": "STOP SHADE-GUESSING",
-     "visible": true
-    }
-   ],
+   "title": "IL MAKIAGE | Makeup & Beauty Products with High Standards",
+   "meta_description": "High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop makeup looks. Buy makeup online.",
+   "robots": null,
+   "canonical": null,
+   "h1s": [],
    "hreflang": [
     [
      "x-default",
@@ -256,10 +251,6 @@
      "https://www.ilmakiage.com/au/"
     ],
     [
-     "de-at",
-     "https://www.ilmakiage.com/de/?country=AT"
-    ],
-    [
      "en-ie",
      "https://www.ilmakiage.com/eu/?country=IE"
     ],
@@ -272,28 +263,28 @@
      "https://www.ilmakiage.com/eu/?country=NL"
     ],
     [
+     "de-at",
+     "https://www.ilmakiage.com/de/?country=AT"
+    ],
+    [
      "fr-fr",
      "https://www.ilmakiage.com/fr/"
-    ],
-    [
-     "en-se",
-     "https://www.ilmakiage.com/se/"
-    ],
-    [
-     "es-es",
-     "https://www.ilmakiage.com/es/"
     ],
     [
      "en-dk",
      "https://www.ilmakiage.com/dk/"
     ],
     [
+     "en-se",
+     "https://www.ilmakiage.com/se/"
+    ],
+    [
      "it-it",
      "https://www.ilmakiage.com/it/"
     ],
     [
-     "ja-jp",
-     "https://www.ilmakiage.com/jp/"
+     "es-es",
+     "https://www.ilmakiage.com/es/"
     ],
     [
      "es-us",
@@ -304,36 +295,37 @@
      "https://www.ilmakiage.com/mx/"
     ],
     [
-     "en-ca",
-     "https://www.ilmakiageca.com/"
+     "fr-ca",
+     "https://www.ilmakiage.com/fr/"
     ],
     [
-     "fr-ca",
-     "https://www.ilmakiageca.com/fr/"
+     "en-ca",
+     "https://www.ilmakiage.com/"
+    ],
+    [
+     "jp-jp",
+     "https://www.ilmakiage.com/jp/"
     ]
    ],
-   "og_site_name": "IL MAKIAGE",
+   "og_site_name": null,
    "html_lang": "en",
    "jsonld_types": [
     "Organization",
-    "WebSite",
-    "WebPage",
-    "ItemList"
+    "Corporation"
    ],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
    "reviews_visible": null,
-   "review_claim": "OVER 1 MILLION 5-STAR REVIEWS",
-   "word_count": 872,
-   "images_total": 81,
-   "images_no_alt": 23,
+   "review_claim": null,
+   "word_count": 428,
+   "images_total": 242,
+   "images_no_alt": 125,
    "quiz_links": [
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
-    "https://www.ilmakiage.com/concealer-sub-quiz",
-    "https://www.ilmakiage.com/powermatch-plumper-quiz",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?cp"
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?lookshp",
+    "https://www.ilmakiage.com/powermatch-primer-quiz-tbyb?lookshp",
+    "https://www.ilmakiage.com/concealer-sub-quiz?lookshp",
+    "https://www.ilmakiage.com/powermatch-browextra-quiz-tbyb?lookshp"
    ],
    "id": "home-us",
    "url": "https://www.ilmakiage.com/",
@@ -782,7 +774,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 7398,
+   "reviews_visible": 7401,
    "review_claim": null,
    "word_count": 228,
    "images_total": 226,
@@ -904,7 +896,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237011,
+   "reviews_visible": 1237034,
    "review_claim": null,
    "word_count": 207,
    "images_total": 94,
@@ -1137,10 +1129,10 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237011,
+   "reviews_visible": null,
    "review_claim": null,
-   "word_count": 294,
-   "images_total": 288,
+   "word_count": 394,
+   "images_total": 359,
    "images_no_alt": 20,
    "quiz_links": [
     "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
@@ -1272,7 +1264,7 @@
     "HOME",
     "WOKE UP LIKE THIS CLASSIC FOUNDATION"
    ],
-   "reviews_visible": 1237011,
+   "reviews_visible": 1237034,
    "review_claim": null,
    "word_count": 1115,
    "images_total": 236,
@@ -1404,7 +1396,7 @@
     "HOME",
     "WOKE UP LIKE THIS FOUNDATION (SERIES GL)"
    ],
-   "reviews_visible": 7398,
+   "reviews_visible": 7401,
    "review_claim": null,
    "word_count": 1105,
    "images_total": 147,
@@ -1654,7 +1646,7 @@
     "HOME",
     "WOKE UP LIKE THIS"
    ],
-   "reviews_visible": 1237011,
+   "reviews_visible": 1237034,
    "review_claim": null,
    "word_count": 976,
    "images_total": 208,
@@ -5487,11 +5479,11 @@
   {
    "rule": "R01",
    "page": "home-us",
-   "status": "pass",
-   "evidence": "1 H1: \"STOP SHADE-GUESSING\"",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "fail",
+   "evidence": "No H1",
+   "first_seen": "2026-12-09T14:50:12Z",
    "prev_status": "pass",
-   "is_new": false
+   "is_new": true
   },
   {
    "rule": "R01",
@@ -5641,7 +5633,7 @@
    "rule": "R02",
    "page": "home-us",
    "status": "pass",
-   "evidence": "robots=index,follow",
+   "evidence": "robots=(none, defaults to index)",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "pass",
    "is_new": false
@@ -5793,11 +5785,11 @@
   {
    "rule": "R03",
    "page": "home-us",
-   "status": "pass",
-   "evidence": "canonical=https://www.ilmakiage.com/",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "fail",
+   "evidence": "No canonical tag",
+   "first_seen": "2026-12-09T14:50:12Z",
    "prev_status": "pass",
-   "is_new": false
+   "is_new": true
   },
   {
    "rule": "R03",
@@ -5946,11 +5938,11 @@
   {
    "rule": "R04",
    "page": "home-us",
-   "status": "pass",
-   "evidence": "og:site_name=\"IL MAKIAGE\"",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "fail",
+   "evidence": "og:site_name=(missing)",
+   "first_seen": "2026-12-09T14:50:12Z",
    "prev_status": "pass",
-   "is_new": false
+   "is_new": true
   },
   {
    "rule": "R04",
@@ -6099,9 +6091,9 @@
   {
    "rule": "R05",
    "page": "home-us",
-   "status": "fail",
-   "evidence": "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "pass",
+   "evidence": "\"High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop mak…\"",
+   "first_seen": "2026-12-09T14:50:12Z",
    "prev_status": "fail",
    "is_new": false
   },
@@ -6406,7 +6398,7 @@
    "rule": "R07",
    "page": "home-us",
    "status": "fail",
-   "evidence": "4 problem tags, e.g. de-at → /de/?country=AT; en-ie → /eu/?country=IE",
+   "evidence": "5 problem tags, e.g. en-ie → /eu/?country=IE; en-fi → /eu/?country=FI",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "fail",
    "is_new": false
@@ -6784,7 +6776,7 @@
    "rule": "R09",
    "page": "pdp-classic-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,011 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,034 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -6793,7 +6785,7 @@
    "rule": "R09",
    "page": "pdp-glow-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 7,398 reviews",
+   "evidence": "No AggregateRating; page shows 7,401 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -6811,7 +6803,7 @@
    "rule": "R09",
    "page": "pdp-classic-uk",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,011 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,034 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -7234,7 +7226,7 @@
    "rule": "R12",
    "page": "face-us",
    "status": "fail",
-   "evidence": "294 words of visible text (incl. navigation and footer)",
+   "evidence": "394 words of visible text (incl. navigation and footer)",
    "first_seen": "2026-12-06T10:20:47Z",
    "prev_status": "fail",
    "is_new": false
@@ -7324,7 +7316,7 @@
    "rule": "R13",
    "page": "home-us",
    "status": "warn",
-   "evidence": "23 of 81 images without alt",
+   "evidence": "125 of 242 images without alt",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "warn",
    "is_new": false
@@ -7387,7 +7379,7 @@
    "rule": "R13",
    "page": "face-us",
    "status": "pass",
-   "evidence": "20 of 288 images without alt",
+   "evidence": "20 of 359 images without alt",
    "first_seen": "2026-12-06T10:20:47Z",
    "prev_status": "pass",
    "is_new": false
@@ -7477,7 +7469,7 @@
    "rule": "R14",
    "page": "_site",
    "status": "warn",
-   "evidence": "Review counts shown on WULT Classic: US 1,237,011 · UK 1,237,011 · DE 852,137. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
+   "evidence": "Review counts shown on WULT Classic: US 1,237,034 · UK 1,237,034 · DE 852,137.",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "warn",
    "is_new": false
@@ -7504,7 +7496,7 @@
    "rule": "R17",
    "page": "_site",
    "status": "fail",
-   "evidence": "3 pages: en-ca → ilmakiage.com/ while other pages use ilmakiageca.com/; 3 pages: fr-ca → ilmakiage.com/fr/ while other pages use ilmakiageca.com/fr/; “jp-jp” is not a valid language code.",
+   "evidence": "4 pages: en-ca → ilmakiage.com/ while other pages use ilmakiageca.com/; 4 pages: fr-ca → ilmakiage.com/fr/ while other pages use ilmakiageca.com/fr/; “jp-jp” is not a valid language code.",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "fail",
    "is_new": false
@@ -7551,6 +7543,11 @@
     "id": 8,
     "started_at": "2026-12-08T13:12:23Z",
     "duration_s": 131.5
+   },
+   {
+    "id": 9,
+    "started_at": "2026-12-09T14:50:12Z",
+    "duration_s": 138.1
    }
   ],
   "rules": {
@@ -7618,6 +7615,14 @@
      "warn": 0,
      "fail": 15,
      "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 1,
+     "warn": 0,
+     "fail": 16,
+     "na": 0
     }
    ],
    "R02": [
@@ -7680,6 +7685,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 16,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 16,
      "warn": 0,
      "fail": 0,
@@ -7750,6 +7763,14 @@
      "warn": 2,
      "fail": 5,
      "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 9,
+     "warn": 2,
+     "fail": 6,
+     "na": 0
     }
    ],
    "R04": [
@@ -7815,6 +7836,14 @@
      "pass": 3,
      "warn": 0,
      "fail": 14,
+     "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 15,
      "na": 0
     }
    ],
@@ -7882,6 +7911,14 @@
      "warn": 0,
      "fail": 5,
      "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 13,
+     "warn": 0,
+     "fail": 4,
+     "na": 0
     }
    ],
    "R06": [
@@ -7944,6 +7981,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 0,
      "warn": 0,
      "fail": 3,
@@ -8014,6 +8059,14 @@
      "warn": 0,
      "fail": 16,
      "na": 1
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 16,
+     "na": 1
     }
    ],
    "R08": [
@@ -8076,6 +8129,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 3,
+     "na": 12
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 2,
      "warn": 0,
      "fail": 3,
@@ -8146,6 +8207,14 @@
      "warn": 0,
      "fail": 5,
      "na": 12
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 5,
+     "na": 12
     }
    ],
    "R10": [
@@ -8208,6 +8277,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 1,
+     "warn": 0,
+     "fail": 4,
+     "na": 12
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 1,
      "warn": 0,
      "fail": 4,
@@ -8278,6 +8355,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
     }
    ],
    "R12": [
@@ -8340,6 +8425,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 0,
      "warn": 0,
      "fail": 4,
@@ -8410,6 +8503,14 @@
      "warn": 14,
      "fail": 0,
      "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 3,
+     "warn": 14,
+     "fail": 0,
+     "na": 0
     }
    ],
    "R14": [
@@ -8472,6 +8573,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 0,
+     "warn": 1,
+     "fail": 0,
+     "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 0,
      "warn": 1,
      "fail": 0,
@@ -8542,6 +8651,14 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ],
    "R16": [
@@ -8604,6 +8721,14 @@
     {
      "run_id": 8,
      "started_at": "2026-12-08T13:12:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -8674,10 +8799,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 9,
+     "started_at": "2026-12-09T14:50:12Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 8 Dec 2026\n:white_check_mark: No new failures since the last run. 81 known failures unchanged.",
+ "slack": "*Storefront Quality Gate* · nightly run of 9 Dec 2026\n*3 new failures since the last run · 1 High: release gate is closed*\n:red_circle: *High* (1)\n• *R03 Self-referencing canonical* · <https://www.ilmakiage.com/|Home US> (was pass)\n   No canonical tag\n   Owner: Front-end\n:large_orange_circle: *Medium* (1)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/|Home US> (was pass)\n   No H1\n   Owner: Front-end (template)\n:white_circle: *Low* (1)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/|Home US> (was pass)\n   og:site_name=(missing)\n   Owner: Front-end (config)\nKnown failures unchanged: 80.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
