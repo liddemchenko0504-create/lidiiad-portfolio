@@ -1,31 +1,31 @@
 {
  "schema": 1,
  "run": {
-  "started_at": "2026-12-10T16:51:39Z",
-  "finished_at": "2026-12-10T16:53:44Z",
-  "duration_s": 124.8,
+  "started_at": "2026-12-11T18:08:06Z",
+  "finished_at": "2026-12-11T18:10:19Z",
+  "duration_s": 133.3,
   "pages_checked": 17,
   "pages_loaded": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 462,
+  "blocked_requests": 470,
   "dry_run": false,
   "baseline": false,
-  "id": 10
+  "id": 11
  },
  "previous_run": {
-  "id": 9,
-  "started_at": "2026-12-09T14:50:12Z",
-  "finished_at": "2026-12-09T14:52:30Z",
-  "duration_s": 138.1,
+  "id": 10,
+  "started_at": "2026-12-10T16:51:39Z",
+  "finished_at": "2026-12-10T16:53:44Z",
+  "duration_s": 124.8,
   "pages_checked": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 419,
-  "exit_code": 1,
-  "git_sha": "828391318cac24541b0267fac3b8672450e7c2ce"
+  "blocked_requests": 462,
+  "exit_code": 0,
+  "git_sha": "1fc053d2733ecb8768f8853ca51b4edfe75254e8"
  },
  "exit_code": 0,
  "rules": [
@@ -441,8 +441,8 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 348,
-   "images_total": 174,
+   "word_count": 383,
+   "images_total": 176,
    "images_no_alt": 91,
    "quiz_links": [
     "https://www.ilmakiage.com/uk/powermatch-quiz?lookshp",
@@ -554,8 +554,8 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 358,
-   "images_total": 178,
+   "word_count": 393,
+   "images_total": 180,
    "images_no_alt": 93,
    "quiz_links": [
     "https://www.ilmakiage.com/de/powermatch-quiz?lookshp",
@@ -782,7 +782,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 7404,
+   "reviews_visible": 7406,
    "review_claim": null,
    "word_count": 228,
    "images_total": 226,
@@ -904,10 +904,10 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237045,
+   "reviews_visible": 1237067,
    "review_claim": null,
-   "word_count": 172,
-   "images_total": 92,
+   "word_count": 207,
+   "images_total": 94,
    "images_no_alt": 19,
    "quiz_links": [
     "https://www.ilmakiage.com/uk/powermatch-quiz",
@@ -1021,10 +1021,10 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 852138,
+   "reviews_visible": 852139,
    "review_claim": null,
-   "word_count": 177,
-   "images_total": 85,
+   "word_count": 212,
+   "images_total": 87,
    "images_no_alt": 19,
    "quiz_links": [
     "https://www.ilmakiage.com/de/powermatch-quiz?cp"
@@ -1137,10 +1137,10 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237045,
+   "reviews_visible": 1237067,
    "review_claim": null,
-   "word_count": 394,
-   "images_total": 359,
+   "word_count": 294,
+   "images_total": 288,
    "images_no_alt": 20,
    "quiz_links": [
     "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
@@ -1272,7 +1272,7 @@
     "HOME",
     "WOKE UP LIKE THIS CLASSIC FOUNDATION"
    ],
-   "reviews_visible": 1237045,
+   "reviews_visible": 1237067,
    "review_claim": null,
    "word_count": 1115,
    "images_total": 236,
@@ -1404,7 +1404,7 @@
     "HOME",
     "WOKE UP LIKE THIS FOUNDATION (SERIES GL)"
    ],
-   "reviews_visible": 7404,
+   "reviews_visible": 7406,
    "review_claim": null,
    "word_count": 1105,
    "images_total": 147,
@@ -1654,10 +1654,10 @@
     "HOME",
     "WOKE UP LIKE THIS"
    ],
-   "reviews_visible": 1237045,
+   "reviews_visible": 1237067,
    "review_claim": null,
-   "word_count": 941,
-   "images_total": 206,
+   "word_count": 976,
+   "images_total": 208,
    "images_no_alt": 112,
    "quiz_links": [
     "https://www.ilmakiage.com/uk/powermatch-quiz"
@@ -1773,10 +1773,10 @@
     "STARTSEITE",
     "WOKE UP LIKE THIS"
    ],
-   "reviews_visible": 852138,
+   "reviews_visible": 852139,
    "review_claim": null,
-   "word_count": 926,
-   "images_total": 196,
+   "word_count": 961,
+   "images_total": 198,
    "images_no_alt": 111,
    "quiz_links": [
     "https://www.ilmakiage.com/de/powermatch-quiz"
@@ -5490,7 +5490,7 @@
    "status": "pass",
    "evidence": "1 H1: \"STOP SHADE-GUESSING\"",
    "first_seen": "2026-12-10T16:51:39Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -5796,7 +5796,7 @@
    "status": "pass",
    "evidence": "canonical=https://www.ilmakiage.com/",
    "first_seen": "2026-12-10T16:51:39Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -5949,7 +5949,7 @@
    "status": "pass",
    "evidence": "og:site_name=\"IL MAKIAGE\"",
    "first_seen": "2026-12-10T16:51:39Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -6102,8 +6102,8 @@
    "status": "fail",
    "evidence": "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"",
    "first_seen": "2026-12-10T16:51:39Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R05",
@@ -6784,7 +6784,7 @@
    "rule": "R09",
    "page": "pdp-classic-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,045 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,067 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -6793,7 +6793,7 @@
    "rule": "R09",
    "page": "pdp-glow-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 7,404 reviews",
+   "evidence": "No AggregateRating; page shows 7,406 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -6811,7 +6811,7 @@
    "rule": "R09",
    "page": "pdp-classic-uk",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,045 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,067 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -6820,7 +6820,7 @@
    "rule": "R09",
    "page": "pdp-classic-de",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 852,138 reviews",
+   "evidence": "No AggregateRating; page shows 852,139 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -7216,7 +7216,7 @@
    "rule": "R12",
    "page": "cat-uk",
    "status": "fail",
-   "evidence": "172 words of visible text (incl. navigation and footer)",
+   "evidence": "207 words of visible text (incl. navigation and footer)",
    "first_seen": "2026-12-04T13:42:45Z",
    "prev_status": "fail",
    "is_new": false
@@ -7225,7 +7225,7 @@
    "rule": "R12",
    "page": "cat-de",
    "status": "fail",
-   "evidence": "177 words of visible text (incl. navigation and footer)",
+   "evidence": "212 words of visible text (incl. navigation and footer)",
    "first_seen": "2026-12-04T13:42:45Z",
    "prev_status": "fail",
    "is_new": false
@@ -7234,7 +7234,7 @@
    "rule": "R12",
    "page": "face-us",
    "status": "fail",
-   "evidence": "394 words of visible text (incl. navigation and footer)",
+   "evidence": "294 words of visible text (incl. navigation and footer)",
    "first_seen": "2026-12-06T10:20:47Z",
    "prev_status": "fail",
    "is_new": false
@@ -7333,7 +7333,7 @@
    "rule": "R13",
    "page": "home-uk",
    "status": "warn",
-   "evidence": "91 of 174 images without alt",
+   "evidence": "91 of 176 images without alt",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "warn",
    "is_new": false
@@ -7342,7 +7342,7 @@
    "rule": "R13",
    "page": "home-de",
    "status": "warn",
-   "evidence": "93 of 178 images without alt",
+   "evidence": "93 of 180 images without alt",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "warn",
    "is_new": false
@@ -7369,7 +7369,7 @@
    "rule": "R13",
    "page": "cat-uk",
    "status": "warn",
-   "evidence": "19 of 92 images without alt",
+   "evidence": "19 of 94 images without alt",
    "first_seen": "2026-12-04T13:42:45Z",
    "prev_status": "warn",
    "is_new": false
@@ -7378,7 +7378,7 @@
    "rule": "R13",
    "page": "cat-de",
    "status": "warn",
-   "evidence": "19 of 85 images without alt",
+   "evidence": "19 of 87 images without alt",
    "first_seen": "2026-12-04T13:42:45Z",
    "prev_status": "warn",
    "is_new": false
@@ -7387,7 +7387,7 @@
    "rule": "R13",
    "page": "face-us",
    "status": "pass",
-   "evidence": "20 of 359 images without alt",
+   "evidence": "20 of 288 images without alt",
    "first_seen": "2026-12-06T10:20:47Z",
    "prev_status": "pass",
    "is_new": false
@@ -7423,7 +7423,7 @@
    "rule": "R13",
    "page": "pdp-classic-uk",
    "status": "warn",
-   "evidence": "112 of 206 images without alt",
+   "evidence": "112 of 208 images without alt",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "warn",
    "is_new": false
@@ -7432,7 +7432,7 @@
    "rule": "R13",
    "page": "pdp-classic-de",
    "status": "warn",
-   "evidence": "111 of 196 images without alt",
+   "evidence": "111 of 198 images without alt",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "warn",
    "is_new": false
@@ -7477,7 +7477,7 @@
    "rule": "R14",
    "page": "_site",
    "status": "warn",
-   "evidence": "Review counts shown on WULT Classic: US 1,237,045 · UK 1,237,045 · DE 852,138. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
+   "evidence": "Review counts shown on WULT Classic: US 1,237,067 · UK 1,237,067 · DE 852,139. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "warn",
    "is_new": false
@@ -7561,6 +7561,11 @@
     "id": 10,
     "started_at": "2026-12-10T16:51:39Z",
     "duration_s": 124.8
+   },
+   {
+    "id": 11,
+    "started_at": "2026-12-11T18:08:06Z",
+    "duration_s": 133.3
    }
   ],
   "rules": {
@@ -7640,6 +7645,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 15,
+     "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 2,
      "warn": 0,
      "fail": 15,
@@ -7726,6 +7739,14 @@
      "warn": 0,
      "fail": 0,
      "na": 1
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 16,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
     }
    ],
    "R03": [
@@ -7804,6 +7825,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 10,
+     "warn": 2,
+     "fail": 5,
+     "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 10,
      "warn": 2,
      "fail": 5,
@@ -7890,6 +7919,14 @@
      "warn": 0,
      "fail": 14,
      "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 3,
+     "warn": 0,
+     "fail": 14,
+     "na": 0
     }
    ],
    "R05": [
@@ -7968,6 +8005,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 12,
+     "warn": 0,
+     "fail": 5,
+     "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 12,
      "warn": 0,
      "fail": 5,
@@ -8054,6 +8099,14 @@
      "warn": 0,
      "fail": 3,
      "na": 14
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R07": [
@@ -8132,6 +8185,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 16,
+     "na": 1
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 0,
      "warn": 0,
      "fail": 16,
@@ -8218,6 +8279,14 @@
      "warn": 0,
      "fail": 3,
      "na": 12
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 3,
+     "na": 12
     }
    ],
    "R09": [
@@ -8296,6 +8365,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 5,
+     "na": 12
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 0,
      "warn": 0,
      "fail": 5,
@@ -8382,6 +8459,14 @@
      "warn": 0,
      "fail": 4,
      "na": 12
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 1,
+     "warn": 0,
+     "fail": 4,
+     "na": 12
     }
    ],
    "R11": [
@@ -8460,6 +8545,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 0,
      "warn": 0,
      "fail": 4,
@@ -8546,6 +8639,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
     }
    ],
    "R13": [
@@ -8624,6 +8725,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 3,
+     "warn": 14,
+     "fail": 0,
+     "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 3,
      "warn": 14,
      "fail": 0,
@@ -8710,6 +8819,14 @@
      "warn": 1,
      "fail": 0,
      "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 1,
+     "fail": 0,
+     "na": 0
     }
    ],
    "R15": [
@@ -8788,6 +8905,14 @@
     {
      "run_id": 10,
      "started_at": "2026-12-10T16:51:39Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -8874,6 +8999,14 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ],
    "R17": [
@@ -8956,10 +9089,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 11,
+     "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 10 Dec 2026\n*1 new failure since the last run*\n:large_orange_circle: *Medium* (1)\n• *R05 Unique meta description* · <https://www.ilmakiage.com/|Home US> (was pass)\n   \"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"\n   Owner: Content\nKnown failures unchanged: 80.",
+ "slack": "*Storefront Quality Gate* · nightly run of 11 Dec 2026\n:white_check_mark: No new failures since the last run. 81 known failures unchanged.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
