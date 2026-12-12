@@ -1,31 +1,31 @@
 {
  "schema": 1,
  "run": {
-  "started_at": "2026-12-11T18:08:06Z",
-  "finished_at": "2026-12-11T18:10:19Z",
-  "duration_s": 133.3,
+  "started_at": "2026-12-12T16:54:23Z",
+  "finished_at": "2026-12-12T16:56:34Z",
+  "duration_s": 130.5,
   "pages_checked": 17,
   "pages_loaded": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 470,
+  "blocked_requests": 471,
   "dry_run": false,
   "baseline": false,
-  "id": 11
+  "id": 12
  },
  "previous_run": {
-  "id": 10,
-  "started_at": "2026-12-10T16:51:39Z",
-  "finished_at": "2026-12-10T16:53:44Z",
-  "duration_s": 124.8,
+  "id": 11,
+  "started_at": "2026-12-11T18:08:06Z",
+  "finished_at": "2026-12-11T18:10:19Z",
+  "duration_s": 133.3,
   "pages_checked": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 462,
+  "blocked_requests": 470,
   "exit_code": 0,
-  "git_sha": "1fc053d2733ecb8768f8853ca51b4edfe75254e8"
+  "git_sha": "174999adeaca20c06ebf150ee89cfb4cd48b18c0"
  },
  "exit_code": 0,
  "rules": [
@@ -904,7 +904,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237067,
+   "reviews_visible": 1237083,
    "review_claim": null,
    "word_count": 207,
    "images_total": 94,
@@ -1137,7 +1137,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237067,
+   "reviews_visible": 1237083,
    "review_claim": null,
    "word_count": 294,
    "images_total": 288,
@@ -1272,7 +1272,7 @@
     "HOME",
     "WOKE UP LIKE THIS CLASSIC FOUNDATION"
    ],
-   "reviews_visible": 1237067,
+   "reviews_visible": 1237083,
    "review_claim": null,
    "word_count": 1115,
    "images_total": 236,
@@ -1654,7 +1654,7 @@
     "HOME",
     "WOKE UP LIKE THIS"
    ],
-   "reviews_visible": 1237067,
+   "reviews_visible": 1237083,
    "review_claim": null,
    "word_count": 976,
    "images_total": 208,
@@ -6784,7 +6784,7 @@
    "rule": "R09",
    "page": "pdp-classic-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,067 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,083 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -6811,7 +6811,7 @@
    "rule": "R09",
    "page": "pdp-classic-uk",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,067 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,083 reviews",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "fail",
    "is_new": false
@@ -7477,7 +7477,7 @@
    "rule": "R14",
    "page": "_site",
    "status": "warn",
-   "evidence": "Review counts shown on WULT Classic: US 1,237,067 · UK 1,237,067 · DE 852,139. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
+   "evidence": "Review counts shown on WULT Classic: US 1,237,083 · UK 1,237,083 · DE 852,139. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
    "first_seen": "2026-12-07T11:31:34Z",
    "prev_status": "warn",
    "is_new": false
@@ -7566,6 +7566,11 @@
     "id": 11,
     "started_at": "2026-12-11T18:08:06Z",
     "duration_s": 133.3
+   },
+   {
+    "id": 12,
+    "started_at": "2026-12-12T16:54:23Z",
+    "duration_s": 130.5
    }
   ],
   "rules": {
@@ -7653,6 +7658,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 15,
+     "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 2,
      "warn": 0,
      "fail": 15,
@@ -7747,6 +7760,14 @@
      "warn": 0,
      "fail": 0,
      "na": 1
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 16,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
     }
    ],
    "R03": [
@@ -7833,6 +7854,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 10,
+     "warn": 2,
+     "fail": 5,
+     "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 10,
      "warn": 2,
      "fail": 5,
@@ -7927,6 +7956,14 @@
      "warn": 0,
      "fail": 14,
      "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 3,
+     "warn": 0,
+     "fail": 14,
+     "na": 0
     }
    ],
    "R05": [
@@ -8013,6 +8050,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 12,
+     "warn": 0,
+     "fail": 5,
+     "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 12,
      "warn": 0,
      "fail": 5,
@@ -8107,6 +8152,14 @@
      "warn": 0,
      "fail": 3,
      "na": 14
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R07": [
@@ -8193,6 +8246,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 16,
+     "na": 1
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 0,
      "warn": 0,
      "fail": 16,
@@ -8287,6 +8348,14 @@
      "warn": 0,
      "fail": 3,
      "na": 12
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 3,
+     "na": 12
     }
    ],
    "R09": [
@@ -8373,6 +8442,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 5,
+     "na": 12
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 0,
      "warn": 0,
      "fail": 5,
@@ -8467,6 +8544,14 @@
      "warn": 0,
      "fail": 4,
      "na": 12
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 1,
+     "warn": 0,
+     "fail": 4,
+     "na": 12
     }
    ],
    "R11": [
@@ -8553,6 +8638,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 0,
      "warn": 0,
      "fail": 4,
@@ -8647,6 +8740,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
     }
    ],
    "R13": [
@@ -8733,6 +8834,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 3,
+     "warn": 14,
+     "fail": 0,
+     "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 3,
      "warn": 14,
      "fail": 0,
@@ -8827,6 +8936,14 @@
      "warn": 1,
      "fail": 0,
      "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 0,
+     "warn": 1,
+     "fail": 0,
+     "na": 0
     }
    ],
    "R15": [
@@ -8913,6 +9030,14 @@
     {
      "run_id": 11,
      "started_at": "2026-12-11T18:08:06Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -9007,6 +9132,14 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ],
    "R17": [
@@ -9097,10 +9230,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 12,
+     "started_at": "2026-12-12T16:54:23Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 11 Dec 2026\n:white_check_mark: No new failures since the last run. 81 known failures unchanged.",
+ "slack": "*Storefront Quality Gate* · nightly run of 12 Dec 2026\n:white_check_mark: No new failures since the last run. 81 known failures unchanged.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
