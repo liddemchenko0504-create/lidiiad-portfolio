@@ -1,31 +1,31 @@
 {
  "schema": 1,
  "run": {
+  "started_at": "2026-12-14T17:23:07Z",
+  "finished_at": "2026-12-14T17:24:29Z",
+  "duration_s": 82.1,
+  "pages_checked": 17,
+  "pages_loaded": 7,
+  "rules_checked": 17,
+  "base_url": "https://www.ilmakiage.com",
+  "navigations": 17,
+  "blocked_requests": 275,
+  "dry_run": false,
+  "baseline": false,
+  "id": 14
+ },
+ "previous_run": {
+  "id": 13,
   "started_at": "2026-12-13T15:57:52Z",
   "finished_at": "2026-12-13T15:59:24Z",
   "duration_s": 91.6,
   "pages_checked": 17,
-  "pages_loaded": 8,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
   "blocked_requests": 242,
-  "dry_run": false,
-  "baseline": false,
-  "id": 13
- },
- "previous_run": {
-  "id": 12,
-  "started_at": "2026-12-12T16:54:23Z",
-  "finished_at": "2026-12-12T16:56:34Z",
-  "duration_s": 130.5,
-  "pages_checked": 17,
-  "rules_checked": 17,
-  "base_url": "https://www.ilmakiage.com",
-  "navigations": 17,
-  "blocked_requests": 471,
-  "exit_code": 0,
-  "git_sha": "a7430caa2220e9f41dded6fda12b1a208770c5a8"
+  "exit_code": 1,
+  "git_sha": "d1a1318e7b33713d2f3a473ba23e39caf621a8c4"
  },
  "exit_code": 1,
  "rules": [
@@ -896,7 +896,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237096,
+   "reviews_visible": 1237121,
    "review_claim": null,
    "word_count": 207,
    "images_total": 94,
@@ -1013,7 +1013,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 852140,
+   "reviews_visible": 852141,
    "review_claim": null,
    "word_count": 212,
    "images_total": 87,
@@ -1030,120 +1030,32 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/face",
-   "status_code": 200,
+   "status_code": 429,
    "error": null,
    "x_robots_tag": null,
-   "title": "Full Face Makeup Products | IL MAKIAGE",
-   "meta_description": "Shop full face makeup products online from IL MAKIAGE. Check out our foundations, concealers, blushes & bronzers, highlighters & contours, powders & more. ",
-   "robots": "INDEX,FOLLOW",
-   "canonical": "https://www.ilmakiage.com/face",
+   "title": "Just a moment...",
+   "meta_description": null,
+   "robots": "noindex,nofollow",
+   "canonical": null,
    "h1s": [
     {
-     "text": "FACE",
+     "text": "www.ilmakiage.com",
      "visible": true
-    },
-    {
-     "text": "What is encore box?",
-     "visible": false
     }
    ],
-   "hreflang": [
-    [
-     "x-default",
-     "https://www.ilmakiage.com/face"
-    ],
-    [
-     "en",
-     "https://www.ilmakiage.com/face"
-    ],
-    [
-     "en-gb",
-     "https://www.ilmakiage.com/uk/face"
-    ],
-    [
-     "de-de",
-     "https://www.ilmakiage.com/de/face"
-    ],
-    [
-     "en-au",
-     "https://www.ilmakiage.com/au/face"
-    ],
-    [
-     "de-at",
-     "https://www.ilmakiage.com/de/face?country=AT"
-    ],
-    [
-     "en-ie",
-     "https://www.ilmakiage.com/eu/face?country=IE"
-    ],
-    [
-     "en-fi",
-     "https://www.ilmakiage.com/eu/face?country=FI"
-    ],
-    [
-     "en-nl",
-     "https://www.ilmakiage.com/eu/face?country=NL"
-    ],
-    [
-     "fr-fr",
-     "https://www.ilmakiage.com/fr/face"
-    ],
-    [
-     "en-se",
-     "https://www.ilmakiage.com/se/face"
-    ],
-    [
-     "es-es",
-     "https://www.ilmakiage.com/es/face"
-    ],
-    [
-     "en-dk",
-     "https://www.ilmakiage.com/dk/face"
-    ],
-    [
-     "it-it",
-     "https://www.ilmakiage.com/it/face"
-    ],
-    [
-     "ja-jp",
-     "https://www.ilmakiage.com/jp/face"
-    ],
-    [
-     "es-us",
-     "https://www.ilmakiage.com/us-es/face"
-    ],
-    [
-     "en-ca",
-     "https://www.ilmakiageca.com/face"
-    ],
-    [
-     "fr-ca",
-     "https://www.ilmakiageca.com/fr/face"
-    ]
-   ],
-   "og_site_name": "Default Store View",
-   "html_lang": "en",
-   "jsonld_types": [
-    "Organization"
-   ],
+   "hreflang": [],
+   "og_site_name": null,
+   "html_lang": "en-us",
+   "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237096,
+   "reviews_visible": null,
    "review_claim": null,
-   "word_count": 294,
-   "images_total": 288,
-   "images_no_alt": 20,
-   "quiz_links": [
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
-    "https://www.ilmakiage.com/concealer-sub-quiz",
-    "https://www.ilmakiage.com/powermatch-plumper-quiz",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?cp",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?cp_ap",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pm2=lmns",
-    "https://www.ilmakiage.com/concealer-sub-quiz?cp"
-   ],
+   "word_count": 37,
+   "images_total": 1,
+   "images_no_alt": 0,
+   "quiz_links": [],
    "id": "face-us",
    "url": "https://www.ilmakiage.com/face",
    "type": "category",
@@ -4776,8 +4688,8 @@
    "status": "fail",
    "evidence": "No H1",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R01",
@@ -4836,9 +4748,9 @@
   {
    "rule": "R01",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "2 H1s: \"FACE\", \"What is encore box?\" (hidden)",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "fail",
    "is_new": false
   },
@@ -4848,7 +4760,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4857,7 +4769,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4866,7 +4778,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4875,7 +4787,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4884,7 +4796,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4893,7 +4805,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4902,7 +4814,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4911,7 +4823,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4920,7 +4832,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4989,11 +4901,11 @@
   {
    "rule": "R02",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "robots=INDEX,FOLLOW",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "fail",
+   "evidence": "HTTP 429",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "pass",
-   "is_new": false
+   "is_new": true
   },
   {
    "rule": "R02",
@@ -5001,8 +4913,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5010,8 +4922,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5019,8 +4931,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5028,8 +4940,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5037,8 +4949,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5055,8 +4967,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5064,8 +4976,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -5073,8 +4985,8 @@
    "status": "fail",
    "evidence": "HTTP 429",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R03",
@@ -5082,8 +4994,8 @@
    "status": "fail",
    "evidence": "No canonical tag",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R03",
@@ -5142,9 +5054,9 @@
   {
    "rule": "R03",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "canonical=https://www.ilmakiage.com/face",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "pass",
    "is_new": false
   },
@@ -5154,7 +5066,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5163,7 +5075,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5172,7 +5084,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5181,7 +5093,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5190,7 +5102,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5199,7 +5111,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5208,7 +5120,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5217,7 +5129,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5226,7 +5138,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5235,8 +5147,8 @@
    "status": "fail",
    "evidence": "og:site_name=(missing)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R04",
@@ -5295,9 +5207,9 @@
   {
    "rule": "R04",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "og:site_name=\"Default Store View\"",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "fail",
    "is_new": false
   },
@@ -5307,7 +5219,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5316,7 +5228,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5325,7 +5237,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5334,7 +5246,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5343,7 +5255,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5352,7 +5264,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5361,7 +5273,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5370,7 +5282,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5379,7 +5291,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5388,7 +5300,7 @@
    "status": "pass",
    "evidence": "\"High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop mak…\"",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -5448,9 +5360,9 @@
   {
    "rule": "R05",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "\"Shop full face makeup products online from IL MAKIAGE. Check out our foundations, conceale…\"",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "pass",
    "is_new": false
   },
@@ -5460,7 +5372,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5469,7 +5381,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5478,7 +5390,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5487,7 +5399,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5496,7 +5408,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5505,7 +5417,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5514,7 +5426,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5523,7 +5435,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5532,7 +5444,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5649,7 +5561,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5754,9 +5666,9 @@
   {
    "rule": "R07",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "4 problem tags, e.g. de-at → /de/face?country=AT; en-ie → /eu/face?country=IE",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "fail",
    "is_new": false
   },
@@ -5766,7 +5678,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5775,7 +5687,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5784,7 +5696,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5793,7 +5705,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5802,7 +5714,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5820,7 +5732,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5829,7 +5741,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5838,7 +5750,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5919,7 +5831,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5928,7 +5840,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5937,7 +5849,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5946,7 +5858,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5955,7 +5867,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6072,7 +5984,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6081,7 +5993,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6090,7 +6002,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6099,7 +6011,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6108,7 +6020,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6225,7 +6137,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6234,7 +6146,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6243,7 +6155,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6252,7 +6164,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6261,7 +6173,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6366,9 +6278,9 @@
   {
    "rule": "R11",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "JSON-LD types: Organization",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "fail",
    "is_new": false
   },
@@ -6519,9 +6431,9 @@
   {
    "rule": "R12",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "294 words of visible text (incl. navigation and footer)",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "fail",
    "is_new": false
   },
@@ -6672,9 +6584,9 @@
   {
    "rule": "R13",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "20 of 288 images without alt",
-   "first_seen": "2026-12-06T10:20:47Z",
+   "status": "na",
+   "evidence": "Not checked: page did not load (HTTP 429)",
+   "first_seen": "2026-12-14T17:23:07Z",
    "prev_status": "pass",
    "is_new": false
   },
@@ -6684,7 +6596,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6693,7 +6605,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6702,7 +6614,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6711,7 +6623,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6720,7 +6632,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6729,7 +6641,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6738,7 +6650,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6747,7 +6659,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6756,7 +6668,7 @@
    "status": "na",
    "evidence": "Not checked: page did not load (HTTP 429)",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6765,7 +6677,7 @@
    "status": "na",
    "evidence": "No product is checked in more than one market with a visible review count.",
    "first_seen": "2026-12-13T15:57:52Z",
-   "prev_status": "warn",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6790,7 +6702,7 @@
    "rule": "R17",
    "page": "_site",
    "status": "fail",
-   "evidence": "4 pages: en-ca → ilmakiageca.com/ while other pages use ilmakiage.com/; 4 pages: fr-ca → ilmakiageca.com/fr/ while other pages use ilmakiage.com/fr/; “jp-jp” is not a valid language code.",
+   "evidence": "3 pages: en-ca → ilmakiageca.com/ while other pages use ilmakiage.com/; 3 pages: fr-ca → ilmakiageca.com/fr/ while other pages use ilmakiage.com/fr/; “jp-jp” is not a valid language code.",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "fail",
    "is_new": false
@@ -6862,6 +6774,11 @@
     "id": 13,
     "started_at": "2026-12-13T15:57:52Z",
     "duration_s": 91.6
+   },
+   {
+    "id": 14,
+    "started_at": "2026-12-14T17:23:07Z",
+    "duration_s": 82.1
    }
   ],
   "rules": {
@@ -6969,6 +6886,14 @@
      "warn": 0,
      "fail": 8,
      "na": 9
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R02": [
@@ -7074,6 +6999,14 @@
      "pass": 8,
      "warn": 0,
      "fail": 8,
+     "na": 1
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 7,
+     "warn": 0,
+     "fail": 9,
      "na": 1
     }
    ],
@@ -7181,6 +7114,14 @@
      "warn": 0,
      "fail": 4,
      "na": 9
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 3,
+     "warn": 0,
+     "fail": 4,
+     "na": 10
     }
    ],
    "R04": [
@@ -7287,6 +7228,14 @@
      "warn": 0,
      "fail": 8,
      "na": 9
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R05": [
@@ -7393,6 +7342,14 @@
      "warn": 0,
      "fail": 0,
      "na": 9
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 7,
+     "warn": 0,
+     "fail": 0,
+     "na": 10
     }
    ],
    "R06": [
@@ -7495,6 +7452,14 @@
     {
      "run_id": 13,
      "started_at": "2026-12-13T15:57:52Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 2,
+     "na": 15
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
      "pass": 0,
      "warn": 0,
      "fail": 2,
@@ -7605,6 +7570,14 @@
      "warn": 0,
      "fail": 8,
      "na": 9
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R08": [
@@ -7707,6 +7680,14 @@
     {
      "run_id": 13,
      "started_at": "2026-12-13T15:57:52Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -7817,6 +7798,14 @@
      "warn": 0,
      "fail": 0,
      "na": 17
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
     }
    ],
    "R10": [
@@ -7919,6 +7908,14 @@
     {
      "run_id": 13,
      "started_at": "2026-12-13T15:57:52Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -8029,6 +8026,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R12": [
@@ -8135,6 +8140,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R13": [
@@ -8241,6 +8254,14 @@
      "warn": 6,
      "fail": 0,
      "na": 9
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 1,
+     "warn": 6,
+     "fail": 0,
+     "na": 10
     }
    ],
    "R14": [
@@ -8343,6 +8364,14 @@
     {
      "run_id": 13,
      "started_at": "2026-12-13T15:57:52Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -8453,6 +8482,14 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ],
    "R16": [
@@ -8555,6 +8592,14 @@
     {
      "run_id": 13,
      "started_at": "2026-12-13T15:57:52Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -8665,10 +8710,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 14,
+     "started_at": "2026-12-14T17:23:07Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 13 Dec 2026\n*11 new failures since the last run · 9 High: release gate is closed*\n:red_circle: *High* (9)\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/faq|FAQ> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/foundation-myths-exposed|Myths guide> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/im212-600000-woke-up-like-this|WULT Classic US> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/im212-220000-woke-up-like-this|WULT Glow US> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/ourstory|Our story> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R03 Self-referencing canonical* · <https://www.ilmakiage.com/|Home US> (was pass)\n   No canonical tag\n   Owner: Front-end\n:large_orange_circle: *Medium* (1)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/|Home US> (was pass)\n   No H1\n   Owner: Front-end (template)\n:white_circle: *Low* (1)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/|Home US> (was pass)\n   og:site_name=(missing)\n   Owner: Front-end (config)\nKnown failures unchanged: 38.",
+ "slack": "*Storefront Quality Gate* · nightly run of 14 Dec 2026\n*1 new failure since the last run · 1 High: release gate is closed*\n:red_circle: *High* (1)\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/face|Face US> (was pass)\n   HTTP 429\n   Owner: SEO\nKnown failures unchanged: 44.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
