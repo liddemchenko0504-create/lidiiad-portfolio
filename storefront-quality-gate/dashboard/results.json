@@ -1,31 +1,31 @@
 {
  "schema": 1,
  "run": {
+  "started_at": "2026-12-16T13:28:48Z",
+  "finished_at": "2026-12-16T13:30:12Z",
+  "duration_s": 84.1,
+  "pages_checked": 17,
+  "pages_loaded": 7,
+  "rules_checked": 17,
+  "base_url": "https://www.ilmakiage.com",
+  "navigations": 17,
+  "blocked_requests": 292,
+  "dry_run": false,
+  "baseline": false,
+  "id": 16
+ },
+ "previous_run": {
+  "id": 15,
   "started_at": "2026-12-15T21:39:48Z",
   "finished_at": "2026-12-15T21:41:16Z",
   "duration_s": 87.6,
   "pages_checked": 17,
-  "pages_loaded": 8,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
   "blocked_requests": 301,
-  "dry_run": false,
-  "baseline": false,
-  "id": 15
- },
- "previous_run": {
-  "id": 14,
-  "started_at": "2026-12-14T17:23:07Z",
-  "finished_at": "2026-12-14T17:24:29Z",
-  "duration_s": 82.1,
-  "pages_checked": 17,
-  "rules_checked": 17,
-  "base_url": "https://www.ilmakiage.com",
-  "navigations": 17,
-  "blocked_requests": 275,
   "exit_code": 1,
-  "git_sha": "07fca4c7a8d5b53538a918a9f1f13ce22fdca89c"
+  "git_sha": "9599aad28f621527cf7a0680618918ffbc3f2684"
  },
  "exit_code": 1,
  "rules": [
@@ -774,7 +774,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 7407,
+   "reviews_visible": 7411,
    "review_claim": null,
    "word_count": 228,
    "images_total": 226,
@@ -896,7 +896,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237143,
+   "reviews_visible": 1237211,
    "review_claim": null,
    "word_count": 207,
    "images_total": 94,
@@ -1013,7 +1013,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 852141,
+   "reviews_visible": 852142,
    "review_claim": null,
    "word_count": 212,
    "images_total": 87,
@@ -1029,121 +1029,28 @@
    "group": "cat-foundation"
   },
   {
-   "final_url": "https://www.ilmakiage.com/face",
-   "status_code": 200,
-   "error": null,
+   "final_url": null,
+   "status_code": null,
+   "error": "Page.evaluate: Target crashed ",
    "x_robots_tag": null,
-   "title": "Full Face Makeup Products | IL MAKIAGE",
-   "meta_description": "Shop full face makeup products online from IL MAKIAGE. Check out our foundations, concealers, blushes & bronzers, highlighters & contours, powders & more. ",
-   "robots": "INDEX,FOLLOW",
-   "canonical": "https://www.ilmakiage.com/face",
-   "h1s": [
-    {
-     "text": "FACE",
-     "visible": true
-    },
-    {
-     "text": "What is encore box?",
-     "visible": false
-    }
-   ],
-   "hreflang": [
-    [
-     "x-default",
-     "https://www.ilmakiage.com/face"
-    ],
-    [
-     "en",
-     "https://www.ilmakiage.com/face"
-    ],
-    [
-     "en-gb",
-     "https://www.ilmakiage.com/uk/face"
-    ],
-    [
-     "de-de",
-     "https://www.ilmakiage.com/de/face"
-    ],
-    [
-     "en-au",
-     "https://www.ilmakiage.com/au/face"
-    ],
-    [
-     "de-at",
-     "https://www.ilmakiage.com/de/face?country=AT"
-    ],
-    [
-     "en-ie",
-     "https://www.ilmakiage.com/eu/face?country=IE"
-    ],
-    [
-     "en-fi",
-     "https://www.ilmakiage.com/eu/face?country=FI"
-    ],
-    [
-     "en-nl",
-     "https://www.ilmakiage.com/eu/face?country=NL"
-    ],
-    [
-     "fr-fr",
-     "https://www.ilmakiage.com/fr/face"
-    ],
-    [
-     "en-se",
-     "https://www.ilmakiage.com/se/face"
-    ],
-    [
-     "es-es",
-     "https://www.ilmakiage.com/es/face"
-    ],
-    [
-     "en-dk",
-     "https://www.ilmakiage.com/dk/face"
-    ],
-    [
-     "it-it",
-     "https://www.ilmakiage.com/it/face"
-    ],
-    [
-     "ja-jp",
-     "https://www.ilmakiage.com/jp/face"
-    ],
-    [
-     "es-us",
-     "https://www.ilmakiage.com/us-es/face"
-    ],
-    [
-     "en-ca",
-     "https://www.ilmakiageca.com/face"
-    ],
-    [
-     "fr-ca",
-     "https://www.ilmakiageca.com/fr/face"
-    ]
-   ],
-   "og_site_name": "Default Store View",
-   "html_lang": "en",
-   "jsonld_types": [
-    "Organization"
-   ],
+   "title": null,
+   "meta_description": null,
+   "robots": null,
+   "canonical": null,
+   "h1s": [],
+   "hreflang": [],
+   "og_site_name": null,
+   "html_lang": null,
+   "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237143,
+   "reviews_visible": null,
    "review_claim": null,
-   "word_count": 294,
-   "images_total": 288,
-   "images_no_alt": 20,
-   "quiz_links": [
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
-    "https://www.ilmakiage.com/concealer-sub-quiz",
-    "https://www.ilmakiage.com/powermatch-plumper-quiz",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?cp",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?cp_ap",
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pm2=lmns",
-    "https://www.ilmakiage.com/concealer-sub-quiz?cp"
-   ],
+   "word_count": 0,
+   "images_total": 0,
+   "images_no_alt": 0,
+   "quiz_links": [],
    "id": "face-us",
    "url": "https://www.ilmakiage.com/face",
    "type": "category",
@@ -1245,7 +1152,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -1280,7 +1187,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -1315,7 +1222,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -1350,10 +1257,12 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
-   "quiz_links": [],
+   "quiz_links": [
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB#"
+   ],
    "id": "quiz-us",
    "url": "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
    "type": "quiz",
@@ -1385,7 +1294,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -1420,7 +1329,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -1455,7 +1364,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
+   "word_count": 41,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -4836,11 +4745,11 @@
   {
    "rule": "R01",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "2 H1s: \"FACE\", \"What is encore box?\" (hidden)",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
-   "is_new": true
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R01",
@@ -4989,11 +4898,11 @@
   {
    "rule": "R02",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "robots=INDEX,FOLLOW",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "Page could not be loaded: Page.evaluate: Target crashed ",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "pass",
+   "is_new": true
   },
   {
    "rule": "R02",
@@ -5142,10 +5051,10 @@
   {
    "rule": "R03",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "canonical=https://www.ilmakiage.com/face",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -5295,11 +5204,11 @@
   {
    "rule": "R04",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "og:site_name=\"Default Store View\"",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
-   "is_new": true
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R04",
@@ -5448,10 +5357,10 @@
   {
    "rule": "R05",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "\"Shop full face makeup products online from IL MAKIAGE. Check out our foundations, conceale…\"",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -5754,11 +5663,11 @@
   {
    "rule": "R07",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "4 problem tags, e.g. de-at → /de/face?country=AT; en-ie → /eu/face?country=IE",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
-   "is_new": true
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R07",
@@ -6366,11 +6275,11 @@
   {
    "rule": "R11",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "JSON-LD types: Organization",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
-   "is_new": true
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R11",
@@ -6519,11 +6428,11 @@
   {
    "rule": "R12",
    "page": "face-us",
-   "status": "fail",
-   "evidence": "294 words of visible text (incl. navigation and footer)",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
-   "is_new": true
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R12",
@@ -6672,10 +6581,10 @@
   {
    "rule": "R13",
    "page": "face-us",
-   "status": "pass",
-   "evidence": "20 of 288 images without alt",
-   "first_seen": "2026-12-15T21:39:48Z",
-   "prev_status": "na",
+   "status": "na",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
+   "first_seen": "2026-12-16T13:28:48Z",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -6790,7 +6699,7 @@
    "rule": "R17",
    "page": "_site",
    "status": "fail",
-   "evidence": "4 pages: en-ca → ilmakiageca.com/ while other pages use ilmakiage.com/; 4 pages: fr-ca → ilmakiageca.com/fr/ while other pages use ilmakiage.com/fr/; “jp-jp” is not a valid language code.",
+   "evidence": "3 pages: en-ca → ilmakiageca.com/ while other pages use ilmakiage.com/; 3 pages: fr-ca → ilmakiageca.com/fr/ while other pages use ilmakiage.com/fr/; “jp-jp” is not a valid language code.",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "fail",
    "is_new": false
@@ -6872,6 +6781,11 @@
     "id": 15,
     "started_at": "2026-12-15T21:39:48Z",
     "duration_s": 87.6
+   },
+   {
+    "id": 16,
+    "started_at": "2026-12-16T13:28:48Z",
+    "duration_s": 84.1
    }
   ],
   "rules": {
@@ -6995,6 +6909,14 @@
      "warn": 0,
      "fail": 8,
      "na": 9
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R02": [
@@ -7116,6 +7038,14 @@
      "pass": 8,
      "warn": 0,
      "fail": 8,
+     "na": 1
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 7,
+     "warn": 0,
+     "fail": 9,
      "na": 1
     }
    ],
@@ -7239,6 +7169,14 @@
      "warn": 0,
      "fail": 4,
      "na": 9
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 3,
+     "warn": 0,
+     "fail": 4,
+     "na": 10
     }
    ],
    "R04": [
@@ -7361,6 +7299,14 @@
      "warn": 0,
      "fail": 8,
      "na": 9
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R05": [
@@ -7483,6 +7429,14 @@
      "warn": 0,
      "fail": 0,
      "na": 9
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 7,
+     "warn": 0,
+     "fail": 0,
+     "na": 10
     }
    ],
    "R06": [
@@ -7601,6 +7555,14 @@
     {
      "run_id": 15,
      "started_at": "2026-12-15T21:39:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 2,
+     "na": 15
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
      "pass": 0,
      "warn": 0,
      "fail": 2,
@@ -7727,6 +7689,14 @@
      "warn": 0,
      "fail": 8,
      "na": 9
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R08": [
@@ -7845,6 +7815,14 @@
     {
      "run_id": 15,
      "started_at": "2026-12-15T21:39:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -7971,6 +7949,14 @@
      "warn": 0,
      "fail": 0,
      "na": 17
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
     }
    ],
    "R10": [
@@ -8089,6 +8075,14 @@
     {
      "run_id": 15,
      "started_at": "2026-12-15T21:39:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -8215,6 +8209,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R12": [
@@ -8337,6 +8339,14 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R13": [
@@ -8459,6 +8469,14 @@
      "warn": 6,
      "fail": 0,
      "na": 9
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 1,
+     "warn": 6,
+     "fail": 0,
+     "na": 10
     }
    ],
    "R14": [
@@ -8577,6 +8595,14 @@
     {
      "run_id": 15,
      "started_at": "2026-12-15T21:39:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -8703,6 +8729,14 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ],
    "R16": [
@@ -8821,6 +8855,14 @@
     {
      "run_id": 15,
      "started_at": "2026-12-15T21:39:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -8947,10 +8989,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 16,
+     "started_at": "2026-12-16T13:28:48Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 15 Dec 2026\n*5 new failures since the last run · 1 High: release gate is closed*\n:red_circle: *High* (1)\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/face|Face US>\n   4 problem tags, e.g. de-at → /de/face?country=AT; en-ie → /eu/face?country=IE\n   Owner: Front-end (international)\n:large_orange_circle: *Medium* (3)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/face|Face US>\n   2 H1s: \"FACE\", \"What is encore box?\" (hidden)\n   Owner: Front-end (template)\n• *R11 Category structured data* · <https://www.ilmakiage.com/face|Face US>\n   JSON-LD types: Organization\n   Owner: Front-end\n• *R12 Category has real copy* · <https://www.ilmakiage.com/face|Face US>\n   294 words of visible text (incl. navigation and footer)\n   Owner: Content\n:white_circle: *Low* (1)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/face|Face US>\n   og:site_name=\"Default Store View\"\n   Owner: Front-end (config)\nKnown failures unchanged: 44.",
+ "slack": "*Storefront Quality Gate* · nightly run of 16 Dec 2026\n*1 new failure since the last run · 1 High: release gate is closed*\n:red_circle: *High* (1)\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/face|Face US> (was pass)\n   Page could not be loaded: Page.evaluate: Target crashed \n   Owner: SEO\nKnown failures unchanged: 44.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
