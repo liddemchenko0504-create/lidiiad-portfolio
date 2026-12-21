@@ -1,33 +1,33 @@
 {
  "schema": 1,
  "run": {
-  "started_at": "2026-12-20T08:07:02Z",
-  "finished_at": "2026-12-20T08:08:25Z",
-  "duration_s": 82.4,
+  "started_at": "2026-12-21T08:51:49Z",
+  "finished_at": "2026-12-21T08:53:18Z",
+  "duration_s": 88.9,
   "pages_checked": 17,
   "pages_loaded": 7,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 224,
+  "blocked_requests": 235,
   "dry_run": false,
   "baseline": false,
-  "id": 20
+  "id": 21
  },
  "previous_run": {
-  "id": 19,
-  "started_at": "2026-12-19T07:52:51Z",
-  "finished_at": "2026-12-19T07:54:15Z",
-  "duration_s": 84.5,
+  "id": 20,
+  "started_at": "2026-12-20T08:07:02Z",
+  "finished_at": "2026-12-20T08:08:25Z",
+  "duration_s": 82.4,
   "pages_checked": 17,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
-  "blocked_requests": 252,
+  "blocked_requests": 224,
   "exit_code": 1,
-  "git_sha": "4d81f61d7f8f5eab8b3567d6dbdda987ae2e79f5"
+  "git_sha": "993b368a25b9df2429b4157947b2f77c83035991"
  },
- "exit_code": 1,
+ "exit_code": 0,
  "rules": [
   {
    "id": "R01",
@@ -774,7 +774,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 7424,
+   "reviews_visible": 7426,
    "review_claim": null,
    "word_count": 228,
    "images_total": 226,
@@ -896,7 +896,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237384,
+   "reviews_visible": 1237444,
    "review_claim": null,
    "word_count": 207,
    "images_total": 94,
@@ -1029,31 +1029,26 @@
    "group": "cat-foundation"
   },
   {
-   "final_url": "https://www.ilmakiage.com/face",
-   "status_code": 429,
-   "error": null,
+   "final_url": null,
+   "status_code": null,
+   "error": "Page.evaluate: Target crashed ",
    "x_robots_tag": null,
-   "title": "Just a moment...",
+   "title": null,
    "meta_description": null,
-   "robots": "noindex,nofollow",
+   "robots": null,
    "canonical": null,
-   "h1s": [
-    {
-     "text": "www.ilmakiage.com",
-     "visible": true
-    }
-   ],
+   "h1s": [],
    "hreflang": [],
    "og_site_name": null,
-   "html_lang": "en-us",
+   "html_lang": null,
    "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 37,
-   "images_total": 1,
+   "word_count": 0,
+   "images_total": 0,
    "images_no_alt": 0,
    "quiz_links": [],
    "id": "face-us",
@@ -1122,7 +1117,7 @@
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 41,
+   "word_count": 37,
    "images_total": 1,
    "images_no_alt": 0,
    "quiz_links": [],
@@ -4690,8 +4685,8 @@
    "status": "fail",
    "evidence": "No H1",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R01",
@@ -4751,9 +4746,9 @@
    "rule": "R01",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -4904,10 +4899,10 @@
    "rule": "R02",
    "page": "face-us",
    "status": "fail",
-   "evidence": "HTTP 429",
+   "evidence": "Page could not be loaded: Page.evaluate: Target crashed ",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -4996,8 +4991,8 @@
    "status": "fail",
    "evidence": "No canonical tag",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R03",
@@ -5057,9 +5052,9 @@
    "rule": "R03",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5149,8 +5144,8 @@
    "status": "fail",
    "evidence": "og:site_name=(missing)",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
-   "is_new": true
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R04",
@@ -5210,9 +5205,9 @@
    "rule": "R04",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5302,7 +5297,7 @@
    "status": "pass",
    "evidence": "\"High-quality beauty products and makeup for Maximalists. Watch makeup tutorials & shop mak…\"",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -5363,9 +5358,9 @@
    "rule": "R05",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -5669,9 +5664,9 @@
    "rule": "R07",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6281,9 +6276,9 @@
    "rule": "R11",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6434,9 +6429,9 @@
    "rule": "R12",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "fail",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6587,9 +6582,9 @@
    "rule": "R13",
    "page": "face-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "Not checked: page did not load (Page.evaluate: Target crashed )",
    "first_seen": "2026-12-20T08:07:02Z",
-   "prev_status": "pass",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -6811,6 +6806,11 @@
     "id": 20,
     "started_at": "2026-12-20T08:07:02Z",
     "duration_s": 82.4
+   },
+   {
+    "id": 21,
+    "started_at": "2026-12-21T08:51:49Z",
+    "duration_s": 88.9
    }
   ],
   "rules": {
@@ -6970,6 +6970,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 0,
      "warn": 0,
      "fail": 7,
@@ -7136,6 +7144,14 @@
      "warn": 0,
      "fail": 9,
      "na": 1
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 7,
+     "warn": 0,
+     "fail": 9,
+     "na": 1
     }
    ],
    "R03": [
@@ -7294,6 +7310,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 3,
+     "warn": 0,
+     "fail": 4,
+     "na": 10
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 3,
      "warn": 0,
      "fail": 4,
@@ -7460,6 +7484,14 @@
      "warn": 0,
      "fail": 7,
      "na": 10
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
     }
    ],
    "R05": [
@@ -7618,6 +7650,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 7,
+     "warn": 0,
+     "fail": 0,
+     "na": 10
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 7,
      "warn": 0,
      "fail": 0,
@@ -7784,6 +7824,14 @@
      "warn": 0,
      "fail": 2,
      "na": 15
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 2,
+     "na": 15
     }
    ],
    "R07": [
@@ -7942,6 +7990,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 7,
+     "na": 10
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 0,
      "warn": 0,
      "fail": 7,
@@ -8108,6 +8164,14 @@
      "warn": 0,
      "fail": 0,
      "na": 17
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
     }
    ],
    "R09": [
@@ -8266,6 +8330,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 0,
      "warn": 0,
      "fail": 0,
@@ -8432,6 +8504,14 @@
      "warn": 0,
      "fail": 0,
      "na": 17
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 17
     }
    ],
    "R11": [
@@ -8590,6 +8670,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 0,
      "warn": 0,
      "fail": 3,
@@ -8756,6 +8844,14 @@
      "warn": 0,
      "fail": 3,
      "na": 14
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R13": [
@@ -8914,6 +9010,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 1,
+     "warn": 6,
+     "fail": 0,
+     "na": 10
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 1,
      "warn": 6,
      "fail": 0,
@@ -9080,6 +9184,14 @@
      "warn": 0,
      "fail": 0,
      "na": 1
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
     }
    ],
    "R15": [
@@ -9238,6 +9350,14 @@
     {
      "run_id": 20,
      "started_at": "2026-12-20T08:07:02Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -9404,6 +9524,14 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ],
    "R17": [
@@ -9566,10 +9694,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 21,
+     "started_at": "2026-12-21T08:51:49Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 20 Dec 2026\n*4 new failures since the last run · 2 High: release gate is closed*\n:red_circle: *High* (2)\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/face|Face US> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R03 Self-referencing canonical* · <https://www.ilmakiage.com/|Home US> (was pass)\n   No canonical tag\n   Owner: Front-end\n:large_orange_circle: *Medium* (1)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/|Home US> (was pass)\n   No H1\n   Owner: Front-end (template)\n:white_circle: *Low* (1)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/|Home US> (was pass)\n   og:site_name=(missing)\n   Owner: Front-end (config)\nKnown failures unchanged: 41.",
+ "slack": "*Storefront Quality Gate* · nightly run of 21 Dec 2026\n:white_check_mark: No new failures since the last run. 45 known failures unchanged.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
