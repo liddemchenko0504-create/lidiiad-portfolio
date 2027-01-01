@@ -1,31 +1,31 @@
 {
  "schema": 1,
  "run": {
+  "started_at": "2027-01-01T09:45:08Z",
+  "finished_at": "2027-01-01T09:47:14Z",
+  "duration_s": 126.3,
+  "pages_checked": 17,
+  "pages_loaded": 17,
+  "rules_checked": 17,
+  "base_url": "https://www.ilmakiage.com",
+  "navigations": 17,
+  "blocked_requests": 526,
+  "dry_run": false,
+  "baseline": false,
+  "id": 32
+ },
+ "previous_run": {
+  "id": 31,
   "started_at": "2026-12-31T09:23:46Z",
   "finished_at": "2026-12-31T09:25:22Z",
   "duration_s": 96.0,
   "pages_checked": 17,
-  "pages_loaded": 10,
   "rules_checked": 17,
   "base_url": "https://www.ilmakiage.com",
   "navigations": 17,
   "blocked_requests": 316,
-  "dry_run": false,
-  "baseline": false,
-  "id": 31
- },
- "previous_run": {
-  "id": 30,
-  "started_at": "2026-12-30T09:35:44Z",
-  "finished_at": "2026-12-30T09:37:52Z",
-  "duration_s": 127.9,
-  "pages_checked": 17,
-  "rules_checked": 17,
-  "base_url": "https://www.ilmakiage.com",
-  "navigations": 17,
-  "blocked_requests": 524,
-  "exit_code": 0,
-  "git_sha": "faff41a1571337386506a57df1b8723eda8d2670"
+  "exit_code": 1,
+  "git_sha": "f230bd82187d42c42d0a099e4b9bb3e865682d4b"
  },
  "exit_code": 1,
  "rules": [
@@ -434,7 +434,6 @@
    "og_site_name": null,
    "html_lang": "en",
    "jsonld_types": [
-    "Organization",
     "Corporation"
    ],
    "aggregate_rating": null,
@@ -547,7 +546,6 @@
    "og_site_name": null,
    "html_lang": "en",
    "jsonld_types": [
-    "Organization",
     "Corporation"
    ],
    "aggregate_rating": null,
@@ -660,7 +658,6 @@
    "og_site_name": null,
    "html_lang": "en",
    "jsonld_types": [
-    "Organization",
     "Corporation"
    ],
    "aggregate_rating": null,
@@ -785,7 +782,7 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 7449,
+   "reviews_visible": 7451,
    "review_claim": null,
    "word_count": 228,
    "images_total": 226,
@@ -901,13 +898,11 @@
    ],
    "og_site_name": "UK",
    "html_lang": "en",
-   "jsonld_types": [
-    "Organization"
-   ],
+   "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237889,
+   "reviews_visible": 1237947,
    "review_claim": null,
    "word_count": 207,
    "images_total": 94,
@@ -1018,13 +1013,11 @@
    ],
    "og_site_name": "DE",
    "html_lang": "en",
-   "jsonld_types": [
-    "Organization"
-   ],
+   "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 2069265,
+   "reviews_visible": 2082084,
    "review_claim": null,
    "word_count": 212,
    "images_total": 87,
@@ -1142,10 +1135,10 @@
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
-   "reviews_visible": 1237889,
+   "reviews_visible": 1237947,
    "review_claim": null,
-   "word_count": 394,
-   "images_total": 359,
+   "word_count": 294,
+   "images_total": 288,
    "images_no_alt": 20,
    "quiz_links": [
     "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
@@ -1277,7 +1270,7 @@
     "HOME",
     "WOKE UP LIKE THIS CLASSIC FOUNDATION"
    ],
-   "reviews_visible": 1237889,
+   "reviews_visible": 1237947,
    "review_claim": null,
    "word_count": 1182,
    "images_total": 236,
@@ -1409,7 +1402,7 @@
     "HOME",
     "WOKE UP LIKE THIS FOUNDATION (SERIES GL)"
    ],
-   "reviews_visible": 7449,
+   "reviews_visible": 7451,
    "review_claim": null,
    "word_count": 1126,
    "images_total": 147,
@@ -1432,32 +1425,124 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "After Party Full Coverage Foundation | IL MAKIAGE",
+   "meta_description": "After Party is a next-gen full coverage foundation with a long-wearing formula that lasts all day. Available in 50 shades. 100% cruelty-free.",
+   "robots": "INDEX,FOLLOW,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/212-88105-after-party/",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
+     "text": "AFTER PARTY NEXT GEN FULL COVERAGE FOUNDATION",
      "visible": true
+    },
+    {
+     "text": "What is encore box?",
+     "visible": false
     }
    ],
-   "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
-   "jsonld_types": [],
+   "hreflang": [
+    [
+     "x-default",
+     "https://www.ilmakiage.com/212-88105-after-party"
+    ],
+    [
+     "en",
+     "https://www.ilmakiage.com/212-88105-after-party"
+    ],
+    [
+     "en-gb",
+     "https://www.ilmakiage.com/uk/212-88105-after-party"
+    ],
+    [
+     "de-de",
+     "https://www.ilmakiage.com/de/212-88105-after-party"
+    ],
+    [
+     "en-au",
+     "https://www.ilmakiage.com/au/212-88105-after-party"
+    ],
+    [
+     "de-at",
+     "https://www.ilmakiage.com/de/212-88105-after-party?country=AT"
+    ],
+    [
+     "en-ie",
+     "https://www.ilmakiage.com/eu/212-88105-after-party?country=IE"
+    ],
+    [
+     "en-fi",
+     "https://www.ilmakiage.com/eu/212-88105-after-party?country=FI"
+    ],
+    [
+     "en-nl",
+     "https://www.ilmakiage.com/eu/212-88105-after-party?country=NL"
+    ],
+    [
+     "fr-fr",
+     "https://www.ilmakiage.com/fr/212-88105-after-party"
+    ],
+    [
+     "en-se",
+     "https://www.ilmakiage.com/se/212-88105-after-party"
+    ],
+    [
+     "es-es",
+     "https://www.ilmakiage.com/es/212-88105-after-party"
+    ],
+    [
+     "en-dk",
+     "https://www.ilmakiage.com/dk/212-88105-after-party"
+    ],
+    [
+     "it-it",
+     "https://www.ilmakiage.com/it/212-88105-after-party"
+    ],
+    [
+     "ja-jp",
+     "https://www.ilmakiage.com/jp/212-88105-after-party"
+    ],
+    [
+     "es-us",
+     "https://www.ilmakiage.com/us-es/212-88105-after-party"
+    ],
+    [
+     "en-ca",
+     "https://www.ilmakiageca.com/212-88105-after-party"
+    ],
+    [
+     "fr-ca",
+     "https://www.ilmakiageca.com/fr/212-88105-after-party"
+    ]
+   ],
+   "og_site_name": "Default Store View",
+   "html_lang": "en",
+   "jsonld_types": [
+    "Organization",
+    "Brand",
+    "WebSite"
+   ],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
-   "breadcrumb_visible": [],
-   "reviews_visible": null,
+   "breadcrumb_visible": [
+    "HOME",
+    "FACE",
+    "FOUNDATION",
+    "AFTER PARTY"
+   ],
+   "reviews_visible": 103063,
    "review_claim": null,
-   "word_count": 37,
-   "images_total": 1,
-   "images_no_alt": 0,
-   "quiz_links": [],
+   "word_count": 1061,
+   "images_total": 212,
+   "images_no_alt": 94,
+   "quiz_links": [
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
+    "https://www.ilmakiage.com/concealer-sub-quiz",
+    "https://www.ilmakiage.com/powermatch-plumper-quiz",
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_ap"
+   ],
    "id": "pdp-afterparty-us",
    "url": "https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party",
    "type": "pdp",
@@ -1467,32 +1552,114 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "Woke Up Like This Foundation | IL MAKIAGE",
+   "meta_description": "Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50 shades, 100% cruelty-free. Find your match with PowerMatch.",
+   "robots": "INDEX,FOLLOW,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
+     "text": "WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION",
      "visible": true
+    },
+    {
+     "text": "What is encore box?",
+     "visible": false
     }
    ],
-   "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
+   "hreflang": [
+    [
+     "x-default",
+     "https://www.ilmakiage.com/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en",
+     "https://www.ilmakiage.com/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-gb",
+     "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this"
+    ],
+    [
+     "de-de",
+     "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-au",
+     "https://www.ilmakiage.com/au/im212-600000-woke-up-like-this"
+    ],
+    [
+     "de-at",
+     "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this?country=AT"
+    ],
+    [
+     "en-ie",
+     "https://www.ilmakiage.com/eu/im212-600000-woke-up-like-this?country=IE"
+    ],
+    [
+     "en-fi",
+     "https://www.ilmakiage.com/eu/im212-600000-woke-up-like-this?country=FI"
+    ],
+    [
+     "en-nl",
+     "https://www.ilmakiage.com/eu/im212-600000-woke-up-like-this?country=NL"
+    ],
+    [
+     "fr-fr",
+     "https://www.ilmakiage.com/fr/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-se",
+     "https://www.ilmakiage.com/se/im212-600000-woke-up-like-this"
+    ],
+    [
+     "es-es",
+     "https://www.ilmakiage.com/es/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-dk",
+     "https://www.ilmakiage.com/dk/im212-600000-woke-up-like-this"
+    ],
+    [
+     "it-it",
+     "https://www.ilmakiage.com/it/im212-600000-woke-up-like-this"
+    ],
+    [
+     "ja-jp",
+     "https://www.ilmakiage.com/jp/im212-600000-woke-up-like-this"
+    ],
+    [
+     "es-us",
+     "https://www.ilmakiage.com/us-es/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-ca",
+     "https://www.ilmakiageca.com/im212-600000-woke-up-like-this"
+    ],
+    [
+     "fr-ca",
+     "https://www.ilmakiageca.com/fr/im212-600000-woke-up-like-this"
+    ]
+   ],
+   "og_site_name": "UK",
+   "html_lang": "en",
    "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
-   "breadcrumb_visible": [],
-   "reviews_visible": null,
+   "breadcrumb_visible": [
+    "HOME",
+    "WOKE UP LIKE THIS"
+   ],
+   "reviews_visible": 1237947,
    "review_claim": null,
-   "word_count": 37,
-   "images_total": 1,
-   "images_no_alt": 0,
-   "quiz_links": [],
+   "word_count": 1043,
+   "images_total": 208,
+   "images_no_alt": 112,
+   "quiz_links": [
+    "https://www.ilmakiage.com/uk/powermatch-quiz"
+   ],
    "id": "pdp-classic-uk",
    "url": "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",
    "type": "pdp",
@@ -1502,32 +1669,114 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "Woke Up Like This Foundation | IL MAKIAGE",
+   "meta_description": "Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50 shades, 100% cruelty-free. Find your match with PowerMatch.",
+   "robots": "INDEX,FOLLOW,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
+     "text": "WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION",
      "visible": true
+    },
+    {
+     "text": "What is encore box?",
+     "visible": false
     }
    ],
-   "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
+   "hreflang": [
+    [
+     "x-default",
+     "https://www.ilmakiage.com/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en",
+     "https://www.ilmakiage.com/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-gb",
+     "https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this"
+    ],
+    [
+     "de-de",
+     "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-au",
+     "https://www.ilmakiage.com/au/im212-600000-woke-up-like-this"
+    ],
+    [
+     "de-at",
+     "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this?country=AT"
+    ],
+    [
+     "en-ie",
+     "https://www.ilmakiage.com/eu/im212-600000-woke-up-like-this?country=IE"
+    ],
+    [
+     "en-fi",
+     "https://www.ilmakiage.com/eu/im212-600000-woke-up-like-this?country=FI"
+    ],
+    [
+     "en-nl",
+     "https://www.ilmakiage.com/eu/im212-600000-woke-up-like-this?country=NL"
+    ],
+    [
+     "fr-fr",
+     "https://www.ilmakiage.com/fr/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-se",
+     "https://www.ilmakiage.com/se/im212-600000-woke-up-like-this"
+    ],
+    [
+     "es-es",
+     "https://www.ilmakiage.com/es/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-dk",
+     "https://www.ilmakiage.com/dk/im212-600000-woke-up-like-this"
+    ],
+    [
+     "it-it",
+     "https://www.ilmakiage.com/it/im212-600000-woke-up-like-this"
+    ],
+    [
+     "ja-jp",
+     "https://www.ilmakiage.com/jp/im212-600000-woke-up-like-this"
+    ],
+    [
+     "es-us",
+     "https://www.ilmakiage.com/us-es/im212-600000-woke-up-like-this"
+    ],
+    [
+     "en-ca",
+     "https://www.ilmakiageca.com/im212-600000-woke-up-like-this"
+    ],
+    [
+     "fr-ca",
+     "https://www.ilmakiageca.com/fr/im212-600000-woke-up-like-this"
+    ]
+   ],
+   "og_site_name": "DE",
+   "html_lang": "en",
    "jsonld_types": [],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
-   "breadcrumb_visible": [],
-   "reviews_visible": null,
+   "breadcrumb_visible": [
+    "STARTSEITE",
+    "WOKE UP LIKE THIS"
+   ],
+   "reviews_visible": 2082084,
    "review_claim": null,
-   "word_count": 41,
-   "images_total": 1,
-   "images_no_alt": 0,
-   "quiz_links": [],
+   "word_count": 988,
+   "images_total": 198,
+   "images_no_alt": 111,
+   "quiz_links": [
+    "https://www.ilmakiage.com/de/powermatch-quiz"
+   ],
    "id": "pdp-classic-de",
    "url": "https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",
    "type": "pdp",
@@ -1537,34 +1786,49 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "Find Your Perfect Foundation Shade | PowerMatch Quiz | IL MAKIAGE",
+   "meta_description": "Find your perfect foundation shade with IL MAKIAGE PowerMatch. Take our personalized quiz and let our algorithm find your perfect match based on your skin tone, undertone and skin type.",
+   "robots": "index,follow,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
+     "text": "LET'S GET STARTED!",
      "visible": true
     }
    ],
    "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
-   "jsonld_types": [],
-   "aggregate_rating": null,
-   "breadcrumb_schema": [],
+   "og_site_name": "IL MAKIAGE",
+   "html_lang": "en",
+   "jsonld_types": [
+    "Organization",
+    "WebPage",
+    "WebApplication",
+    "BreadcrumbList",
+    "ProductGroup",
+    "Brand",
+    "WebSite"
+   ],
+   "aggregate_rating": {
+    "ratingValue": 4.3,
+    "reviewCount": 1237829,
+    "ratingCount": null,
+    "bestRating": 5
+   },
+   "breadcrumb_schema": [
+    "Home",
+    "Foundation",
+    "PowerMatch Shade Finder"
+   ],
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 41,
+   "word_count": 25,
    "images_total": 1,
    "images_no_alt": 0,
-   "quiz_links": [
-    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB#"
-   ],
+   "quiz_links": [],
    "id": "quiz-us",
    "url": "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
    "type": "quiz",
@@ -1574,32 +1838,118 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/foundation-myths-exposed",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "Top 5 Foundation Myths Exposed",
+   "meta_description": "High-standards makeup with the same swagger and substance as the bold, unapologetic women we created it for.",
+   "robots": "INDEX,FOLLOW,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/foundation-myths-exposed",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
+     "text": "TOP 5",
      "visible": true
+    },
+    {
+     "text": "What is encore box?",
+     "visible": false
     }
    ],
-   "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
-   "jsonld_types": [],
+   "hreflang": [
+    [
+     "x-default",
+     "https://www.ilmakiage.com/foundation-myths-exposed"
+    ],
+    [
+     "en",
+     "https://www.ilmakiage.com/foundation-myths-exposed"
+    ],
+    [
+     "en-gb",
+     "https://www.ilmakiage.com/uk/foundation-myths-exposed"
+    ],
+    [
+     "de-de",
+     "https://www.ilmakiage.com/de/foundation-myths-exposed"
+    ],
+    [
+     "en-au",
+     "https://www.ilmakiage.com/au/foundation-myths-exposed"
+    ],
+    [
+     "de-at",
+     "https://www.ilmakiage.com/de/foundation-myths-exposed?country=AT"
+    ],
+    [
+     "en-ie",
+     "https://www.ilmakiage.com/eu/foundation-myths-exposed?country=IE"
+    ],
+    [
+     "en-fi",
+     "https://www.ilmakiage.com/eu/foundation-myths-exposed?country=FI"
+    ],
+    [
+     "en-nl",
+     "https://www.ilmakiage.com/eu/foundation-myths-exposed?country=NL"
+    ],
+    [
+     "fr-fr",
+     "https://www.ilmakiage.com/fr/foundation-myths-exposed"
+    ],
+    [
+     "en-se",
+     "https://www.ilmakiage.com/se/foundation-myths-exposed"
+    ],
+    [
+     "es-es",
+     "https://www.ilmakiage.com/es/foundation-myths-exposed"
+    ],
+    [
+     "en-dk",
+     "https://www.ilmakiage.com/dk/foundation-myths-exposed"
+    ],
+    [
+     "it-it",
+     "https://www.ilmakiage.com/it/foundation-myths-exposed"
+    ],
+    [
+     "ja-jp",
+     "https://www.ilmakiage.com/jp/foundation-myths-exposed"
+    ],
+    [
+     "es-us",
+     "https://www.ilmakiage.com/us-es/foundation-myths-exposed"
+    ],
+    [
+     "en-ca",
+     "https://www.ilmakiageca.com/foundation-myths-exposed"
+    ],
+    [
+     "fr-ca",
+     "https://www.ilmakiageca.com/fr/foundation-myths-exposed"
+    ]
+   ],
+   "og_site_name": "Default Store View",
+   "html_lang": "en",
+   "jsonld_types": [
+    "Organization",
+    "Brand",
+    "WebSite"
+   ],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 41,
-   "images_total": 1,
-   "images_no_alt": 0,
-   "quiz_links": [],
+   "word_count": 1138,
+   "images_total": 72,
+   "images_no_alt": 31,
+   "quiz_links": [
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
+    "https://www.ilmakiage.com/concealer-sub-quiz",
+    "https://www.ilmakiage.com/powermatch-plumper-quiz"
+   ],
    "id": "guide-myths",
    "url": "https://www.ilmakiage.com/foundation-myths-exposed",
    "type": "guide",
@@ -1609,32 +1959,120 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/faq",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "FAQ",
+   "meta_description": "High-standards makeup with the same swagger and substance as the bold, unapologetic women we created it for.",
+   "robots": "INDEX,FOLLOW,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/faq",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
+     "text": "FAQ",
      "visible": true
+    },
+    {
+     "text": "What is encore box?",
+     "visible": false
     }
    ],
-   "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
-   "jsonld_types": [],
+   "hreflang": [
+    [
+     "x-default",
+     "https://www.ilmakiage.com/faq"
+    ],
+    [
+     "en",
+     "https://www.ilmakiage.com/faq"
+    ],
+    [
+     "en-gb",
+     "https://www.ilmakiage.com/uk/faq"
+    ],
+    [
+     "de-de",
+     "https://www.ilmakiage.com/de/faq"
+    ],
+    [
+     "en-au",
+     "https://www.ilmakiage.com/au/faq"
+    ],
+    [
+     "de-at",
+     "https://www.ilmakiage.com/de/faq?country=AT"
+    ],
+    [
+     "en-ie",
+     "https://www.ilmakiage.com/eu/faq?country=IE"
+    ],
+    [
+     "en-fi",
+     "https://www.ilmakiage.com/eu/faq?country=FI"
+    ],
+    [
+     "en-nl",
+     "https://www.ilmakiage.com/eu/faq?country=NL"
+    ],
+    [
+     "fr-fr",
+     "https://www.ilmakiage.com/fr/faq"
+    ],
+    [
+     "en-se",
+     "https://www.ilmakiage.com/se/faq"
+    ],
+    [
+     "es-es",
+     "https://www.ilmakiage.com/es/faq"
+    ],
+    [
+     "en-dk",
+     "https://www.ilmakiage.com/dk/faq"
+    ],
+    [
+     "it-it",
+     "https://www.ilmakiage.com/it/faq"
+    ],
+    [
+     "ja-jp",
+     "https://www.ilmakiage.com/jp/faq"
+    ],
+    [
+     "es-us",
+     "https://www.ilmakiage.com/us-es/faq"
+    ],
+    [
+     "en-ca",
+     "https://www.ilmakiageca.com/faq"
+    ],
+    [
+     "fr-ca",
+     "https://www.ilmakiageca.com/fr/faq"
+    ]
+   ],
+   "og_site_name": "Default Store View",
+   "html_lang": "en",
+   "jsonld_types": [
+    "Organization",
+    "Brand",
+    "WebSite",
+    "FAQPage"
+   ],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 41,
-   "images_total": 1,
-   "images_no_alt": 0,
-   "quiz_links": [],
+   "word_count": 13615,
+   "images_total": 59,
+   "images_no_alt": 18,
+   "quiz_links": [
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
+    "https://www.ilmakiage.com/concealer-sub-quiz",
+    "https://www.ilmakiage.com/powermatch-plumper-quiz",
+    "https://www.ilmakiage.com/powermatch-me-TBYB"
+   ],
    "id": "faq-us",
    "url": "https://www.ilmakiage.com/faq",
    "type": "info",
@@ -1644,32 +2082,114 @@
   },
   {
    "final_url": "https://www.ilmakiage.com/ourstory",
-   "status_code": 429,
+   "status_code": 200,
    "error": null,
    "x_robots_tag": null,
-   "title": "Just a moment...",
-   "meta_description": null,
-   "robots": "noindex,nofollow",
-   "canonical": null,
+   "title": "Our saga",
+   "meta_description": "High-standards makeup with the same swagger and substance as the bold, unapologetic women we created it for.",
+   "robots": "INDEX,FOLLOW,max-image-preview:large",
+   "canonical": "https://www.ilmakiage.com/ourstory",
    "h1s": [
     {
-     "text": "www.ilmakiage.com",
-     "visible": true
+     "text": "What is encore box?",
+     "visible": false
     }
    ],
-   "hreflang": [],
-   "og_site_name": null,
-   "html_lang": "en-us",
-   "jsonld_types": [],
+   "hreflang": [
+    [
+     "x-default",
+     "https://www.ilmakiage.com/ourstory"
+    ],
+    [
+     "en",
+     "https://www.ilmakiage.com/ourstory"
+    ],
+    [
+     "en-gb",
+     "https://www.ilmakiage.com/uk/ourstory"
+    ],
+    [
+     "de-de",
+     "https://www.ilmakiage.com/de/ourstory"
+    ],
+    [
+     "en-au",
+     "https://www.ilmakiage.com/au/ourstory"
+    ],
+    [
+     "de-at",
+     "https://www.ilmakiage.com/de/ourstory?country=AT"
+    ],
+    [
+     "en-ie",
+     "https://www.ilmakiage.com/eu/ourstory?country=IE"
+    ],
+    [
+     "en-fi",
+     "https://www.ilmakiage.com/eu/ourstory?country=FI"
+    ],
+    [
+     "en-nl",
+     "https://www.ilmakiage.com/eu/ourstory?country=NL"
+    ],
+    [
+     "fr-fr",
+     "https://www.ilmakiage.com/fr/ourstory"
+    ],
+    [
+     "en-se",
+     "https://www.ilmakiage.com/se/ourstory"
+    ],
+    [
+     "es-es",
+     "https://www.ilmakiage.com/es/ourstory"
+    ],
+    [
+     "en-dk",
+     "https://www.ilmakiage.com/dk/ourstory"
+    ],
+    [
+     "it-it",
+     "https://www.ilmakiage.com/it/ourstory"
+    ],
+    [
+     "ja-jp",
+     "https://www.ilmakiage.com/jp/ourstory"
+    ],
+    [
+     "es-us",
+     "https://www.ilmakiage.com/us-es/ourstory"
+    ],
+    [
+     "en-ca",
+     "https://www.ilmakiageca.com/ourstory"
+    ],
+    [
+     "fr-ca",
+     "https://www.ilmakiageca.com/fr/ourstory"
+    ]
+   ],
+   "og_site_name": "Default Store View",
+   "html_lang": "en",
+   "jsonld_types": [
+    "Organization",
+    "Brand",
+    "WebSite"
+   ],
    "aggregate_rating": null,
    "breadcrumb_schema": [],
    "breadcrumb_visible": [],
    "reviews_visible": null,
    "review_claim": null,
-   "word_count": 41,
-   "images_total": 1,
-   "images_no_alt": 0,
-   "quiz_links": [],
+   "word_count": 308,
+   "images_total": 67,
+   "images_no_alt": 26,
+   "quiz_links": [
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
+    "https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB?pdp_wult",
+    "https://www.ilmakiage.com/concealer-sub-quiz",
+    "https://www.ilmakiage.com/powermatch-plumper-quiz"
+   ],
    "id": "story-us",
    "url": "https://www.ilmakiage.com/ourstory",
    "type": "info",
@@ -1682,11 +2202,11 @@
   "base_url": "https://www.ilmakiage.com",
   "robots_txt_status": 200,
   "robots_sitemaps": [
-   "https://www.ilmakiage.com/looks/sitemap-index.xml"
+   "https://www.ilmakiage.com/sitemap.xml"
   ],
   "sitemaps": [
    {
-    "url": "https://www.ilmakiage.com/looks/sitemap-index.xml",
+    "url": "https://www.ilmakiage.com/sitemap.xml",
     "status_code": 200,
     "kind": "sitemapindex",
     "lastmods": [
@@ -1877,65 +2397,65 @@
   {
    "rule": "R01",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "2 H1s: \"AFTER PARTY NEXT GEN FULL COVERAGE FOUNDATION\", \"What is encore box?\" (hidden)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R01",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION\", \"What is encore box?\" (hidden)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R01",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION\", \"What is encore box?\" (hidden)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R01",
    "page": "quiz-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "1 H1: \"LET'S GET STARTED!\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R01",
    "page": "guide-myths",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "2 H1s: \"TOP 5\", \"What is encore box?\" (hidden)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R01",
    "page": "faq-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "2 H1s: \"FAQ\", \"What is encore box?\" (hidden)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R01",
    "page": "story-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "Only H1 is the hidden \"What is encore box?\" modal; the page has no H1 of its own",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R02",
@@ -2030,29 +2550,29 @@
   {
    "rule": "R02",
    "page": "pdp-afterparty-us",
-   "status": "fail",
-   "evidence": "HTTP 429",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
-   "is_new": true
+   "status": "pass",
+   "evidence": "robots=INDEX,FOLLOW,max-image-preview:large",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
    "page": "pdp-classic-uk",
-   "status": "fail",
-   "evidence": "HTTP 429",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
-   "is_new": true
+   "status": "pass",
+   "evidence": "robots=INDEX,FOLLOW,max-image-preview:large",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
    "page": "pdp-classic-de",
-   "status": "fail",
-   "evidence": "HTTP 429",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
-   "is_new": true
+   "status": "pass",
+   "evidence": "robots=INDEX,FOLLOW,max-image-preview:large",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
@@ -2066,29 +2586,29 @@
   {
    "rule": "R02",
    "page": "guide-myths",
-   "status": "fail",
-   "evidence": "HTTP 429",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
-   "is_new": true
+   "status": "pass",
+   "evidence": "robots=INDEX,FOLLOW,max-image-preview:large",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
    "page": "faq-us",
-   "status": "fail",
-   "evidence": "HTTP 429",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
-   "is_new": true
+   "status": "pass",
+   "evidence": "robots=INDEX,FOLLOW,max-image-preview:large",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R02",
    "page": "story-us",
-   "status": "fail",
-   "evidence": "HTTP 429",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
-   "is_new": true
+   "status": "pass",
+   "evidence": "robots=INDEX,FOLLOW,max-image-preview:large",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "fail",
+   "is_new": false
   },
   {
    "rule": "R03",
@@ -2105,7 +2625,7 @@
    "status": "pass",
    "evidence": "canonical=https://www.ilmakiage.com/uk/",
    "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -2183,64 +2703,64 @@
   {
    "rule": "R03",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "canonical=https://www.ilmakiage.com/212-88105-after-party/ (a different URL from the page)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R03",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "canonical=https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R03",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "canonical=https://www.ilmakiage.com/de/im212-600000-woke-up-like-this",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R03",
    "page": "quiz-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
+   "status": "pass",
+   "evidence": "canonical=https://www.ilmakiage.com/powermatch-2-0-quiz-TBYB",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R03",
    "page": "guide-myths",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "canonical=https://www.ilmakiage.com/foundation-myths-exposed",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R03",
    "page": "faq-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "canonical=https://www.ilmakiage.com/faq",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R03",
    "page": "story-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "canonical=https://www.ilmakiage.com/ourstory",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
@@ -2336,65 +2856,65 @@
   {
    "rule": "R04",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "og:site_name=\"Default Store View\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R04",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "og:site_name=\"UK\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R04",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "og:site_name=\"DE\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R04",
    "page": "quiz-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
+   "status": "pass",
+   "evidence": "og:site_name=\"IL MAKIAGE\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R04",
    "page": "guide-myths",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "og:site_name=\"Default Store View\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R04",
    "page": "faq-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "og:site_name=\"Default Store View\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R04",
    "page": "story-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "og:site_name=\"Default Store View\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R05",
@@ -2489,65 +3009,65 @@
   {
    "rule": "R05",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "\"After Party is a next-gen full coverage foundation with a long-wearing formula that lasts …\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R05",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "\"Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50…\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R05",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "\"Lightweight foundation with buildable medium-to-high coverage and natural matte finish. 50…\" (English text on the German store)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R05",
    "page": "quiz-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
+   "status": "pass",
+   "evidence": "\"Find your perfect foundation shade with IL MAKIAGE PowerMatch. Take our personalized quiz …\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R05",
    "page": "guide-myths",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R05",
    "page": "faq-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R05",
    "page": "story-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "\"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R06",
@@ -2660,11 +3180,11 @@
   {
    "rule": "R06",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "title=\"Woke Up Like This Foundation | IL MAKIAGE\" · English meta description and H1 · html lang=\"en\"",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R06",
@@ -2795,35 +3315,35 @@
   {
    "rule": "R07",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "4 problem tags, e.g. de-at → /de/212-88105-after-party?country=AT; en-ie → /eu/212-88105-after-party?country=IE",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R07",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R07",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R07",
    "page": "quiz-us",
    "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
+   "evidence": "No hreflang tags",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "na",
    "is_new": false
@@ -2831,29 +3351,29 @@
   {
    "rule": "R07",
    "page": "guide-myths",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "4 problem tags, e.g. de-at → /de/foundation-myths-exposed?country=AT; en-ie → /eu/foundation-myths-exposed?country=IE",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R07",
    "page": "faq-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "4 problem tags, e.g. de-at → /de/faq?country=AT; en-ie → /eu/faq?country=IE",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R07",
    "page": "story-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "4 problem tags, e.g. de-at → /de/ourstory?country=AT; en-ie → /eu/ourstory?country=IE",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R08",
@@ -2948,29 +3468,29 @@
   {
    "rule": "R08",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "JSON-LD types: Organization, Brand, WebSite",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R08",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "JSON-LD types: (none) (the US page has ProductGroup)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R08",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "JSON-LD types: (none) (the US page has ProductGroup)",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R08",
@@ -3084,7 +3604,7 @@
    "rule": "R09",
    "page": "pdp-classic-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 1,237,889 reviews",
+   "evidence": "No AggregateRating; page shows 1,237,947 reviews",
    "first_seen": "2026-12-22T08:52:12Z",
    "prev_status": "fail",
    "is_new": false
@@ -3093,7 +3613,7 @@
    "rule": "R09",
    "page": "pdp-glow-us",
    "status": "fail",
-   "evidence": "No AggregateRating; page shows 7,449 reviews",
+   "evidence": "No AggregateRating; page shows 7,451 reviews",
    "first_seen": "2026-12-22T08:52:12Z",
    "prev_status": "fail",
    "is_new": false
@@ -3101,29 +3621,29 @@
   {
    "rule": "R09",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "No AggregateRating; page shows 103,063 reviews",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R09",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "No AggregateRating; page shows 1,237,947 reviews",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R09",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "No AggregateRating; page shows 2,082,084 reviews",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R09",
@@ -3254,29 +3774,29 @@
   {
    "rule": "R10",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "Visible breadcrumb: HOME › FACE › FOUNDATION › AFTER PARTY · no BreadcrumbList in JSON-LD",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R10",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "Visible breadcrumb: HOME › WOKE UP LIKE THIS",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R10",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
-   "is_new": false
+   "status": "fail",
+   "evidence": "Visible breadcrumb: STARTSEITE › WOKE UP LIKE THIS",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
+   "is_new": true
   },
   {
    "rule": "R10",
@@ -3363,7 +3883,7 @@
    "rule": "R11",
    "page": "cat-uk",
    "status": "fail",
-   "evidence": "JSON-LD types: Organization",
+   "evidence": "JSON-LD types: (none)",
    "first_seen": "2026-12-04T13:42:45Z",
    "prev_status": "fail",
    "is_new": false
@@ -3372,7 +3892,7 @@
    "rule": "R11",
    "page": "cat-de",
    "status": "fail",
-   "evidence": "JSON-LD types: Organization",
+   "evidence": "JSON-LD types: (none)",
    "first_seen": "2026-12-04T13:42:45Z",
    "prev_status": "fail",
    "is_new": false
@@ -3534,7 +4054,7 @@
    "rule": "R12",
    "page": "face-us",
    "status": "fail",
-   "evidence": "394 words of visible text (incl. navigation and footer)",
+   "evidence": "294 words of visible text (incl. navigation and footer)",
    "first_seen": "2026-12-22T08:52:12Z",
    "prev_status": "fail",
    "is_new": false
@@ -3687,7 +4207,7 @@
    "rule": "R13",
    "page": "face-us",
    "status": "pass",
-   "evidence": "20 of 359 images without alt",
+   "evidence": "20 of 288 images without alt",
    "first_seen": "2026-12-22T08:52:12Z",
    "prev_status": "pass",
    "is_new": false
@@ -3713,80 +4233,80 @@
   {
    "rule": "R13",
    "page": "pdp-afterparty-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "94 of 212 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R13",
    "page": "pdp-classic-uk",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "112 of 208 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R13",
    "page": "pdp-classic-de",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "111 of 198 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R13",
    "page": "quiz-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "pass",
+   "status": "pass",
+   "evidence": "0 of 1 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R13",
    "page": "guide-myths",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "31 of 72 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R13",
    "page": "faq-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "18 of 59 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R13",
    "page": "story-us",
-   "status": "na",
-   "evidence": "Not checked: page did not load (HTTP 429)",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "26 of 67 images without alt",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R14",
    "page": "_site",
-   "status": "na",
-   "evidence": "No product is checked in more than one market with a visible review count. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
-   "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "warn",
+   "status": "warn",
+   "evidence": "Review counts shown on WULT Classic: US 1,237,947 · UK 1,237,947 · DE 2,082,084. Homepage claims “OVER 1 MILLION 5-STAR REVIEWS”.",
+   "first_seen": "2027-01-01T09:45:08Z",
+   "prev_status": "na",
    "is_new": false
   },
   {
    "rule": "R15",
    "page": "_site",
    "status": "fail",
-   "evidence": "Quiz robots = noindex,nofollow (allowed), but none of the 17 pages is an indexable explainer that links to it. Pages that only link to it: Home US, Home UK, Home DE, Home AU, Fdn cat. US.",
+   "evidence": "Quiz robots = index,follow,max-image-preview:large, but none of the 17 pages is an indexable explainer that links to it. Pages that only link to it: Home US, Home UK, Home DE, Home AU, Fdn cat. US.",
    "first_seen": "2026-12-03T10:24:28Z",
    "prev_status": "fail",
    "is_new": false
@@ -3795,9 +4315,9 @@
    "rule": "R16",
    "page": "_site",
    "status": "pass",
-   "evidence": "robots.txt lists /looks/sitemap-index.xml; 2 child sitemaps; newest lastmod 2026-12-30.",
+   "evidence": "robots.txt lists /sitemap.xml; 2 child sitemaps; newest lastmod 2026-12-30.",
    "first_seen": "2026-12-31T09:23:46Z",
-   "prev_status": "fail",
+   "prev_status": "pass",
    "is_new": false
   },
   {
@@ -3812,11 +4332,6 @@
  ],
  "history": {
   "runs": [
-   {
-    "id": 2,
-    "started_at": "2026-12-03T10:27:27Z",
-    "duration_s": 124.8
-   },
    {
     "id": 3,
     "started_at": "2026-12-03T11:52:11Z",
@@ -3961,18 +4476,15 @@
     "id": 31,
     "started_at": "2026-12-31T09:23:46Z",
     "duration_s": 96.0
+   },
+   {
+    "id": 32,
+    "started_at": "2027-01-01T09:45:08Z",
+    "duration_s": 126.3
    }
   ],
   "rules": {
    "R01": [
-    {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 1,
-     "warn": 0,
-     "fail": 16,
-     "na": 0
-    },
     {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
@@ -4204,17 +4716,17 @@
      "warn": 0,
      "fail": 9,
      "na": 7
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 15,
+     "na": 0
     }
    ],
    "R02": [
-    {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 16,
-     "warn": 0,
-     "fail": 0,
-     "na": 1
-    },
     {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
@@ -4446,18 +4958,18 @@
      "warn": 0,
      "fail": 6,
      "na": 1
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 16,
+     "warn": 0,
+     "fail": 0,
+     "na": 1
     }
    ],
    "R03": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 9,
-     "warn": 2,
-     "fail": 6,
-     "na": 0
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 2,
@@ -4688,18 +5200,18 @@
      "warn": 0,
      "fail": 2,
      "na": 7
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 14,
+     "warn": 0,
+     "fail": 3,
+     "na": 0
     }
    ],
    "R04": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 2,
-     "warn": 0,
-     "fail": 15,
-     "na": 0
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 1,
@@ -4930,17 +5442,17 @@
      "warn": 0,
      "fail": 7,
      "na": 7
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 4,
+     "warn": 0,
+     "fail": 13,
+     "na": 0
     }
    ],
    "R05": [
-    {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 13,
-     "warn": 0,
-     "fail": 4,
-     "na": 0
-    },
     {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
@@ -5172,18 +5684,18 @@
      "warn": 0,
      "fail": 1,
      "na": 7
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 13,
+     "warn": 0,
+     "fail": 4,
+     "na": 0
     }
    ],
    "R06": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 3,
-     "na": 14
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -5414,18 +5926,18 @@
      "warn": 0,
      "fail": 2,
      "na": 15
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 3,
+     "na": 14
     }
    ],
    "R07": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 16,
-     "na": 1
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -5656,18 +6168,18 @@
      "warn": 0,
      "fail": 10,
      "na": 7
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 16,
+     "na": 1
     }
    ],
    "R08": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 2,
-     "warn": 0,
-     "fail": 3,
-     "na": 12
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -5898,18 +6410,18 @@
      "warn": 0,
      "fail": 0,
      "na": 15
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 2,
+     "warn": 0,
+     "fail": 3,
+     "na": 12
     }
    ],
    "R09": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 5,
-     "na": 12
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -6140,18 +6652,18 @@
      "warn": 0,
      "fail": 2,
      "na": 15
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 5,
+     "na": 12
     }
    ],
    "R10": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 1,
-     "warn": 0,
-     "fail": 4,
-     "na": 12
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -6382,18 +6894,18 @@
      "warn": 0,
      "fail": 2,
      "na": 15
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 1,
+     "warn": 0,
+     "fail": 4,
+     "na": 12
     }
    ],
    "R11": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 4,
-     "na": 13
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -6620,6 +7132,14 @@
     {
      "run_id": 31,
      "started_at": "2026-12-31T09:23:46Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
      "pass": 0,
      "warn": 0,
      "fail": 4,
@@ -6628,14 +7148,6 @@
    ],
    "R12": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 4,
-     "na": 13
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -6866,17 +7378,17 @@
      "warn": 0,
      "fail": 4,
      "na": 13
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 4,
+     "na": 13
     }
    ],
    "R13": [
-    {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 3,
-     "warn": 14,
-     "fail": 0,
-     "na": 0
-    },
     {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
@@ -7108,18 +7620,18 @@
      "warn": 8,
      "fail": 0,
      "na": 7
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 3,
+     "warn": 14,
+     "fail": 0,
+     "na": 0
     }
    ],
    "R14": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 1,
-     "fail": 0,
-     "na": 0
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -7350,18 +7862,18 @@
      "warn": 0,
      "fail": 0,
      "na": 1
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 0,
+     "warn": 1,
+     "fail": 0,
+     "na": 0
     }
    ],
    "R15": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 1,
-     "na": 0
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -7588,6 +8100,14 @@
     {
      "run_id": 31,
      "started_at": "2026-12-31T09:23:46Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
      "pass": 0,
      "warn": 0,
      "fail": 1,
@@ -7596,14 +8116,6 @@
    ],
    "R16": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 1,
-     "na": 0
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -7830,6 +8342,14 @@
     {
      "run_id": 31,
      "started_at": "2026-12-31T09:23:46Z",
+     "pass": 1,
+     "warn": 0,
+     "fail": 0,
+     "na": 0
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
      "pass": 1,
      "warn": 0,
      "fail": 0,
@@ -7838,14 +8358,6 @@
    ],
    "R17": [
     {
-     "run_id": 2,
-     "started_at": "2026-12-03T10:27:27Z",
-     "pass": 0,
-     "warn": 0,
-     "fail": 1,
-     "na": 0
-    },
-    {
      "run_id": 3,
      "started_at": "2026-12-03T11:52:11Z",
      "pass": 0,
@@ -8076,10 +8588,18 @@
      "warn": 0,
      "fail": 1,
      "na": 0
+    },
+    {
+     "run_id": 32,
+     "started_at": "2027-01-01T09:45:08Z",
+     "pass": 0,
+     "warn": 0,
+     "fail": 1,
+     "na": 0
     }
    ]
   }
  },
- "slack": "*Storefront Quality Gate* · nightly run of 31 Dec 2026\n*6 new failures since the last run · 6 High: release gate is closed*\n:red_circle: *High* (6)\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/faq|FAQ> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/foundation-myths-exposed|Myths guide> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK> (was pass)\n   HTTP 429\n   Owner: SEO\n• *R02 Commercial pages are indexable* · <https://www.ilmakiage.com/ourstory|Our story> (was pass)\n   HTTP 429\n   Owner: SEO\nKnown failures unchanged: 45.",
+ "slack": "*Storefront Quality Gate* · nightly run of 1 Jan 2027\n*31 new failures since the last run · 13 High: release gate is closed*\n:red_circle: *High* (13)\n• *R03 Self-referencing canonical* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US>\n   canonical=https://www.ilmakiage.com/212-88105-after-party/ (a different URL from the page)\n   Owner: Front-end\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/faq|FAQ>\n   4 problem tags, e.g. de-at → /de/faq?country=AT; en-ie → /eu/faq?country=IE\n   Owner: Front-end (international)\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/foundation-myths-exposed|Myths guide>\n   4 problem tags, e.g. de-at → /de/foundation-myths-exposed?country=AT; en-ie → /eu/foundation-myths-exposed?country=IE\n   Owner: Front-end (international)\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US>\n   4 problem tags, e.g. de-at → /de/212-88105-after-party?country=AT; en-ie → /eu/212-88105-after-party?country=IE\n   Owner: Front-end (international)\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE\n   Owner: Front-end (international)\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK>\n   4 problem tags, e.g. de-at → /de/im212-600000-woke-up-like-this?country=AT; en-ie → /eu/im212-600000-woke-up-like-this?country=IE\n   Owner: Front-end (international)\n• *R07 hreflang is clean* · <https://www.ilmakiage.com/ourstory|Our story>\n   4 problem tags, e.g. de-at → /de/ourstory?country=AT; en-ie → /eu/ourstory?country=IE\n   Owner: Front-end (international)\n• *R08 Product schema on product pages* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US>\n   JSON-LD types: Organization, Brand, WebSite\n   Owner: Front-end\n• *R08 Product schema on product pages* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   JSON-LD types: (none) (the US page has ProductGroup)\n   Owner: Front-end\n• *R08 Product schema on product pages* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK>\n   JSON-LD types: (none) (the US page has ProductGroup)\n   Owner: Front-end\n• *R09 Rating in product schema* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US>\n   No AggregateRating; page shows 103,063 reviews\n   Owner: Front-end + reviews\n• *R09 Rating in product schema* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   No AggregateRating; page shows 2,082,084 reviews\n   Owner: Front-end + reviews\n• *R09 Rating in product schema* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK>\n   No AggregateRating; page shows 1,237,947 reviews\n   Owner: Front-end + reviews\n:large_orange_circle: *Medium* (12)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/faq|FAQ>\n   2 H1s: \"FAQ\", \"What is encore box?\" (hidden)\n   Owner: Front-end (template)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/foundation-myths-exposed|Myths guide>\n   2 H1s: \"TOP 5\", \"What is encore box?\" (hidden)\n   Owner: Front-end (template)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US>\n   2 H1s: \"AFTER PARTY NEXT GEN FULL COVERAGE FOUNDATION\", \"What is encore box?\" (hidden)\n   Owner: Front-end (template)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION\", \"What is encore box?\" (hidden)\n   Owner: Front-end (template)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK>\n   2 H1s: \"WOKE UP LIKE THIS FLAWLESS BASE FOUNDATION\", \"What is encore box?\" (hidden)\n   Owner: Front-end (template)\n• *R01 One H1 per page* · <https://www.ilmakiage.com/ourstory|Our story>\n   Only H1 is the hidden \"What is encore box?\" modal; the page has no H1 of its own\n   Owner: Front-end (template)\n• *R05 Unique meta description* · <https://www.ilmakiage.com/faq|FAQ>\n   \"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"\n   Owner: Content\n• *R05 Unique meta description* · <https://www.ilmakiage.com/foundation-myths-exposed|Myths guide>\n   \"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"\n   Owner: Content\n• *R05 Unique meta description* · <https://www.ilmakiage.com/ourstory|Our story>\n   \"High-standards makeup with the same swagger and substance as the bold, unapologetic women …\"\n   Owner: Content\n• *R06 DE store is localized* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   title=\"Woke Up Like This Foundation | IL MAKIAGE\" · English meta description and H1 · html lang=\"en\"\n   Owner: Localization\n• *R10 Breadcrumb includes the category* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   Visible breadcrumb: STARTSEITE › WOKE UP LIKE THIS\n   Owner: Front-end\n• *R10 Breadcrumb includes the category* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK>\n   Visible breadcrumb: HOME › WOKE UP LIKE THIS\n   Owner: Front-end\n:white_circle: *Low* (6)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/faq|FAQ>\n   og:site_name=\"Default Store View\"\n   Owner: Front-end (config)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/foundation-myths-exposed|Myths guide>\n   og:site_name=\"Default Store View\"\n   Owner: Front-end (config)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/face/foundation-bff/212-88105-after-party|After Party US>\n   og:site_name=\"Default Store View\"\n   Owner: Front-end (config)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/de/im212-600000-woke-up-like-this|WULT Classic DE>\n   og:site_name=\"DE\"\n   Owner: Front-end (config)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/uk/im212-600000-woke-up-like-this|WULT Classic UK>\n   og:site_name=\"UK\"\n   Owner: Front-end (config)\n• *R04 og:site_name is the brand* · <https://www.ilmakiage.com/ourstory|Our story>\n   og:site_name=\"Default Store View\"\n   Owner: Front-end (config)\nKnown failures unchanged: 45.",
  "run_workflow_url": "https://github.com/liddemchenko0504-create/lidiiad-portfolio/actions/workflows/storefront-quality-gate.yml"
 }
